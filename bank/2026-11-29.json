@@ -1,0 +1,919 @@
+{
+ "id": "2026-11-29",
+ "date": "2026-11-29",
+ "version": 1,
+ "createdAt": "2026-11-29T09:52:49Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-11-29T09:53:19Z",
+  "mismatches": 3,
+  "fixed": [
+   "R0 3.5 pull/push blank -> stretch/wide",
+   "R0 5.5 reflective/produce -> specialized/generate",
+   "W0 3.5 #0, 4.5 #3, 5.5 #1/#3 word-order variants rewritten",
+   "W0 4.5 #2 distractor will->told"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How octopuses change color"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Octopuses can change the color of their skin in less than a second. Their {sk|in} has {thou|sands} of tiny {sa|cs} filled with {co|lor}. Small {mus|cles} around each sac can {str|etch} it {wi|de}. When a sac {op|ens}, more color {sh|ows}. Octopuses use this skill to hide from {ene|mies}, to catch food, and to send signals to other octopuses. Some can even change the texture of their skin to look like rocks or plants."
+    },
+    "4.5": {
+     "paragraph": "Octopuses are famous for changing color almost instantly, a skill that relies on specialized cells in their skin. These {ce|lls}, called chromatophores, {con|tain} small sacs of {pig|ment} that are {surro|unded} by muscles. When the {mus|cles} contract, a sac {stre|tches} open and its color {bec|omes} visible; when they {re|lax}, the color {disap|pears}. By {contr|olling} millions of these cells at once, an octopus can blend into a coral reef, warn a predator, or attract a mate. Remarkably, it does all this even though it is thought to be color-blind."
+    },
+    "5.5": {
+     "paragraph": "The octopus's capacity for rapid camouflage stems from an intricate system of chromatophores embedded in its skin. Each chromatophore {cons|ists} of an elastic sac of pigment {enci|rcled} by radial muscles {dire|ctly} {contr|olled} by the nervous system, {enab|ling} changes in a {frac|tion} of a second. Beneath these lie {speci|alized} cells that {manip|ulate} light to {gene|rate} iridescent or white {patt|erns}. Paradoxically, most octopuses appear to lack color vision, prompting researchers to investigate whether light-sensitive proteins in the skin itself contribute to this remarkable ability."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Campus Print Center\nTo: All Students\nSubject: New printing credit system starting January 6\n\nHi everyone,\n\nStarting January 6, printing on campus will use a credit system instead of paying per page at the machine. Every student will receive 300 free credits at the start of each semester. A black-and-white page uses 1 credit, and a color page uses 5 credits.\n\nUnused credits will not carry over to the next semester. If you run out, you can buy 100 more credits for $5 through the student portal.\n\nPrinters in the library and the student center will accept credits only. Cash and card readers will be removed during winter break.\n\nQuestions? Reply to this email or visit the help desk on the library's first floor.\n\nCampus Print Center"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the email?",
+       "options": [
+        "To explain a new way to pay for printing on campus",
+        "To remind students about a printing deadline",
+        "To ask students to help choose new printers",
+        "To announce that the library will close during winter break"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How many credits does one color page use?",
+       "options": [
+        "100",
+        "5",
+        "1",
+        "3"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How can a student get more credits after using all of them?",
+       "options": [
+        "By paying cash at the printer",
+        "By buying them through the student portal",
+        "By asking for free credits at the help desk",
+        "By replying to the email"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will happen to the printers during winter break?",
+       "options": [
+        "Their cash and card readers will be removed.",
+        "They will be closed for repairs until February.",
+        "They will print in color for free.",
+        "They will be moved to the student center."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about a student who still has 50 credits at the end of the semester?",
+       "options": [
+        "The student can exchange the credits for money.",
+        "The student will lose those 50 credits.",
+        "The student will have 350 credits next semester.",
+        "The student must give the credits to the help desk."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "A student wants to print 40 color pages. How many credits will this use?",
+       "options": [
+        "200",
+        "45",
+        "300",
+        "40"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student plans to print a 100-page black-and-white report and 50 color slides this semester. What will the student most likely need to do?",
+       "options": [
+        "Buy additional credits through the student portal",
+        "Nothing, since the free credits will cover all of it",
+        "Pay for the color slides with a card at the printer",
+        "Use credits saved from the previous semester"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the email mention that cash and card readers will be removed?",
+       "options": [
+        "To make clear that students will not be able to pay at the printers after the change",
+        "To suggest that card payments had been causing problems",
+        "To encourage students to use up their credits before January",
+        "To explain why the printers will not work during winter break"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about printing on campus before January 6?",
+       "options": [
+        "Printers were located only in the library.",
+        "Students received free credits every semester.",
+        "Students paid for each page at the printer.",
+        "Color printing was not available."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Rise of the Department Store",
+    "text": "In the middle of the nineteenth century, a new kind of shop began to appear in large cities such as Paris, London, and New York. Before this time, most shops were small and sold only one type of product, such as hats or cloth. Customers usually had to bargain with the shopkeeper over the price, and they were often expected to buy something once they entered. The department store changed these habits by gathering many kinds of goods under one roof.\n\nDepartment stores introduced several practices that are now common. Prices were fixed and clearly marked, so every customer paid the same amount. People were free to walk around and look at merchandise without any obligation to buy. Stores also agreed to take back products that customers did not want. Because they bought goods in very large quantities, department stores could sell them at lower prices than smaller competitors.\n\nThese stores did more than sell products; they also changed city life. Their large glass windows and elaborate displays turned shopping into a form of entertainment. Many offered restaurants, reading rooms, and restrooms, which made them welcoming places for middle-class women, who had few respectable public spaces to visit alone at the time. As a result, the department store became one of the first places where shopping was treated as a leisure activity rather than a simple chore."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why small shops sold only one type of product",
+        "How department stores changed the way people shopped",
+        "Why department stores eventually closed",
+        "How the prices of hats and cloth increased"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, what was often expected of customers in older shops?",
+       "options": [
+        "To return goods within a week",
+        "To shop only in the morning",
+        "To buy something after entering",
+        "To pay a fixed price"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, why could department stores sell goods at lower prices?",
+       "options": [
+        "They bought goods in very large quantities.",
+        "They sold only one type of product.",
+        "They did not pay their workers.",
+        "They let customers bargain over prices."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"gathering\" in the passage is closest in meaning to",
+       "options": [
+        "collecting",
+        "building",
+        "selling",
+        "hiding"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which of the following is NOT mentioned as something department stores offered?",
+       "options": [
+        "Restaurants",
+        "Free home delivery",
+        "Restrooms",
+        "Reading rooms"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention hats and cloth in paragraph 1?",
+       "options": [
+        "To give examples of the single products that small shops sold",
+        "To show which goods were most popular in department stores",
+        "To explain why prices in small shops were high",
+        "To describe what department stores refused to sell"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"obligation\" in the passage is closest in meaning to",
+       "options": [
+        "desire",
+        "chance",
+        "requirement",
+        "permission"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, all of the following were practices of department stores EXCEPT",
+       "options": [
+        "letting people look without buying",
+        "taking back unwanted products",
+        "marking prices clearly",
+        "bargaining with customers over prices"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about middle-class women in the nineteenth century?",
+       "options": [
+        "They owned most of the early department stores.",
+        "They rarely went shopping before department stores existed.",
+        "They had limited places they could comfortably visit alone in public.",
+        "They preferred small shops to department stores."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To explain the effects of department stores on city life beyond selling goods",
+        "To compare department stores in Europe and the United States",
+        "To describe how department stores advertised in newspapers",
+        "To argue that department stores harmed small shops"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author describe how customers had to bargain in older shops?",
+       "options": [
+        "To explain why shopkeepers disliked department stores",
+        "To contrast earlier shopping habits with the practices department stores introduced",
+        "To suggest that bargaining produced fairer prices for customers",
+        "To show that bargaining continued in department stores"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"elaborate\" in the passage is closest in meaning to",
+       "options": [
+        "intricate",
+        "temporary",
+        "ordinary",
+        "fragile"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which sentence best expresses the essential information in the highlighted sentence? \"Many offered restaurants, reading rooms, and restrooms, which made them welcoming places for middle-class women, who had few respectable public spaces to visit alone at the time.\"",
+       "options": [
+        "Few middle-class women visited department stores because the stores lacked respectable spaces.",
+        "Department stores were the only places where women were permitted to eat in restaurants.",
+        "Middle-class women demanded that department stores build restaurants and reading rooms.",
+        "By providing amenities, department stores attracted middle-class women, who otherwise had few acceptable public places to go alone."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred from paragraph 2 about fixed prices?",
+       "options": [
+        "They made goods more expensive than in smaller shops.",
+        "They were unpopular with most customers at first.",
+        "They meant customers no longer needed bargaining skills to get a fair price.",
+        "They were first used by small, specialized shops."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best describes the organization of the passage?",
+       "options": [
+        "Two competing theories are described and then evaluated.",
+        "A change is introduced, its key practices are described, and its wider social effects are explained.",
+        "The history of a single store is told in chronological order.",
+        "A problem is presented, and several possible solutions are compared."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "The library has many books.",
+        "Yes, I knew him.",
+        "I closed the book last night.",
+        "I think it's open until ten."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Could you help me carry these boxes to my room?",
+       "options": [
+        "My room was carried yesterday.",
+        "The boxes are brown.",
+        "Sure, which one should I take first?",
+        "I helped my brother last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Have you finished the reading for Monday's class?",
+       "options": [
+        "Reading is my brother's hobby.",
+        "My class starts at nine.",
+        "Almost. I have one chapter left.",
+        "I'll finish it yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Where should I put my wet umbrella?",
+       "options": [
+        "Yes, it's very wet.",
+        "Umbrellas are cheap at the store.",
+        "There's a stand by the door.",
+        "I put my umbrella last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "The cafeteria is very old.",
+        "I liked the lunch yesterday.",
+        "Sure, I'm free at noon.",
+        "Class is after lunch."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't seem to log in to the course website.",
+       "options": [
+        "The course is in the website building.",
+        "I logged in to the course last year.",
+        "Have you tried resetting your password?",
+        "Websites are useful for students."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Why is the dining hall so crowded today?",
+       "options": [
+        "I'll dine at the hall tomorrow.",
+        "The hall is on the second floor.",
+        "They're giving out free pizza at lunch.",
+        "Yes, it's today."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Do you mind if I borrow your charger for a few minutes?",
+       "options": [
+        "I mind the battery.",
+        "Not at all. Go ahead.",
+        "Yes, I'd love to borrow it.",
+        "My charger was a few minutes."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Weren't you supposed to meet with your advisor this morning?",
+       "options": [
+        "She had to reschedule for Thursday.",
+        "I'm supposed to be an advisor.",
+        "Mornings are usually sunny.",
+        "My meeting will be yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How much longer do you think this line will take?",
+       "options": [
+        "Probably another ten minutes or so.",
+        "I took the line yesterday.",
+        "The line was long ago.",
+        "I drew a long line on the paper."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm not sure I can make it to the review session. I'm swamped this week.",
+       "options": [
+        "No worries. I'll send you my notes afterward.",
+        "Yes, swimming is a great way to relax.",
+        "The session was made by the professor.",
+        "I made it to the lake last weekend."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have an extra pen, would you?",
+       "options": [
+        "I happened to write yesterday.",
+        "The pen is extra expensive.",
+        "No, I wouldn't happen.",
+        "Sure, I've got a spare in my bag."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Let's call it a day. We can finish the poster tomorrow.",
+       "options": [
+        "I'll call you a day later.",
+        "The poster is calling tomorrow.",
+        "Sounds good. I'm exhausted anyway.",
+        "Today is a nice day."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I was hoping to catch Professor Lee before she left.",
+       "options": [
+        "I was hoping for a new professor.",
+        "I hope she catches the ball.",
+        "You just missed her. She left ten minutes ago.",
+        "Professor Lee will be leaving yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is it just me, or is it freezing in this room?",
+       "options": [
+        "Yes, it's just me in the room.",
+        "It's not just you. The heater must be off.",
+        "The room was painted blue.",
+        "I froze the food last night."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Asking to turn a paper into a podcast",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, Professor Grant. Do you have a minute? I wanted to ask about the final project for our media history class."
+     },
+     {
+      "speaker": "Man",
+      "text": "Of course, come in. What's on your mind?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "The assignment says we should write a twelve-page research paper. I was wondering if I could make a podcast episode instead."
+     },
+     {
+      "speaker": "Man",
+      "text": "Interesting. What would the episode be about?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "The history of radio dramas in the 1930s. I thought it would make sense to tell that story in audio form, since that's how people experienced it."
+     },
+     {
+      "speaker": "Man",
+      "text": "I like that connection. But a podcast still needs to show the same research as a paper. How would you handle sources?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I was planning to mention the main sources in the episode, and I could also hand in a written list of all my references."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's a good start. I'd also want a short written script, maybe four or five pages, so I can see how you organized your argument."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That sounds fair. How long should the episode be?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Around twenty minutes. Much longer than that, and it's hard to keep it focused."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay. Is the due date the same?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, December twelfth. And send me a one-paragraph proposal by Friday so I can approve your topic officially."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the professor?",
+       "options": [
+        "To ask if she can make a podcast instead of writing a paper",
+        "To ask for more time to finish her paper",
+        "To ask about her grade on a podcast",
+        "To get help finding sources in the library"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will the woman's podcast be about?",
+       "options": [
+        "Famous movies from the 1930s",
+        "The history of radio dramas in the 1930s",
+        "How to start a podcast",
+        "The history of television news"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the professor ask the woman to send by Friday?",
+       "options": [
+        "A twelve-page paper",
+        "A short proposal",
+        "The finished podcast",
+        "A list of classmates"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the woman think a podcast fits her topic?",
+       "options": [
+        "Because the professor prefers audio projects",
+        "Because people originally experienced radio dramas by listening",
+        "Because her classmates are also making podcasts",
+        "Because podcasts are easier to make than papers"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Besides the episode, what does the professor want the woman to hand in?",
+       "options": [
+        "A twelve-page research paper",
+        "A written script and a list of references",
+        "A video about radio history",
+        "A recording of a class presentation"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the professor's attitude toward the woman's idea?",
+       "options": [
+        "He is unsure and wants to ask other professors first.",
+        "He supports it but wants it to meet the same research standards as a paper.",
+        "He rejects it because the assignment requires a paper.",
+        "He thinks it is too difficult for a final project."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor ask the woman how she would handle sources?",
+       "options": [
+        "To make sure the project shows as much research as a paper would",
+        "To suggest that podcasts do not need sources",
+        "To find out whether she has already finished her research",
+        "To recommend specific sources about radio"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the professor say that longer episodes are hard to keep focused?",
+       "options": [
+        "To criticize podcasts he has listened to",
+        "To suggest that she make several episodes",
+        "To explain the reason for the length he suggests",
+        "To warn her that her topic is too broad"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the woman's plan?",
+       "options": [
+        "She will get extra time to complete it.",
+        "It is not officially approved until the professor receives her proposal.",
+        "The professor has already approved it for other students.",
+        "She will have to change her topic."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Library changes for finals week",
+    "speaker": "A staff member from the University Library",
+    "text": "Good afternoon, students. This is an announcement from the University Library about changes during finals week. Starting Monday, December seventh, the library will be open twenty-four hours a day until the end of exams. To help everyone concentrate, the third and fourth floors will become silent study areas. Phone calls, group work, and conversations will not be allowed on those floors. If you need to study with classmates, please reserve a group room on the second floor through the library website. Rooms can be booked for up to two hours at a time. Also, food will not be permitted anywhere above the first floor, although drinks with lids are still fine. The café on the first floor will stay open until midnight. Good luck on your exams."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "The schedule for final exams",
+        "A new café opening on campus",
+        "How to get a library card",
+        "Changes at the library during finals week"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Where can students study in groups?",
+       "options": [
+        "On the third floor",
+        "On the fourth floor",
+        "In the café",
+        "In rooms on the second floor"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Until what time will the café stay open?",
+       "options": [
+        "Twenty-four hours a day",
+        "Two o'clock",
+        "Midnight",
+        "Ten o'clock"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will change on the third and fourth floors?",
+       "options": [
+        "They will become silent study areas.",
+        "They will have new group rooms.",
+        "They will be closed for finals week.",
+        "They will be open only during the day."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What are students allowed to bring above the first floor?",
+       "options": [
+        "Any food or drink",
+        "Small snacks",
+        "Drinks with lids",
+        "Hot meals from the café"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the group rooms?",
+       "options": [
+        "They are located on the third floor.",
+        "A group that wants a room for three hours will need more than one booking.",
+        "They will be closed at midnight.",
+        "Students can use them without a reservation."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student wants to eat a sandwich and then study with friends late at night. What should the student do?",
+       "options": [
+        "Eat the sandwich in a group room on the second floor",
+        "Wait until the library opens in the morning",
+        "Eat quietly while studying on the fourth floor",
+        "Eat on the first floor, then meet the friends in a reserved second-floor room"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the speaker mention the library website?",
+       "options": [
+        "To tell students how to reserve group rooms",
+        "To explain where to find the exam schedule",
+        "To show where the café menu is posted",
+        "To ask students to report noise"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the speaker imply about the library's hours before December seventh?",
+       "options": [
+        "The library is open only to graduate students.",
+        "The library is closed on weekends.",
+        "The library usually closes at midnight.",
+        "The library is not normally open twenty-four hours a day."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you finish the history essay?",
+       "answer": "yes I already turned it in to my professor",
+       "distractor": "turn"
+      },
+      {
+       "context": "Where are you going this weekend?",
+       "answer": "I am visiting my grandparents in the countryside",
+       "distractor": "visit"
+      },
+      {
+       "context": "Can you help me with this math problem?",
+       "answer": "sure let me look at it after lunch",
+       "distractor": "looking"
+      },
+      {
+       "context": "Why were you late today?",
+       "answer": "the bus was stuck in heavy traffic again",
+       "distractor": "stick"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "How was the guest lecture yesterday?",
+       "answer": "it was more interesting than I had expected",
+       "distractor": "most"
+      },
+      {
+       "context": "Are you still looking for a roommate?",
+       "answer": "no I found someone who works at the hospital",
+       "distractor": "which"
+      },
+      {
+       "context": "What did the professor say about the exam?",
+       "answer": "she said it would cover the first six chapters",
+       "distractor": "told"
+      },
+      {
+       "context": "Do you want to join our study group?",
+       "answer": "I'd love to but I have a shift at work",
+       "distractor": "working"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Have you heard back about the scholarship?",
+       "answer": "not yet but they said decisions would be made by Friday",
+       "distractor": "make"
+      },
+      {
+       "context": "Why did you switch to the evening section?",
+       "answer": "my new job starts early so mornings don't work for me anymore",
+       "distractor": "doesn't"
+      },
+      {
+       "context": "Do you know where Maria went?",
+       "answer": "I have no idea where she could have gone",
+       "distractor": "did"
+      },
+      {
+       "context": "Is the new café any good?",
+       "answer": "it's much better than the one that closed last year",
+       "distractor": "good"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Okafor",
+    "course": "Higher Education",
+    "question": "Some universities require all students to take courses in many different subjects, such as science, history, and the arts, before they choose a major. Others allow students to focus on their main field from their first year. Which approach do you think better prepares students for their future careers, and why?",
+    "posts": [
+     {
+      "name": "Daniel",
+      "text": "I think taking courses in many subjects is better. Most people change jobs several times, so they need a wide range of skills. For example, my cousin studied engineering, but a writing class she took in her first year now helps her prepare clear reports at work. A broad education keeps more doors open."
+     },
+     {
+      "name": "Aisha",
+      "text": "I see it differently. College is expensive, and students who already know what they want should not spend two years on unrelated classes. Starting a major early leaves more time for internships and advanced courses, which employers value. Students can always explore other subjects later through online courses or workshops."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Renting a bike at a bike shop",
+    "sentences": [
+     "Welcome to our bike rental shop.",
+     "You can rent a bike by the hour.",
+     "Every rental comes with a helmet and a lock.",
+     "Please check the brakes and tires before you leave the shop.",
+     "If you return the bike late, we will charge an extra five dollars.",
+     "Riders who rent for a full day can also get a free map of the best trails nearby."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Music in your life",
+    "questions": [
+     "Tell me about a song or type of music that is important to you. When do you usually listen to it?",
+     "Has the kind of music you enjoy changed over the years? How and why?",
+     "Some people think all schools should require students to learn a musical instrument. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
