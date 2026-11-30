@@ -1,0 +1,939 @@
+{
+ "id": "2026-11-30",
+ "date": "2026-11-30",
+ "version": 1,
+ "createdAt": "2026-11-30T09:53:05Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-11-30T09:53:18Z",
+  "mismatches": 4,
+  "fixed": [
+   "0 key mismatches; 4 W0 flags",
+   "W0 3.5 #0 two word orders -> rewritten twice (advisor meeting)",
+   "W0 3.5 #1 movable 'today' -> pasta/better than expected",
+   "W0 4.5 #2 unnatural phrasing -> 'I would lose ten percent of my grade'",
+   "W0 5.5 #0 two word orders -> rewritten twice (finishing a paper)"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How earthworms improve soil"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Earthworms are small animals, but they do important work for the soil. As they move {thr|ough} the ground, {th|ey} dig {tun|nels} that let {a|ir} and {wa|ter} reach plant {ro|ots}. Worms also {e|at} dead {lea|ves} and other {pl|ant} material. Their {wa|ste}, called castings, is full of nutrients that help plants grow. Because of this, farmers and gardeners are often happy to see many worms in their soil. Healthy soil usually has many earthworms living in it."
+    },
+    "4.5": {
+     "paragraph": "Earthworms play a surprisingly large role in keeping soil healthy. As they burrow, they {cre|ate} narrow {tun|nels} that {al|low} air and {wa|ter} to move {dee|per} into the {gro|und}. Earthworms also {fe|ed} on decaying {lea|ves} and roots, and the castings they leave behind are {ri|ch} in {nutr|ients} such as nitrogen. In addition, their constant movement mixes the soil layers and prevents the ground from becoming too hard. For these reasons, many farmers view a large worm population as a sign of fertile land."
+    },
+    "5.5": {
+     "paragraph": "Earthworms have been called ecosystem engineers because they physically reshape the environment in which they live. By {burr|owing} through the {ea|rth}, they {fo|rm} channels {th|at} improve {drai|nage} and {aera|tion}, {allo|wing} roots to {pene|trate} compacted {lay|ers} more {eas|ily}. Furthermore, as they consume decomposing organic matter, they excrete castings that concentrate nutrients in a form plants can readily absorb. Charles Darwin, who studied worms for decades, concluded that few creatures have played so significant a role in the history of the world."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Workplace memo",
+    "text": "From: Recreation Center Management\nTo: All Student Employees\nSubject: New shift-swap procedure\n\nStarting December 7, all shift swaps must be requested through the StaffLink app instead of the paper sheet at the front desk. To swap a shift, post it in the app at least 48 hours before it begins. Once a coworker accepts, a supervisor must approve the swap before it is final. Until you receive an approval notice, you are still responsible for working the shift.\n\nRequests made less than 48 hours in advance will only be considered for illness or family emergencies. In those cases, call the front desk directly at extension 4410.\n\nPlease download the app before your next shift. Training sessions will be held in Room 112 on December 2 and 3 at 4 p.m.\n\nMaria Chen, Operations Supervisor"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the memo?",
+       "options": [
+        "To describe new job openings at the center",
+        "To explain a new way to request shift swaps",
+        "To announce new opening hours for the center",
+        "To invite employees to a holiday party"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Where should employees post a shift they want to swap?",
+       "options": [
+        "In the StaffLink app",
+        "On a board in Room 112",
+        "In an email to Maria Chen",
+        "On the paper sheet at the front desk"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When will the training sessions take place?",
+       "options": [
+        "Every morning before the first shift",
+        "On December 7 at 4 p.m.",
+        "48 hours before each shift",
+        "On December 2 and 3 at 4 p.m."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the memo, when does a shift swap become final?",
+       "options": [
+        "When a coworker accepts it",
+        "48 hours after it is posted",
+        "As soon as it is posted in the app",
+        "When a supervisor approves it"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What should an employee who becomes sick on the morning of a shift do?",
+       "options": [
+        "Call the front desk at extension 4410",
+        "Attend a training session in Room 112",
+        "Post the shift in the app and wait",
+        "Write the shift on the paper sheet"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the paper sheet at the front desk?",
+       "options": [
+        "It will be moved to Room 112.",
+        "It will no longer be used for swaps after December 7.",
+        "Employees must sign it after their training.",
+        "It has always been used only by supervisors."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "On Monday morning, an employee posts a Thursday shift, and a coworker accepts it that afternoon. By Wednesday, no approval notice has arrived. What is true?",
+       "options": [
+        "The original employee is still responsible for the Thursday shift.",
+        "The swap is cancelled because it is less than 48 hours away.",
+        "The coworker is now responsible for the Thursday shift.",
+        "The original employee must attend a training session first."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the memo mention illness and family emergencies?",
+       "options": [
+        "To identify the only exceptions to the 48-hour rule",
+        "To describe what supervisors check before approving",
+        "To list acceptable reasons for missing training",
+        "To explain why the app was created"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which employee is following the new procedure?",
+       "options": [
+        "One who texts a coworker the night before to cover a morning shift",
+        "One who writes a Monday shift on the front desk sheet the Friday before",
+        "One who posts a Saturday shift in the app on Wednesday and waits for approval",
+        "One who posts a shift in the app two hours before it starts to attend a concert"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Invention of Standard Time",
+    "text": "Until the late nineteenth century, most towns in the United States kept their own time. Each community set its clocks by the sun, declaring noon to be the moment the sun reached its highest point in the sky. Because the sun appears to move westward, noon in one town arrived a few minutes earlier than noon in a town farther west. For most of history, these small differences hardly mattered, since few people traveled quickly enough to notice them.\n\nThe spread of the railroads changed this situation. Trains passed through many towns in a single day, and each railroad company published schedules based on its own choice of local time. At one point, travelers faced dozens of different railroad times across the country, which made it difficult to plan connections and increased the risk of collisions on shared tracks.\n\nTo solve the problem, the major railroads adopted a system of standard time zones on November 18, 1883. The continent was divided into broad bands, and every clock within a band showed the same hour. Although many people accepted the change quickly, some cities resisted it, insisting that time belonged to nature rather than to companies. Standard time did not become federal law until 1918, when Congress finally made the railroads' system official."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How the first mechanical clocks were invented",
+        "Why and how standard time zones were introduced in the United States",
+        "Why the sun appears to move from east to west",
+        "How railroads were built across the United States"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, how did towns set their clocks before standard time?",
+       "options": [
+        "By orders from Congress",
+        "By the position of the sun",
+        "By the clocks of nearby large cities",
+        "By the railroad schedules"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"resisted\" in the passage is closest in meaning to",
+       "options": [
+        "opposed",
+        "welcomed",
+        "explained",
+        "measured"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, why were the many railroad times a problem?",
+       "options": [
+        "They caused trains to travel more slowly.",
+        "They made it hard for travelers to plan train connections.",
+        "They forced small towns to close their stations.",
+        "They made train tickets more expensive."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When did standard time become federal law?",
+       "options": [
+        "In the early nineteenth century",
+        "Before the railroads spread",
+        "In 1883",
+        "In 1918"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that the sun appears to move westward?",
+       "options": [
+        "To explain why local noon was different from town to town",
+        "To show that the sun was an unreliable way to tell time",
+        "To argue that western towns adopted standard time later",
+        "To describe the direction in which railroads were built"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"declaring\" in the passage is closest in meaning to",
+       "options": [
+        "delaying",
+        "changing",
+        "doubting",
+        "stating"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what was one danger of having many railroad times?",
+       "options": [
+        "Trains sharing the same tracks were more likely to crash.",
+        "Passengers often boarded trains going the wrong way.",
+        "Towns refused to let trains pass through them.",
+        "Railroad companies stopped publishing schedules."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 1 about travel before the railroads?",
+       "options": [
+        "Travelers usually set their watches to standard time.",
+        "People rarely traveled between towns at all.",
+        "Travelers avoided journeys that crossed noon.",
+        "Most people moved too slowly to notice small differences in local time."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, why did some cities resist standard time?",
+       "options": [
+        "They wanted Congress to choose the time zones instead.",
+        "They thought the new clocks were too expensive to buy.",
+        "They believed time should follow nature rather than be set by companies.",
+        "They were located outside the new time zones."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Which sentence best expresses the essential information in the following sentence from paragraph 3? \"Although many people accepted the change quickly, some cities resisted it, insisting that time belonged to nature rather than to companies.\"",
+       "options": [
+        "While many people quickly accepted the change, some cities opposed it because they felt companies should not control time.",
+        "Most cities resisted the change because many people believed nature was more accurate than clocks.",
+        "Many people accepted the change because they believed time belonged to nature rather than to companies.",
+        "Companies insisted that time belonged to nature, so many people accepted the change quickly."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"insisting\" in the passage is closest in meaning to",
+       "options": [
+        "briefly mentioning",
+        "quietly hoping",
+        "falsely pretending",
+        "firmly claiming"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the author mention that each railroad published schedules based on its own choice of local time?",
+       "options": [
+        "To prove that local solar time was more accurate",
+        "To show how the railroads made an existing problem more serious",
+        "To praise the railroads for keeping accurate schedules",
+        "To suggest that the railroads opposed standard time"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the period between 1883 and 1918?",
+       "options": [
+        "Railroad companies stopped using standard time zones.",
+        "Most towns returned to keeping local solar time.",
+        "Standard time was widely used even though no federal law required it.",
+        "Congress tried to ban the railroads' time zones."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Paragraph 1 mainly serves to",
+       "options": [
+        "argue that local solar time was better than standard time",
+        "compare timekeeping in the United States and Europe",
+        "explain how early clocks were built and repaired",
+        "describe the situation that existed before a major change"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know where I can print my essay?",
+       "options": [
+        "Yes, I know how to write.",
+        "My essay is about history.",
+        "I printed my essay last week.",
+        "There's a printer on the first floor of the library."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "When does the chemistry lab start?",
+       "options": [
+        "At two o'clock, I think.",
+        "Chemistry is my favorite subject.",
+        "The lab is very clean.",
+        "It started chemistry."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Can I borrow your notes from Monday?",
+       "options": [
+        "I borrowed them on Monday.",
+        "Monday is always a busy day.",
+        "Sure, I'll send you a photo of them.",
+        "The notes are on the paper."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "The seats are blue.",
+        "No, go ahead.",
+        "Yes, I'm taking a class.",
+        "I took the seat yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "Pretty relaxing, thanks.",
+        "It will be relaxing.",
+        "The week ends on Sunday.",
+        "I'll have one next weekend."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Did you hear back about the internship?",
+       "options": [
+        "I'll hear the internship tomorrow.",
+        "My back hurts from sitting all day.",
+        "The internship was heard last year.",
+        "Not yet, but they said I'd know by Friday."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Should we meet before or after the review session?",
+       "options": [
+        "Before works better for me.",
+        "I should review it.",
+        "We met after it.",
+        "The session reviewed chapter four."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "The bookstore ran out of the textbook.",
+       "options": [
+        "They will run out yesterday.",
+        "Maybe you can find a used copy online.",
+        "The text is in the book.",
+        "I ran to the bookstore this morning."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why wasn't Professor Kim in class today?",
+       "options": [
+        "Why will she be there?",
+        "Class is today at ten.",
+        "Professor Kim teaches the class.",
+        "She emailed us that she's at a conference."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you mind closing the window?",
+       "options": [
+        "The window was closed by me.",
+        "I didn't mind the window.",
+        "Not at all. It is getting cold.",
+        "Yes, I minded it."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand with these boxes.",
+       "options": [
+        "I used my hand yesterday.",
+        "The boxes are made of cardboard.",
+        "Sure, where do you want them?",
+        "Your hands are full of boxes."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Don't tell me the shuttle's late again.",
+       "options": [
+        "Afraid so. It's stuck in traffic.",
+        "Tell me again later.",
+        "Okay, I won't tell you about the shuttle.",
+        "The shuttle was being late."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm still on the fence about joining the debate team.",
+       "options": [
+        "Be careful not to fall off the fence.",
+        "The fence needs to be painted.",
+        "Debate teams were joined.",
+        "What's holding you back?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare phone charger, would you?",
+       "options": [
+        "No, I wouldn't happen.",
+        "I happen to be charging.",
+        "I think there's one in my backpack.",
+        "Spare time is important to me."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "That presentation went better than I expected.",
+       "options": [
+        "See? All that practice paid off.",
+        "I expected to present.",
+        "It will go better tomorrow.",
+        "Presentations are expected in class."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Getting feedback on a resume",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, welcome to the career center. You must be Daniel. Your email said you wanted someone to look at your resume?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes. I'm applying for a summer internship at an engineering firm, and the deadline is next Friday. I'm worried my resume looks kind of empty."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Let's see. You've listed your classes and your part-time job at the campus café. But I don't see the robotics club. Weren't you a member?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I am, actually. I'm the treasurer this year. I just didn't think it was related to a job."
+     },
+     {
+      "speaker": "Woman",
+      "text": "It's very related. You manage the club's budget, right? And you help build robots for competitions. Engineering firms love that kind of hands-on experience."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh, I never thought of it that way. Should I put it under work experience?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'd create a new section called Leadership and Activities. Then describe what you did with strong action verbs, like \"managed a two-thousand-dollar budget.\""
+     },
+     {
+      "speaker": "Man",
+      "text": "That sounds much better. What about the café job? It has nothing to do with engineering."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Keep it. It shows you're reliable and can work under pressure. Just shorten it to two lines."
+     },
+     {
+      "speaker": "Man",
+      "text": "Got it. Should I come back after I revise it?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, book another appointment online. Wednesday would give you time for final changes before Friday."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man visit the career center?",
+       "options": [
+        "To find a part-time job on campus",
+        "To sign up for the robotics club",
+        "To ask about changing his major",
+        "To get advice on his resume for an internship"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the woman suggest that the man add to his resume?",
+       "options": [
+        "His work in the robotics club",
+        "A longer list of his classes",
+        "A photo of himself",
+        "A letter from his café manager"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When does the woman suggest that the man come back?",
+       "options": [
+        "On Wednesday",
+        "On Friday",
+        "Next semester",
+        "Later the same day"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why did the man leave the robotics club off his resume?",
+       "options": [
+        "He thought it would make the resume too long.",
+        "He had only joined it recently.",
+        "He was no longer a member.",
+        "He did not think it was related to a job."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the woman say about the café job?",
+       "options": [
+        "He should describe it in much more detail.",
+        "He should move it to the Leadership and Activities section.",
+        "He should remove it completely.",
+        "He should keep it but describe it more briefly."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the woman mention \"managed a two-thousand-dollar budget\"?",
+       "options": [
+        "To give an example of describing an activity with an action verb",
+        "To show how much money the club usually spends",
+        "To suggest that the man apply for a job in finance",
+        "To question whether the man really was the treasurer"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the man at the beginning of the conversation?",
+       "options": [
+        "He has applied to many engineering firms before.",
+        "He does not want to work in engineering.",
+        "He underestimates the value of some of his experiences.",
+        "He has already been offered the internship."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the woman recommend coming back on Wednesday?",
+       "options": [
+        "So he can attend an internship workshop first",
+        "So he has time to make final changes before the deadline",
+        "Because she is not available until next week",
+        "Because the career center is closed on Friday"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the woman imply about engineering firms?",
+       "options": [
+        "They value practical experience outside the classroom.",
+        "They are not interested in part-time jobs at all.",
+        "They prefer resumes that list only courses.",
+        "They only hire students who hold leadership positions."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "Why many songbirds migrate at night",
+    "text": "Today I want to talk about something that surprises a lot of people: most songbirds, such as warblers and thrushes, migrate at night. You might think flying in the dark would be harder, so why do they do it? Scientists have proposed several explanations, and they probably all play a part.\n\nFirst, consider the air itself. At night the air is usually cooler and calmer. Flying is hard work, and it produces a lot of body heat. In cool air, a small bird can get rid of that heat without losing as much water through breathing. Calm air also means less turbulence, so the bird uses less energy to stay on course.\n\nSecond, there's safety. Many hawks and falcons hunt during the day, using their sharp eyesight. A small bird crossing open country in daylight would be an easy target.\n\nThird, and this is the part I find most clever, night travel frees up the daytime for eating. A migrating bird burns through its fat reserves quickly. By flying at night, it can land in the morning, spend the whole day searching for insects and seeds, and then take off again after sunset.\n\nFinally, how do they find their way in the dark? In the 1960s, a researcher named Stephen Emlen placed indigo buntings in a planetarium. When he changed the pattern of stars on the ceiling, the birds changed the direction they tried to fly. This suggested that they use the stars as a compass, along with other cues such as Earth's magnetic field."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "How planetariums are used to teach astronomy",
+        "Reasons that many songbirds migrate at night",
+        "Why hawks and falcons migrate",
+        "How songbirds build their nests"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, what is one benefit of cool night air?",
+       "options": [
+        "Birds do not need to eat during the trip.",
+        "Birds can fly much higher.",
+        "Birds lose less water while getting rid of body heat.",
+        "Birds can see insects more easily."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why is flying during the day dangerous for small birds?",
+       "options": [
+        "Strong daytime winds push them off course.",
+        "Other birds fight them for space.",
+        "The sun can damage their eyes.",
+        "Hawks and falcons hunt by sight during the day."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What did the birds in the planetarium do when the star pattern changed?",
+       "options": [
+        "They stopped trying to fly.",
+        "They changed the direction they tried to fly.",
+        "They flew toward the brightest star.",
+        "They began singing loudly."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention warblers and thrushes?",
+       "options": [
+        "As examples of birds that hunt other birds",
+        "As examples of songbirds that migrate at night",
+        "To compare birds that migrate with birds that do not",
+        "To show which birds were used in the planetarium study"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, how does calm night air help migrating birds?",
+       "options": [
+        "They use less energy to stay on course.",
+        "They can hear one another more clearly.",
+        "They can find food while flying.",
+        "They can hide from predators in the clouds."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What do night-migrating birds typically do during the day?",
+       "options": [
+        "Search for food to rebuild their energy reserves",
+        "Fly at low altitudes to avoid predators",
+        "Practice navigation by watching the sun",
+        "Sleep in large groups for safety"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What did Emlen's experiment suggest?",
+       "options": [
+        "Birds rely only on Earth's magnetic field.",
+        "Young birds cannot migrate alone.",
+        "Birds need moonlight to migrate.",
+        "Birds can use the stars to find direction."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor say that the explanations \"probably all play a part\"?",
+       "options": [
+        "To indicate that no single explanation fully accounts for night migration",
+        "To argue that the explanations contradict one another",
+        "To suggest that scientists have not studied the question carefully",
+        "To show that the question has finally been answered"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about a songbird that migrated only during the day?",
+       "options": [
+        "It would lose less water than birds flying at night.",
+        "It would never need to stop and rest.",
+        "It would be safer from hawks and falcons.",
+        "It would have less time to find food along the way."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor describe the planetarium experiment?",
+       "options": [
+        "To explain why birds avoid flying on cloudy nights",
+        "To argue that the magnetic field is unimportant",
+        "To provide evidence for one way birds navigate in the dark",
+        "To show that birds are attracted to bright lights"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the professor's attitude toward the explanation involving feeding?",
+       "options": [
+        "The professor doubts that it is correct.",
+        "The professor believes it applies only to large birds.",
+        "The professor finds it especially clever.",
+        "The professor thinks it is the least important reason."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going after class?",
+       "answer": "I have a meeting with my academic advisor",
+       "distractor": "had"
+      },
+      {
+       "context": "What did you think of the new cafeteria?",
+       "answer": "the pasta was much better than I expected",
+       "distractor": "good"
+      },
+      {
+       "context": "Can you help me move this weekend?",
+       "answer": "sure what time do you want me to come",
+       "distractor": "does"
+      },
+      {
+       "context": "Why are you studying so late?",
+       "answer": "because my history exam was moved to tomorrow",
+       "distractor": "move"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Have you decided which class to take next semester?",
+       "answer": "I'm still waiting to hear if the seminar has space",
+       "distractor": "waited"
+      },
+      {
+       "context": "Why did Sarah leave the meeting early?",
+       "answer": "she had a doctor's appointment that she couldn't reschedule",
+       "distractor": "can't"
+      },
+      {
+       "context": "Did the professor accept your late paper?",
+       "answer": "she told me I would lose ten percent of my grade",
+       "distractor": "said"
+      },
+      {
+       "context": "How do you like living off campus?",
+       "answer": "I like having my own kitchen to cook in",
+       "distractor": "cooking"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why didn't you join us at the concert last night?",
+       "answer": "I was finishing a paper that was due this morning",
+       "distractor": "finished"
+      },
+      {
+       "context": "Is the new library app any good?",
+       "answer": "it's not nearly as easy to use as the old one",
+       "distractor": "more"
+      },
+      {
+       "context": "What did the advisor say about your schedule?",
+       "answer": "she wanted to know whether I had taken statistics yet",
+       "distractor": "taking"
+      },
+      {
+       "context": "Are you still thinking about studying abroad?",
+       "answer": "the program I'm interested in requires two years of Spanish",
+       "distractor": "require"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You are taking an online statistics course. The video for this week's lecture will not play on the course website, and a quiz on that material is due on Friday.",
+    "recipient": "Professor Lin, your statistics instructor",
+    "points": [
+     "Explain the problem with the lecture video",
+     "Describe what you have already tried to fix it",
+     "Ask for a solution before the quiz is due"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Volunteering at a food bank",
+    "sentences": [
+     "Thank you for volunteering with us today.",
+     "Please put on gloves before you touch any food.",
+     "Canned goods go on the shelves near the back wall.",
+     "Check the date on each item and set aside anything that has expired.",
+     "If you are not sure where something belongs, just ask one of the team leaders.",
+     "We will take a short break at eleven, and there are snacks and water waiting in the kitchen."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Food and cooking",
+    "questions": [
+     "Tell me about a meal you know how to cook. Who taught you to make it?",
+     "Do you prefer eating at home or eating out? Why?",
+     "Some people think all schools should teach students how to cook healthy meals. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
