@@ -1,0 +1,913 @@
+{
+ "id": "2026-12-01",
+ "date": "2026-12-01",
+ "version": 1,
+ "createdAt": "2026-12-01T09:51:06Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-01T09:52:44Z",
+  "mismatches": 6,
+  "fixed": [
+   "1 key mismatch + 5 flags in round 1; 2 flags in round 2",
+   "R0 4.5 blank 'These' (These/Those) -> blank moved to 'particles'; round 2 'transfer/transmit' -> blank moved to 'collisions'",
+   "R1 4.5 q2 keyed option reworded ('only some weekdays' -> 'just a few weekdays')",
+   "W0 3.5 #2 context changed to 'How was the movie last night?'",
+   "W0 4.5 #0 distractor 'enjoy' also fit -> new item (computer science classes / interested)",
+   "W0 5.5 #3 two clause orders -> new item (spring schedule / busier)"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How lightning forms"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Lightning is a giant spark of electricity in the sky. Inside a storm cloud, small {pie|ces} of {i|ce} move {u|p} and {do|wn} and {h|it} each {ot|her}. These {hi|ts} give {t|he} pieces {a|n} {elec|tric} charge. Light pieces with a positive charge rise to the top of the cloud, while heavier pieces with a negative charge stay near the bottom. When the difference becomes too large, electricity jumps through the air as a bright flash. The flash heats the air very quickly, and this makes the loud sound we call thunder."
+    },
+    "4.5": {
+     "paragraph": "Lightning forms when electric charges build up inside a storm cloud. Strong winds {ca|rry} tiny ice {crys|tals} and soft {ha|il} up and {do|wn}, causing {th|em} to {col|lide} again {a|nd} again. These {colli|sions} transfer electric {cha|rge} between the {part|icles}. Lighter crystals become positively charged and are carried to the top of the cloud, whereas heavier hail collects a negative charge near the bottom. Once the separation grows large enough, a powerful spark leaps across the gap, heating the air so quickly that it expands with the boom we hear as thunder."
+    },
+    "5.5": {
+     "paragraph": "Lightning is the dramatic result of charge separation within a thunderstorm. Powerful {updr|afts} hurl {i|ce} crystals {aga|inst} heavier {pel|lets} of {so|ft} hail, {a|nd} each {coll|ision} {str|ips} {elec|trons} from {o|ne} particle and deposits them on another. Lightweight, positively charged crystals are swept toward the summit of the cloud, while the denser, negatively charged hail accumulates below. When this imbalance finally overwhelms the insulating capacity of the air, a discharge surges through it, momentarily heating the channel to temperatures several times hotter than the surface of the sun."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Community board post",
+    "text": "Ride Share Wanted: Weekday Mornings\n\nHi neighbors! I'm Priya in Building C. I start a new job at Riverside Medical Center on Monday, December 14, and my shift begins at 7:00 a.m. My car is in the repair shop until at least the end of the month, so I'm looking for someone who drives that way in the morning.\n\nI can leave the building any time after 6:15. I'm happy to pay $5 per trip for gas, and I can also pay for parking on the days you drive me. I'll take the bus home in the afternoon, so I only need a morning ride.\n\nIf you can help even two or three days a week, please text me at 555-0148 or leave a note in mailbox C-12. Thanks!"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why did Priya write this post?",
+       "options": [
+        "To offer rides to her neighbors",
+        "To sell her car to a neighbor",
+        "To find a ride to work in the morning",
+        "To find a new apartment in Building C"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When does Priya start her new job?",
+       "options": [
+        "On December 14",
+        "On her first day back from vacation",
+        "On December 7",
+        "At the end of the month"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How will Priya get home from work?",
+       "options": [
+        "By walking",
+        "By bus",
+        "In her own car",
+        "With a coworker"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is true about Priya's car?",
+       "options": [
+        "It cannot be parked at the medical center.",
+        "It is being repaired.",
+        "She recently sold it.",
+        "She lends it to a neighbor."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does Priya offer a driver?",
+       "options": [
+        "A free meal after each trip",
+        "Rides home in the afternoon",
+        "Help with repairs to the driver's car",
+        "Money for gas and parking"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about Priya?",
+       "options": [
+        "She plans to move out of Building C.",
+        "She would be glad to get a ride on just a few weekdays.",
+        "She has worked at the medical center for years.",
+        "She does not have a mobile phone."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does Priya mention that she can leave \"any time after 6:15\"?",
+       "options": [
+        "To explain why she will be late for her shift",
+        "To describe when her shift ends",
+        "To show that she is flexible about when to leave",
+        "To point out when the bus arrives"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which neighbor would be most able to help Priya?",
+       "options": [
+        "One who drives past the medical center around 6:30 a.m. on Tuesdays and Thursdays",
+        "One who leaves for work at 7:30 a.m. every weekday",
+        "One who drives home from the medical center area every evening",
+        "One who can drive her anywhere on Saturdays and Sundays"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about Priya's plans after her car is fixed?",
+       "options": [
+        "She will begin working evening shifts.",
+        "She will keep paying for a driver's parking.",
+        "She will probably no longer need a ride.",
+        "She will start driving her neighbors to work."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Mangrove Forests at the Edge of the Sea",
+    "text": "Mangroves are trees and shrubs that grow along tropical and subtropical coastlines, in the zone where land meets the sea. Few plants can survive there. Twice a day the tide covers the ground with salt water, and the muddy soil contains very little oxygen. Mangroves cope with these harsh conditions in several ways. Some species block most of the salt at their roots, while others absorb it and then release it through special glands in their leaves. Many also grow roots that rise above the mud, allowing them to take in oxygen directly from the air.\n\nThese adaptations allow mangroves to form forests that are extremely valuable to coastal communities. Their dense, tangled roots slow incoming waves and reduce the energy of storm surges, which helps protect villages and farmland behind them. The roots also trap sediment carried by rivers and tides, so the shoreline is less likely to wash away. In addition, the calm, sheltered water among the roots serves as a nursery where young fish and shrimp can feed and hide from predators.\n\nDespite these benefits, large areas of mangrove forest have been cleared over the past several decades, often to make room for shrimp farms, cities, and tourist resorts. Today, many countries are replanting mangroves, recognizing that a healthy forest can sometimes protect a coast more cheaply than a concrete sea wall."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How mangroves survive in difficult conditions and why they are important",
+        "How shrimp farms are built along tropical coasts",
+        "Why tropical storms are becoming stronger",
+        "How engineers design concrete sea walls"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 1, what is one problem plants face where mangroves grow?",
+       "options": [
+        "The soil has very little oxygen.",
+        "The ground is always dry.",
+        "There is too little sunlight.",
+        "The water is too cold."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"dense\" in the passage is closest in meaning to",
+       "options": [
+        "short",
+        "dark",
+        "weak",
+        "thick"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, how do mangroves help young fish?",
+       "options": [
+        "They keep large fish out of the rivers.",
+        "They provide calm water where the fish can hide.",
+        "They make the water warmer in winter.",
+        "They give the fish salt from their leaves."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, why have many mangrove forests been cleared?",
+       "options": [
+        "To build concrete sea walls",
+        "To use the wood for building boats",
+        "To make room for farms, cities, and resorts",
+        "Because the trees were damaged by disease"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that the tide covers the ground twice a day?",
+       "options": [
+        "To explain why the coast is a difficult place for plants to live",
+        "To describe how fishermen choose when to work",
+        "To explain how sediment is removed from the shore",
+        "To show that mangroves need a lot of fresh water"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 1, what do some mangrove species do with salt?",
+       "options": [
+        "Store it in their seeds",
+        "Change it into oxygen",
+        "Release it through glands in their leaves",
+        "Send it deep into the mud through their roots"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"cope\" in the passage is closest in meaning to",
+       "options": [
+        "compete",
+        "deal",
+        "grow",
+        "disappear"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, all of the following are benefits of mangrove roots EXCEPT",
+       "options": [
+        "sheltering young fish and shrimp",
+        "trapping sediment",
+        "providing wood for local buildings",
+        "slowing incoming waves"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about coasts where mangrove forests have been cleared?",
+       "options": [
+        "They may suffer more damage from storms.",
+        "They will become cooler and drier.",
+        "They no longer need any sea walls.",
+        "They will soon have more young fish."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the relationship between paragraph 2 and paragraph 1?",
+       "options": [
+        "Paragraph 2 gives the history of the research described in paragraph 1.",
+        "Paragraph 2 challenges the explanation given in paragraph 1.",
+        "Paragraph 2 describes a different kind of tree from the one in paragraph 1.",
+        "Paragraph 2 explains how the plants described in paragraph 1 benefit coastal communities."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2? \"Their dense, tangled roots slow incoming waves and reduce the energy of storm surges, which helps protect villages and farmland behind them.\"",
+       "options": [
+        "Mangrove roots grow more densely in places where villages and farms are protected.",
+        "Storm surges are strong enough to destroy mangrove roots and the villages behind them.",
+        "By weakening waves and storm surges, mangrove roots help shield the land behind them.",
+        "Villages and farmland are often built among mangrove roots to avoid storm surges."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"sheltered\" in the passage is closest in meaning to",
+       "options": [
+        "shallow",
+        "protected",
+        "salty",
+        "crowded"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the countries that are replanting mangroves?",
+       "options": [
+        "They are mainly interested in mangroves as a source of wood.",
+        "They plan to remove all of their existing sea walls.",
+        "They believe natural defenses can have advantages over some human-made structures.",
+        "They have decided to close their shrimp farms completely."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Based on the passage, where would mangroves be LEAST likely to grow naturally?",
+       "options": [
+        "On a muddy tropical shore",
+        "Along a cold northern coastline",
+        "At the mouth of a river in a warm region",
+        "On a subtropical coast flooded by the tide"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Is the library open on Sunday?",
+       "options": [
+        "The library is very quiet.",
+        "I read a lot on weekends too.",
+        "Yes, from noon until eight.",
+        "I opened the book on Sunday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "Sure, I'm really hungry.",
+        "Yes, I got it yesterday.",
+        "The class was very long.",
+        "I had class after lunch."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "I'll buy one tomorrow.",
+        "My backpack is in my room.",
+        "Yes, I bought it.",
+        "At the campus bookstore."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "How long does it take to walk to the gym?",
+       "options": [
+        "I walked there yesterday.",
+        "About ten minutes.",
+        "The gym is very big.",
+        "It takes a long walk."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Did you finish the reading for today?",
+       "options": [
+        "I'm reading for today.",
+        "Almost. I just have a few pages left.",
+        "I will finish it yesterday.",
+        "I like to read novels."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Do you mind if I sit here?",
+       "options": [
+        "The seats are blue.",
+        "I don't mind the chair.",
+        "Not at all. Go ahead.",
+        "Yes, I sat here."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Why wasn't Professor Kim in class today?",
+       "options": [
+        "I wasn't in class yesterday.",
+        "Professor Kim was a class.",
+        "Because class is today.",
+        "I heard she's at a conference this week."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Have you registered for next semester yet?",
+       "options": [
+        "Not yet. My advisor still has to approve my schedule.",
+        "I'll be registered last week.",
+        "I've never been to that semester.",
+        "Next semester starts the register."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you tell me where the financial aid office is?",
+       "options": [
+        "It's on the second floor of the administration building.",
+        "Yes, I told you.",
+        "I could be financial.",
+        "Aid is very helpful."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Are you going to the concert tonight?",
+       "options": [
+        "Tonight is a concert.",
+        "I'd like to, but I have to work.",
+        "I'm going to the store.",
+        "I went to it tomorrow."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the bus is late again.",
+       "options": [
+        "Tell me about it. I've been waiting twenty minutes.",
+        "The bus is late again.",
+        "Buses are a type of public transportation.",
+        "Yes, I can believe it tomorrow."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare pen, would you?",
+       "options": [
+        "My pen spared me.",
+        "Pens happen to be sharp.",
+        "Sure, I think I have an extra one somewhere.",
+        "I wouldn't happen to."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm thinking about dropping my statistics class.",
+       "options": [
+        "I dropped my phone yesterday.",
+        "Statistics is a kind of math.",
+        "Really? Have you talked to the professor first?",
+        "I was thinking about it next week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "That presentation went better than I expected.",
+       "options": [
+        "It will go better yesterday.",
+        "The presentation room is upstairs.",
+        "I expected a presentation.",
+        "See? I told you there was nothing to worry about."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Mind giving me a hand with these boxes?",
+       "options": [
+        "No problem. Where do you want them?",
+        "Yes, I minded the boxes.",
+        "The boxes were given yesterday.",
+        "I have two hands."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Finding data for an economics paper",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi there. Can I help you find something?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I hope so. I'm writing a paper for my economics class about how rent prices have changed in small towns over the last twenty years. I've been searching online, but I keep finding news articles instead of actual numbers."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That happens a lot. News articles are fine for background, but for a research paper your professor will probably want the original data. Have you tried the library's data guide?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I didn't know there was one."
+     },
+     {
+      "speaker": "Woman",
+      "text": "It's linked on the library homepage under Research Help. It lists government databases that publish housing statistics, and most of them let you download the numbers as a spreadsheet."
+     },
+     {
+      "speaker": "Man",
+      "text": "That sounds perfect. But will they have information about really small towns? The ones I'm studying have fewer than five thousand people."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Some will and some won't. For very small places, the numbers are sometimes combined with the rest of the county. If that happens, I'd just explain it in your paper. There's no need to change your topic."
+     },
+     {
+      "speaker": "Man",
+      "text": "Okay, good. Is there anyone who could help me if I get stuck with the spreadsheets?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, our data specialist has drop-in hours on Wednesday afternoons. Bring your list of towns so she can check them quickly."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. I'll stop by on Wednesday, then. Thanks a lot."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the library?",
+       "options": [
+        "To return some books about economics",
+        "To get help finding data for a paper",
+        "To print a spreadsheet for his class",
+        "To ask about a job at the library"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Where can the man find the library's data guide?",
+       "options": [
+        "At the front desk",
+        "In a news article",
+        "On the library homepage",
+        "In his economics textbook"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the woman suggest the man bring to the data specialist?",
+       "options": [
+        "A copy of his finished paper",
+        "His professor's email address",
+        "A list of the towns he is studying",
+        "His economics textbook"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What problem does the man describe at the beginning?",
+       "options": [
+        "His searches mostly return news articles instead of data.",
+        "The library does not have any economics books.",
+        "His professor rejected his paper topic.",
+        "He cannot open spreadsheets on his computer."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the woman mention that numbers are sometimes combined with the county?",
+       "options": [
+        "To explain why rent is cheaper in small towns",
+        "To show that government databases are often wrong",
+        "To suggest that he study a large city instead",
+        "To warn him that data for very small towns may be limited"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will the man probably do on Wednesday?",
+       "options": [
+        "Change his paper topic",
+        "Call his professor about a deadline",
+        "Meet with the data specialist",
+        "Write a news article about rent"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the woman imply about news articles?",
+       "options": [
+        "His professor does not allow them at all.",
+        "They should not be the main source of data for his paper.",
+        "They are only available at the library.",
+        "They are more reliable than government databases."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the woman's opinion about the man changing his topic?",
+       "options": [
+        "She thinks his professor should decide.",
+        "She thinks it is unnecessary.",
+        "She thinks he should choose larger towns.",
+        "She thinks it is a good idea."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the man ask whether the databases include very small towns?",
+       "options": [
+        "He wants to compare small towns with large cities.",
+        "He plans to move to a small town after graduating.",
+        "He is concerned that the data may not cover the places in his study.",
+        "He thinks small towns have the highest rents."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Signing up for winter break housing",
+    "speaker": "Director of Residence Life",
+    "text": "Good evening, everyone. This is a reminder from the Office of Residence Life. All residence halls will close for winter break at noon on Saturday, December 19, and they will reopen on Sunday, January 10. If you need to stay on campus during the break, for example because you have a campus job or you are an international student traveling home later, you must sign up for winter housing by this Friday. The sign-up form is on the Residence Life website. Hayes Hall will be the only building open, so students who stay will move there for the break. There is no extra charge for winter housing. Please note that the dining halls will be closed, but Hayes Hall has a shared kitchen that you are welcome to use."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the announcement?",
+       "options": [
+        "To announce new dining hall hours",
+        "To explain how students can stay on campus during winter break",
+        "To introduce a new residence hall",
+        "To remind students about final exams"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When will the residence halls reopen?",
+       "options": [
+        "On December 19",
+        "This Friday",
+        "On January 10",
+        "At noon on Saturday"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Where will students who stay on campus live during the break?",
+       "options": [
+        "In a hotel near campus",
+        "In their usual rooms",
+        "In the dining hall",
+        "In Hayes Hall"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What must students do by Friday if they want to stay during the break?",
+       "options": [
+        "Move their things to Hayes Hall",
+        "Fill out a form online",
+        "Meet with the director in person",
+        "Pay an extra housing fee"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the speaker mention the kitchen in Hayes Hall?",
+       "options": [
+        "Because the dining halls will be closed",
+        "Because students must clean it before leaving",
+        "Because it was recently remodeled",
+        "Because it will be closed during the break"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the speaker say about the cost of winter housing?",
+       "options": [
+        "It is cheaper for students with campus jobs.",
+        "It does not cost anything extra.",
+        "It must be paid by this Friday.",
+        "It is included only for international students."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the speaker mention campus jobs and international students?",
+       "options": [
+        "To give examples of students who might need winter housing",
+        "To announce new job openings for the break",
+        "To explain who is not allowed to stay on campus",
+        "To describe who will work in Hayes Hall"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about students who stay in Hayes Hall over the break?",
+       "options": [
+        "They will return to their usual rooms on December 19.",
+        "They will have to pay for a meal plan.",
+        "They will be required to work in the kitchen.",
+        "They will probably prepare some of their own meals."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about students who normally live in other halls but stay for the break?",
+       "options": [
+        "They must leave campus by noon on December 19.",
+        "They can keep living in their usual rooms.",
+        "They will not be able to use a kitchen.",
+        "They will have to move to a different building temporarily."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Why were you late this morning?",
+       "answer": "my alarm did not go off on time",
+       "distractor": "does"
+      },
+      {
+       "context": "What are you doing this weekend?",
+       "answer": "I am going to visit my grandparents",
+       "distractor": "went"
+      },
+      {
+       "context": "How was the movie last night?",
+       "answer": "it was much longer than I thought it would be",
+       "distractor": "long"
+      },
+      {
+       "context": "Where should I put these books?",
+       "answer": "you can put them back on the top shelf",
+       "distractor": "puts"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why did you change your major?",
+       "answer": "I found my computer science classes much more interesting",
+       "distractor": "interested"
+      },
+      {
+       "context": "Is the study room free right now?",
+       "answer": "I think a group reserved it for the whole afternoon",
+       "distractor": "reserving"
+      },
+      {
+       "context": "How was your job interview?",
+       "answer": "they asked me questions I had never thought about",
+       "distractor": "ask"
+      },
+      {
+       "context": "Can you join us for dinner on Friday?",
+       "answer": "I would love to but I have to work that night",
+       "distractor": "loved"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Did the professor accept your late paper?",
+       "answer": "she gave me until Monday with no penalty",
+       "distractor": "given"
+      },
+      {
+       "context": "What made you decide to study abroad?",
+       "answer": "I wanted to experience living somewhere completely unfamiliar to me",
+       "distractor": "experienced"
+      },
+      {
+       "context": "Why is the chemistry lab closed today?",
+       "answer": "the ventilation system is being repaired by an outside company",
+       "distractor": "repairing"
+      },
+      {
+       "context": "Are you still thinking about running for student council?",
+       "answer": "I want to see how busy my spring schedule is",
+       "distractor": "busier"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Alvarez",
+    "course": "Economics",
+    "question": "In many countries, restaurant customers are expected to leave a tip for their server. Some people argue that restaurants should end tipping and pay servers higher wages instead, even if that means higher menu prices. Do you think restaurants should replace tipping with higher wages? Why or why not?",
+    "posts": [
+     {
+      "name": "Maya",
+      "text": "I think restaurants should end tipping. A server's income shouldn't depend on whether customers are in a good mood or how busy a particular night is. A steady wage would let workers plan their budgets. Also, customers would see the real price of a meal on the menu instead of doing math at the end."
+     },
+     {
+      "name": "Kevin",
+      "text": "I disagree. Tipping gives servers a reason to provide excellent service, because their extra effort is rewarded right away. Good servers can often earn more from tips than they would from a fixed wage. And if restaurants raised prices to cover higher pay, some customers might eat out less, which could hurt the same workers."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Picking up a package at the campus mail center",
+    "sentences": [
+     "Welcome to the campus mail center.",
+     "Did you get an email about a package?",
+     "Please show me your student ID card before we start.",
+     "Your package is quite large, so it's in the back room.",
+     "Packages that are not picked up within ten days are sent back to the sender.",
+     "If you're expecting more deliveries this month, you can sign up for text alerts on our website today."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Spending time outdoors",
+    "questions": [
+     "Tell me about a place outdoors where you like to spend time. What do you usually do there?",
+     "Do you prefer to spend your free time indoors or outdoors? Why?",
+     "Some people think schools should hold more classes outside. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
