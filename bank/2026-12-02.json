@@ -1,0 +1,941 @@
+{
+ "id": "2026-12-02",
+ "date": "2026-12-02",
+ "version": 1,
+ "createdAt": "2026-12-02T09:53:10Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-02T09:53:11Z",
+  "mismatches": 1,
+  "fixed": [
+   "R0 5.5 narr|owing: solver answered 'narrower' (miscounted blanks); key confirmed correct, no change",
+   "W0 3.5 i3: distractor 'says' replaced by 'tells' (says/said both grammatical)",
+   "L2 5.5 q0: options reworded to avoid assuming speaker gender"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How spiders make silk"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Spiders make silk inside their bodies using special glands. The silk {sta|rts} as a {liq|uid}, but it {bec|omes} a {so|lid} {thr|ead} when the {spi|der} {pu|lls} it out. Spiders {u|se} this thread for {ma|ny} {jo|bs}. They build webs to catch insects, and they wrap their eggs to keep them safe. Some young spiders even let the wind carry them on long threads to new homes. Silk is very light, but it is also surprisingly strong for its size."
+    },
+    "4.5": {
+     "paragraph": "Spider silk is produced by glands in the spider's abdomen. Inside these {gla|nds}, the silk {exi|sts} as a {pro|tein} {solu|tion} that {har|dens} into {fi|ber} as the {spi|der} {dr|aws} it out through {ti|ny} {noz|zles} called spinnerets. Most species can produce several different types of silk, each suited to a particular purpose. Sticky threads capture prey, while tougher lines form the frame of a web and serve as safety ropes. Researchers admire this material because, relative to its weight, it can be stronger than steel."
+    },
+    "5.5": {
+     "paragraph": "The silk of orb-weaving spiders is synthesized as a concentrated protein solution stored in specialized abdominal glands. As this {liq|uid} {pas|ses} through {narr|owing} ducts, its {mole|cules} {al|ign} and {dehy|drate}, {transf|orming} almost {inst|antly} into a {so|lid} {fi|ber}. Because individual species can deploy up to seven distinct silks, each with characteristic mechanical properties, spiders effectively manufacture a toolkit of materials. Dragline silk, in particular, combines high tensile strength with remarkable elasticity, a pairing that engineers have struggled to replicate synthetically."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Riverside Community Arts Center\nTo: Dana Whitfield\nSubject: Your registration: Beginner Pottery (Thursdays)\n\nHi Dana,\n\nThank you for registering for Beginner Pottery. Your class meets on Thursdays from 6:30 to 8:30 p.m. for six weeks, starting January 8, in Studio B on the second floor.\n\nAll clay and glazes are included in your fee. Please bring an old towel and wear clothes that can get dirty. Long fingernails make it hard to shape clay on the wheel, so we recommend keeping them short.\n\nIf you miss a class, you may attend the Saturday open studio from 1:00 to 3:00 p.m. that same week at no extra cost. Refunds are available until January 2.\n\nSee you soon!\nMarcus Lee, Program Coordinator"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the email?",
+       "options": [
+        "To confirm that Dana has signed up for a class",
+        "To invite Dana to teach a pottery class",
+        "To ask Dana to pay a late registration fee",
+        "To announce the opening of a new pottery studio"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Where will the class meet?",
+       "options": [
+        "In Studio A on the first floor",
+        "In Marcus Lee's office",
+        "In the center's outdoor courtyard",
+        "In Studio B on the second floor"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the email, what is included in the class fee?",
+       "options": [
+        "A pottery wheel to take home",
+        "Clay and glazes",
+        "Clothes for working with clay",
+        "An old towel"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the email ask Dana to bring to class?",
+       "options": [
+        "A copy of her receipt",
+        "A set of glazes",
+        "Her own clay",
+        "An old towel"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can Dana do if she misses a Thursday class?",
+       "options": [
+        "Join the next six-week session for free",
+        "Ask for a refund for that class only",
+        "Pay for a private lesson with the coordinator",
+        "Attend the open studio on Saturday of that week"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the email mention fingernails?",
+       "options": [
+        "Long nails can damage the finished pottery.",
+        "The center does not allow students with long nails to register.",
+        "Long nails can make it difficult to work on the pottery wheel.",
+        "Students must wear gloves when they use glazes."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the Saturday open studio?",
+       "options": [
+        "Registered students can use it to make up a missed class without paying more.",
+        "It is taught by Marcus Lee each week.",
+        "It is intended mainly for advanced pottery students.",
+        "It will replace the Thursday class during January."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "If Dana decides on January 5 that she cannot take the class, what will most likely happen?",
+       "options": [
+        "She will be moved to the Saturday open studio.",
+        "She will not be able to get her money back.",
+        "She will receive a full refund of her fee.",
+        "She will have to attend the first class before canceling."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which student is following the advice in the email?",
+       "options": [
+        "A student who trims her nails before the first class",
+        "A student who wears brand-new white clothes to class",
+        "A student who buys her own clay before the class begins",
+        "A student who arrives at the first class on January 2"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Origins of Paper Money in China",
+    "text": "For most of history, people paid for goods with valuable objects such as shells, salt, or metal coins. In China during the Tang dynasty (618-907), merchants who traded over long distances faced a practical problem: strings of copper coins were extremely heavy. To avoid carrying them, traders began leaving their coins with trusted agents and receiving paper certificates in return. These certificates could be exchanged for coins in another city, so they functioned as an early form of money.\n\nBy the early eleventh century, private shops in the province of Sichuan were issuing notes called jiaozi, which circulated widely because the iron coins used there were especially bulky. However, some issuers printed more notes than they could actually redeem, and disputes followed. In the 1020s, the Song government took control of the system and began printing official notes itself. To prevent forgery, officials used complex designs, secret marks, and special paper.\n\nGovernment control brought new risks. During wars, rulers sometimes printed large quantities of notes to pay their armies, and the value of the paper fell sharply. Nevertheless, the Chinese experiment demonstrated a powerful idea: money could be valuable not because of what it was made of, but because people trusted that others would accept it."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How Tang merchants became wealthy",
+        "Why copper coins were invented in China",
+        "How paper money developed in China",
+        "Why Sichuan had so many shops"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, why did merchants begin using paper certificates?",
+       "options": [
+        "Copper coins were too heavy to carry over long distances.",
+        "Paper was more valuable than copper at that time.",
+        "Agents in other cities refused to accept coins.",
+        "The government did not allow merchants to use coins."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"bulky\" in the passage is closest in meaning to",
+       "options": [
+        "cheap and common",
+        "large and heavy",
+        "old and broken",
+        "bright and shiny"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what did the Song government do?",
+       "options": [
+        "It began printing official notes.",
+        "It paid merchants to travel to Sichuan.",
+        "It stopped the use of all iron coins.",
+        "It closed the private shops in every province."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, what sometimes happened during wars?",
+       "options": [
+        "Rulers printed many notes, and the notes lost value.",
+        "Coins were made lighter so soldiers could carry them.",
+        "Paper became too expensive to use for money.",
+        "Merchants stopped traveling between cities."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention shells, salt, and metal coins in paragraph 1?",
+       "options": [
+        "To argue that coins were better than paper",
+        "To show that salt was more valuable than metal",
+        "To give examples of things used as money before paper money",
+        "To explain how Tang certificates were made"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, why did jiaozi circulate widely in Sichuan?",
+       "options": [
+        "The iron coins used in the region were especially bulky.",
+        "Copper coins were not allowed in the region.",
+        "The government required all merchants to use them.",
+        "They were printed on special paper that lasted a long time."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"circulated\" in the passage is closest in meaning to",
+       "options": [
+        "were passed around",
+        "were destroyed",
+        "were printed",
+        "were hidden"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 2 about some private issuers of jiaozi?",
+       "options": [
+        "They could not exchange all of their notes for coins when asked.",
+        "They wanted the government to ban paper notes.",
+        "They worked for the government of the Tang dynasty.",
+        "They invented the first methods of preventing forgery."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, why did officials use complex designs and special paper?",
+       "options": [
+        "To make the notes difficult to copy",
+        "To make the notes lighter than coins",
+        "To make the notes last through wars",
+        "To make the notes attractive to collectors"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "How does paragraph 3 relate to paragraph 2?",
+       "options": [
+        "It returns to the earlier Tang period to explain where the notes came from.",
+        "It explains how the government finally solved the problem of forgery.",
+        "It gives evidence that contradicts the claims made in paragraph 2.",
+        "It describes a problem that followed the developments in paragraph 2 and then states a broader lesson."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following best expresses the essential information in the sentence \"However, some issuers printed more notes than they could actually redeem, and disputes followed\"?",
+       "options": [
+        "Because issuers redeemed all of their notes, the disputes soon ended.",
+        "Conflicts arose because some issuers created more notes than they could exchange for coins.",
+        "Disputes among issuers forced them to print more notes than before.",
+        "Some issuers refused to print any notes, which led to disagreements."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"redeem\" in the passage is closest in meaning to",
+       "options": [
+        "design",
+        "exchange for coins",
+        "sell to the public",
+        "keep a record of"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the value of paper notes?",
+       "options": [
+        "It usually increased during times of war.",
+        "It was determined by the quality of the paper.",
+        "It was always equal to the value of copper coins.",
+        "It depended largely on public confidence in the notes."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the author mention that the Song government \"took control of the system\"?",
+       "options": [
+        "To criticize the merchants of Sichuan for their greed",
+        "To show a shift from private to official issuing of notes",
+        "To explain why iron coins became lighter",
+        "To suggest that the government invented the Tang certificates"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know what time the library closes tonight?",
+       "options": [
+        "Yes, I closed my book already.",
+        "I think it stays open until ten.",
+        "I read there last night.",
+        "The library is a big building."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Would you like to grab lunch after class?",
+       "options": [
+        "Sure. Where do you want to go?",
+        "Lunch is my favorite word.",
+        "The class was really long yesterday.",
+        "I grabbed my bag this morning."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Excuse me, is this seat taken?",
+       "options": [
+        "I took the bus here today.",
+        "I will take it to class later.",
+        "No, go ahead and sit down.",
+        "The seats are blue and soft."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How did your chemistry test go?",
+       "options": [
+        "Better than I expected.",
+        "I'll go to the test by bus.",
+        "Chemistry is a kind of science.",
+        "It goes on the second floor."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Can you help me move this table?",
+       "options": [
+        "I can help you yesterday.",
+        "Sure. Which end should I lift?",
+        "The table is made of wood.",
+        "I moved here last year."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "My ID number is very long.",
+        "Did you check your jacket pocket?",
+        "I found a nice place to study.",
+        "Anywhere is fine with me."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Are you going to the career fair on Friday?",
+       "options": [
+        "I'm planning to, if my lab ends on time.",
+        "I went to a fair with my family.",
+        "Friday is my favorite day of the week.",
+        "My career is going very well."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "The printer in the computer lab is out of paper again.",
+       "options": [
+        "I printed it again last week.",
+        "I'll let the front desk know.",
+        "Paper is made from trees.",
+        "The lab report is due again."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why don't we split the cost of the pizza?",
+       "options": [
+        "It doesn't cost anything to call.",
+        "I split my time between two jobs.",
+        "Because the pizza was too cold.",
+        "Good idea. That's about eight dollars each."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Has the professor posted our grades yet?",
+       "options": [
+        "She posted a letter to her family.",
+        "Grades are important to students.",
+        "Not yet. She said maybe by Monday.",
+        "I'll post my photos online later."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped with papers this week. Any chance we could push our meeting back?",
+       "options": [
+        "I pushed the door, but it was locked.",
+        "We met in this room last time.",
+        "Sure, the papers are on my desk.",
+        "No problem. How does next Tuesday sound?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "Spare time is hard to find these days.",
+        "Actually, I do. Here you go.",
+        "I happened to see him yesterday.",
+        "It wouldn't happen again."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I could have sworn the shuttle came at eight fifteen.",
+       "options": [
+        "I swear I'll come with you tomorrow.",
+        "Shuttles are usually faster than buses.",
+        "It will come at eight fifteen last week.",
+        "They changed the schedule last week. It's eight twenty-five now."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "If I were you, I'd start on that project sooner rather than later.",
+       "options": [
+        "You're right. I'll start outlining it tonight.",
+        "If I were taller, I'd play basketball.",
+        "I started it after it was already finished.",
+        "The project room is down the hall."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Don't tell me the café is closed again.",
+       "options": [
+        "Afraid so. They're renovating until next week.",
+        "The café is close to the library.",
+        "I'll tell you about it tomorrow.",
+        "I didn't tell anyone about it."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Borrowing a camera from the media center",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I need to borrow a video camera for a class project. Is this the right place?"
+     },
+     {
+      "speaker": "Man",
+      "text": "It is. Do you have a reservation? Most of our cameras are booked through the website."
+     },
+     {
+      "speaker": "Woman",
+      "text": "No, I didn't know I needed one. My group has to film interviews on Thursday afternoon."
+     },
+     {
+      "speaker": "Man",
+      "text": "Let me check. We have one camera left for Thursday, but it doesn't come with a microphone."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Is that a problem? We're interviewing people inside the student center."
+     },
+     {
+      "speaker": "Man",
+      "text": "It could be. The student center gets noisy, and the camera's built-in microphone picks up everything. I'd suggest borrowing a separate microphone from the audio desk downstairs."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay, I'll do that. How long can I keep the camera?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Forty-eight hours. If you return it late, you lose borrowing privileges for two weeks."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's fine. We should be done by Thursday evening. Do I need to pay anything?"
+     },
+     {
+      "speaker": "Man",
+      "text": "No, it's free for students, but you'll need to sign a form saying you'll cover any damage. And please charge the battery before you bring it back."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Got it. Can I reserve it now?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Sure. I just need your student ID, and I'll put your name on it."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the media center?",
+       "options": [
+        "To interview a staff member",
+        "To borrow a video camera",
+        "To return a microphone",
+        "To sign up for a film class"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What problem does the man mention about the camera?",
+       "options": [
+        "It costs money to borrow.",
+        "Its battery does not work.",
+        "It must be returned the same day.",
+        "It does not come with a microphone."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man ask the woman for at the end?",
+       "options": [
+        "A reservation number",
+        "A payment",
+        "Her student ID",
+        "Her group's video"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the man suggest borrowing a separate microphone?",
+       "options": [
+        "The woman's professor asked for better sound.",
+        "The audio desk requires students to borrow one.",
+        "The camera cannot record any sound.",
+        "The place where the woman will film may be noisy."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will happen if the woman returns the camera late?",
+       "options": [
+        "She will not be allowed to borrow equipment for two weeks.",
+        "She will have to pay a fine.",
+        "Her group will lose points on the project.",
+        "She will have to pay for repairs."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the woman?",
+       "options": [
+        "She works part-time at the audio desk.",
+        "She has borrowed cameras from the center many times.",
+        "She plans to film her interviews outdoors.",
+        "She did not know that cameras are usually reserved online."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the cameras at the media center?",
+       "options": [
+        "They are in high demand among students.",
+        "They are rarely borrowed by students.",
+        "They can be borrowed for a full week.",
+        "They all come with separate microphones."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man say, \"The student center gets noisy\"?",
+       "options": [
+        "To complain about students who talk too loudly",
+        "To suggest that the woman film in a different building",
+        "To explain why the woman's recordings may have poor sound",
+        "To explain why the student center closes early"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the woman most likely do next?",
+       "options": [
+        "Go to the website to make a reservation",
+        "Start filming her interviews right away",
+        "Charge the camera's battery",
+        "Give the man her student ID to reserve the camera"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "Why Gothic cathedrals needed flying buttresses",
+    "text": "Today I want to look at a problem that medieval builders had to solve. In the twelfth century, architects in France wanted churches that were taller than ever and filled with light. But there was a catch. Earlier churches, built in what we call the Romanesque style, had heavy stone ceilings called vaults. A vault doesn't just press straight down. It also pushes outward on the walls. To resist that outward push, Romanesque walls had to be very thick, and builders kept the windows small so the walls wouldn't be weakened.\n\nSo how did Gothic builders get tall walls with huge windows? Part of the answer was the pointed arch, which directs more of the weight downward than a rounded arch does. But the real breakthrough was the flying buttress. A flying buttress is basically an arm of stone that reaches from the upper wall, over the side aisle, to a massive pillar standing outside the building. It catches the outward push of the vault high up, right where that push is strongest, and carries it down to the ground outside.\n\nOnce the walls no longer had to resist all that force by themselves, they could be thinner, and much of the wall could be replaced with glass. That's why cathedrals like Chartres are famous for their enormous stained-glass windows. Now, some people at the time thought buttresses looked awkward, like scaffolding that had been left behind. But builders soon began decorating them with carved figures and small towers, turning a structural necessity into part of the design."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "How stained-glass windows were made in medieval France",
+        "The life of a famous medieval architect",
+        "How flying buttresses helped Gothic churches have tall walls and large windows",
+        "Why Romanesque churches were more popular than Gothic ones"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, why did Romanesque churches have small windows?",
+       "options": [
+        "Large windows would have weakened the thick walls that held up the ceiling.",
+        "Their roofs were made of wood instead of stone.",
+        "Builders wanted the inside of the church to be dark.",
+        "Glass was too expensive for most churches."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is a flying buttress?",
+       "options": [
+        "A pointed arch above the main door",
+        "A small tower decorated with carved figures",
+        "A stone frame that holds a stained-glass window",
+        "A stone arm that connects the upper wall to a pillar outside the building"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What did some people think about flying buttresses at first?",
+       "options": [
+        "They blocked too much light from the windows.",
+        "They looked awkward, like scaffolding that had been left behind.",
+        "They were too expensive to build.",
+        "They made the cathedrals unsafe."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the professor, what does a stone vault do to the walls?",
+       "options": [
+        "It protects them from rain.",
+        "It pushes outward on them.",
+        "It pulls them inward.",
+        "It makes them lighter."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the professor mention the pointed arch?",
+       "options": [
+        "To explain why Romanesque churches eventually fell down",
+        "To compare French churches with churches in other countries",
+        "To describe a common decoration on Gothic towers",
+        "To identify a feature that helped, although it was not the main solution"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, why could Gothic walls contain more glass?",
+       "options": [
+        "The walls were made even thicker than before.",
+        "The buttresses took over much of the force that the walls once had to resist.",
+        "The ceilings were rebuilt with wood to make them lighter.",
+        "Medieval glass became stronger than stone."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the carved figures and small towers on buttresses?",
+       "options": [
+        "They helped make a structural feature look more attractive.",
+        "They were added to hide the stained-glass windows.",
+        "They were the main reason the buttresses were strong.",
+        "They were first used on Romanesque churches."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "How does the professor organize the information in the talk?",
+       "options": [
+        "By comparing the careers of two medieval architects",
+        "By describing a single cathedral from its base to its roof",
+        "By listing famous cathedrals in the order they were built",
+        "By presenting a building problem and then explaining how builders solved it"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, where does a flying buttress catch the outward push of the vault?",
+       "options": [
+        "Inside the side aisle, below the windows",
+        "High on the wall, where the push is strongest",
+        "At the base of the wall, near the ground",
+        "At the top of the cathedral's towers"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the professor imply about the large windows of Gothic cathedrals?",
+       "options": [
+        "They were designed mainly to hide the buttresses.",
+        "They made the cathedrals weaker than Romanesque churches.",
+        "They were installed before builders solved the structural problem.",
+        "They would not have been possible without the new structural solution."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor say that builders turned \"a structural necessity into part of the design\"?",
+       "options": [
+        "To point out that builders made a required feature decorative",
+        "To suggest that the decorations were copied from Romanesque churches",
+        "To argue that the buttresses were not really necessary",
+        "To explain why many buttresses were later removed"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you finish the reading for history class?",
+       "answer": "I finished it right before dinner last night",
+       "distractor": "finishing"
+      },
+      {
+       "context": "Where should we meet for the group project?",
+       "answer": "Let's meet in the library after our last class",
+       "distractor": "meeting"
+      },
+      {
+       "context": "Why are you carrying an umbrella today?",
+       "answer": "The weather report said it would rain this afternoon",
+       "distractor": "rained"
+      },
+      {
+       "context": "What did the professor say about the quiz?",
+       "answer": "She said the quiz will be on Friday",
+       "distractor": "tells"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "I heard you're moving to a new apartment.",
+       "answer": "I'm moving next month because my current place is too small",
+       "distractor": "moved"
+      },
+      {
+       "context": "Could you tell me when the office opens?",
+       "answer": "I'm not sure what time the office opens on Saturdays",
+       "distractor": "does"
+      },
+      {
+       "context": "How was the guest speaker yesterday?",
+       "answer": "Her talk was much more interesting than I had expected",
+       "distractor": "most"
+      },
+      {
+       "context": "What did your advisor recommend?",
+       "answer": "She suggested that I take statistics before my senior year",
+       "distractor": "taking"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Did you ever find out why the event was canceled?",
+       "answer": "Apparently not enough people had signed up by the deadline",
+       "distractor": "signing"
+      },
+      {
+       "context": "Do you know where the professor keeps the extra handouts?",
+       "answer": "I have no idea where she keeps them these days",
+       "distractor": "does"
+      },
+      {
+       "context": "What would you have done differently on the project?",
+       "answer": "I would have started gathering data much earlier in the semester",
+       "distractor": "start"
+      },
+      {
+       "context": "Why did the library change its hours?",
+       "answer": "They extended them so students could study late during exams",
+       "distractor": "extending"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You rent a small plot in your neighborhood's community garden. For the past week, the water faucet closest to your plot has not been working, and your vegetables are starting to dry out. Write an email to the garden coordinator.",
+    "recipient": "Ms. Alvarez, the community garden coordinator",
+    "points": [
+     "Describe the problem with the faucet and when it started.",
+     "Explain how the problem is affecting your plot.",
+     "Suggest a temporary solution until the faucet is repaired."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "At a hotel front desk",
+    "sentences": [
+     "Welcome! How can I help you?",
+     "Your room is on the fourth floor.",
+     "Breakfast is served in the lobby until ten.",
+     "Please let us know if you need any extra towels.",
+     "The pool and fitness room are open to guests from six until eleven.",
+     "If you need a late checkout, please call the front desk before nine so we can arrange it."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Getting around where you live",
+    "questions": [
+     "How do you usually get to school, work, or other places you visit often? Describe a typical trip.",
+     "Some people prefer to drive their own cars, while others prefer to use public transportation. Which do you prefer, and why?",
+     "Some cities are closing parts of their downtown areas to cars, so people can only walk, bike, or take public transportation there. Do you think this is a good idea? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
