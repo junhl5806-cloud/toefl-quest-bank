@@ -1,0 +1,920 @@
+{
+ "id": "2026-12-03",
+ "date": "2026-12-03",
+ "version": 1,
+ "createdAt": "2026-12-03T09:52:47Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-03T09:52:47Z",
+  "mismatches": 2,
+  "fixed": [
+   "W0 3.5 i1: 'tonight' could move; replaced with fixed-order sentence (distractor 'ask')",
+   "W0 3.5 i2: clauses could swap (twice); replaced with 'Their sandwiches are the best I have ever eaten'",
+   "W0 5.5 i0: 'only' could move; replaced with fixed-order sentence (distractor 'mention')",
+   "W0 5.5 i1: economics/chemistry could swap; rewritten without a second subject",
+   "R0 4.5: blank 'be|gin' (begin/began) removed; 'prot|eins' blanked instead"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How yeast makes bread rise"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Bakers use yeast to make bread rise. Yeast is a {ti|ny} living {th|ing} that {ea|ts} the sugar in {do|ugh}. As it {ea|ts}, it {gi|ves} off a gas {cal|led} carbon dioxide. This gas {ma|kes} small {bub|bles} in the dough, and the bubbles {ma|ke} the dough grow bigger. Warm places help yeast work faster, so bakers often leave dough in a warm kitchen. In the hot oven, the yeast dies, but the bubbles stay and make the bread soft and light."
+    },
+    "4.5": {
+     "paragraph": "Bread rises because of the activity of yeast, a single-celled fungus. When bakers {m|ix} yeast {in|to} dough, the {orga|nisms} begin to {fe|ed} on {sug|ars} {rele|ased} from the {fl|our}. This {pro|cess}, called {fermen|tation}, produces carbon dioxide gas. Gluten, a stretchy network of {prot|eins} formed when flour is kneaded with water, traps the gas and allows the dough to expand. During baking, the heat kills the yeast, but the trapped gas leaves behind the airy texture of the finished loaf."
+    },
+    "5.5": {
+     "paragraph": "The leavening of bread depends on a partnership between microbial metabolism and the physical properties of dough. Once {hydr|ated}, yeast {ce|lls} {metab|olize} {sim|ple} {sug|ars} {libe|rated} when {enz|ymes} {br|eak} {do|wn} {sta|rch}, generating carbon dioxide as a byproduct. Meanwhile, kneading organizes gluten proteins into an elastic matrix capable of retaining that gas, so the dough inflates rather than merely releasing it. Bakers who extend fermentation over many hours allow additional flavor compounds to accumulate, which explains why slowly risen loaves often taste more complex."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Building notice",
+    "text": "MAPLE COURT APARTMENTS\nResident Notice: Water Shutoff on Tuesday, December 8\n\nPlumbers will replace a leaking main pipe in the basement. Water will be turned off in all units from 9:00 a.m. to 2:00 p.m.\n\nPlease fill a few containers with water the night before for drinking and cooking. Do not start your dishwasher or washing machine after 8:30 a.m. on Tuesday.\n\nWhen the water comes back on, it may look cloudy or brown for a few minutes. Let your cold tap run until the water is clear before using it.\n\nThe laundry room will stay closed until 4:00 p.m. so that the machines can be checked.\n\nQuestions? Call the management office at extension 210, or stop by between 8:00 a.m. and 5:00 p.m.\n\nMaple Court Management"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why will the water be turned off?",
+       "options": [
+        "To clean the laundry machines",
+        "To replace a leaking pipe",
+        "To test the fire alarms",
+        "To install new dishwashers"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "For how long will the water be off?",
+       "options": [
+        "About five hours",
+        "About eight hours",
+        "About two hours",
+        "About three hours"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What should residents do the night before the shutoff?",
+       "options": [
+        "Run their washing machines",
+        "Leave their doors unlocked",
+        "Store some water in containers",
+        "Call the management office"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What are residents told to do when the water comes back on?",
+       "options": [
+        "Run the cold water until it looks clear",
+        "Boil all water before drinking it",
+        "Wait until 4:00 p.m. before using it",
+        "Report any brown water to the plumbers"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When can residents use the laundry room on Tuesday?",
+       "options": [
+        "After 4:00 p.m.",
+        "After 8:30 a.m.",
+        "After 5:00 p.m.",
+        "After 2:00 p.m."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why are residents most likely asked not to start their dishwashers after 8:30 a.m.?",
+       "options": [
+        "Dishwashers make the water look cloudy.",
+        "The machines might still need water when the shutoff begins.",
+        "The management office opens at 8:30 a.m.",
+        "The plumbers need to inspect every dishwasher."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A resident who works from home wants to cook lunch at noon on Tuesday. What does the notice suggest she do?",
+       "options": [
+        "Use water she stored the night before",
+        "Ask the plumbers to turn the water on briefly",
+        "Use the laundry room sink",
+        "Wait until the management office opens"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the cloudy or brown water?",
+       "options": [
+        "It only affects the laundry room machines.",
+        "It is a short-term effect of restarting the water supply.",
+        "It will continue for several days.",
+        "It means the new pipe is also leaking."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which resident is following the instructions in the notice?",
+       "options": [
+        "Ana drinks tap water as soon as it comes back on.",
+        "Jon starts his washing machine at 9:30 a.m.",
+        "Lee washes clothes in the laundry room at 3:00 p.m.",
+        "Mia lets the cold tap run before filling a pot at 2:30 p.m."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Dust Bowl and the Birth of Soil Conservation",
+    "text": "During the 1930s, a vast region of the southern Great Plains of the United States suffered a series of devastating dust storms. Known as the Dust Bowl, the disaster had both natural and human causes. Several years of severe drought dried out the land, but the problem was made far worse by farming practices of the previous decades. Encouraged by high wheat prices and new machinery, farmers had plowed up millions of acres of native grassland. The deep roots of these grasses had once anchored the soil and held moisture even in dry years.\n\nWhen the rains failed, the exposed topsoil turned to powder. Strong winds lifted it into enormous dark clouds, some of which traveled all the way to cities on the Atlantic coast. Crops withered, livestock suffered, and many thousands of families abandoned their farms and moved west in search of work.\n\nThe crisis prompted the federal government to act. In 1935, Congress created the Soil Conservation Service, which taught farmers techniques such as contour plowing, crop rotation, and planting rows of trees to break the wind. These methods could not prevent droughts, but they made the land far more resilient when dry years came. Many of them remain standard practice today."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why families in the 1930s moved to Atlantic coast cities",
+        "The causes and effects of the Dust Bowl and the response to it",
+        "How wheat farming began on the Great Plains",
+        "How modern machines changed farming after 1935"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, what did the roots of native grasses do?",
+       "options": [
+        "They held the soil in place and kept it moist.",
+        "They made the soil too hard to plow.",
+        "They attracted insects that damaged wheat.",
+        "They used up water during dry years."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"anchored\" in the passage is closest in meaning to",
+       "options": [
+        "covered",
+        "cooled",
+        "held firmly",
+        "removed"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what did many families do?",
+       "options": [
+        "They planted new grass on their farms.",
+        "They bought more machinery.",
+        "They moved west to look for work.",
+        "They built houses on the Atlantic coast."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What did the Soil Conservation Service do?",
+       "options": [
+        "It paid farmers to stop growing wheat.",
+        "It made it rain more often on the Plains.",
+        "It taught farmers ways to protect their soil.",
+        "It moved farmers to cities in the east."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention high wheat prices and new machinery?",
+       "options": [
+        "To argue that machines caused the drought",
+        "To explain why farmers plowed up so much grassland",
+        "To compare farming in the 1930s with farming today",
+        "To show that farmers became wealthy during the drought"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"resilient\" in the passage is closest in meaning to",
+       "options": [
+        "able to recover",
+        "valuable",
+        "easy to plow",
+        "crowded"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 1 about the drought?",
+       "options": [
+        "Its effects might have been less severe if the grassland had remained.",
+        "It was the only cause of the Dust Bowl.",
+        "It began after the Soil Conservation Service was created.",
+        "It affected the Atlantic coast more than the Great Plains."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what happened to the topsoil when the rains failed?",
+       "options": [
+        "It became powder and was carried away by wind.",
+        "It was covered by new grass.",
+        "It was washed into rivers.",
+        "It turned into hard clay."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To argue that the Dust Bowl could happen again soon",
+        "To give more details about the causes of the drought",
+        "To explain why families left their farms",
+        "To describe how the government responded to the disaster"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that some dust clouds \"traveled all the way to cities on the Atlantic coast\"?",
+       "options": [
+        "To show that the government noticed the storms immediately",
+        "To emphasize how large and severe the storms were",
+        "To explain why families moved east",
+        "To suggest that eastern cities also had drought"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following best expresses the essential information in the sentence \"Encouraged by high wheat prices and new machinery, farmers had plowed up millions of acres of native grassland\"?",
+       "options": [
+        "Farmers destroyed large areas of grassland because wheat was profitable and machines made plowing easier.",
+        "Millions of acres of grassland were plowed because farmers were told to grow more grass.",
+        "Farmers bought new machinery after wheat prices fell.",
+        "New machines lowered wheat prices, so farmers planted grass instead."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"prompted\" in the passage is closest in meaning to",
+       "options": [
+        "delayed",
+        "prevented",
+        "warned",
+        "caused"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the author suggest about the techniques taught by the Soil Conservation Service?",
+       "options": [
+        "They reduced the damage of dry years without stopping drought itself.",
+        "They ended the drought within a few years.",
+        "They have since been replaced by better methods.",
+        "They were mainly designed to increase wheat prices."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which statement would the author most likely agree with?",
+       "options": [
+        "The Dust Bowl was caused by weather alone.",
+        "Human decisions turned a natural drought into a much larger disaster.",
+        "Planting trees is less effective than contour plowing.",
+        "Farmers in the 1930s could not have known about drought."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I closed my book last night.",
+        "The library has a lot of books.",
+        "I think it's open until ten.",
+        "Yes, I knew it yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "I liked the lunch yesterday.",
+        "Sure, I'm free after twelve.",
+        "The class is very big.",
+        "No, I didn't get it."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "It's heavy when it's full.",
+        "At a store near my apartment.",
+        "I'll buy one tomorrow.",
+        "Yes, I bought it."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "For two days.",
+        "It's on the weekend.",
+        "I'll go this weekend.",
+        "Pretty relaxing, thanks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Can I borrow your pen for a minute?",
+       "options": [
+        "Of course, here you go.",
+        "It's a minute past nine.",
+        "I borrowed it last week.",
+        "Pens are cheap."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "The vending machine just took my money and didn't give me anything.",
+       "options": [
+        "I'd like something to drink, too.",
+        "I don't have any money in my wallet.",
+        "That's annoying. You should report it at the front desk.",
+        "The machine gave me a snack yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is the professor holding office hours today?",
+       "options": [
+        "Her office is very small.",
+        "No, she canceled them because of a meeting.",
+        "I'll hold it for you.",
+        "He held the door for me."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why don't we study together for the quiz?",
+       "options": [
+        "We studied biology last year.",
+        "Because the quiz was easy.",
+        "I don't know why.",
+        "That's a great idea. How about tomorrow?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Have you turned in the lab report yet?",
+       "options": [
+        "The report says it will be sunny.",
+        "Not yet. I'm still writing the conclusion.",
+        "Yes, I will turn it in.",
+        "I'll turn left at the lab."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Who's in charge of booking a room for the club meeting?",
+       "options": [
+        "I think Maya said she'd take care of it.",
+        "The room charges are high.",
+        "The meeting was very long.",
+        "It's in the student center."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped with work this week, so I might have to skip the movie.",
+       "options": [
+        "No worries. We can always go next weekend.",
+        "Yes, I worked on that movie too.",
+        "The theater was swamped with people.",
+        "I didn't know it was raining."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a charger I could borrow, would you?",
+       "options": [
+        "Sorry, mine's back in my dorm.",
+        "No, I wouldn't happen.",
+        "My phone is charging the battery.",
+        "It happened yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I can't believe the registrar's office lost my form again.",
+       "options": [
+        "The registrar works there.",
+        "That's so frustrating. Want me to go with you?",
+        "They lost the game again?",
+        "I believe it's on the form."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Mind if I grab this seat?",
+       "options": [
+        "I grabbed it yesterday.",
+        "My mind is on the exam.",
+        "The seats are comfortable.",
+        "Go ahead. Nobody's sitting there."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "So much for finishing the project early.",
+       "options": [
+        "So much? It's not that expensive.",
+        "Yeah, those extra revisions really slowed us down.",
+        "We finished early, just as we planned.",
+        "The project is in the early morning."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Recovering a lost essay file",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi, I hope you can help me. My laptop crashed last night, and I think I lost an essay that's due tomorrow."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'm sorry to hear that. Did you save the essay on the laptop itself or in your university cloud account?"
+     },
+     {
+      "speaker": "Man",
+      "text": "On the laptop, I think. I usually don't upload anything until I've finished it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay, there's still a chance. When the laptop restarted, did it show any messages?"
+     },
+     {
+      "speaker": "Man",
+      "text": "It said something about repairing the disk, and then it started normally. But my essay wasn't on the desktop anymore."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's actually good news. When the disk is repaired, damaged files are sometimes moved to a recovery folder. Can I take a look?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Sure, here it is."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, here we go. There's a folder of recovered files. Is this your essay, \"History Final Draft\"?"
+     },
+     {
+      "speaker": "Man",
+      "text": "That's it! But it says it was last saved at nine o'clock. I worked on it until almost midnight."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Then you probably lost the last few hours of changes. I'd also recommend turning on automatic saving to the cloud, so this doesn't happen again."
+     },
+     {
+      "speaker": "Man",
+      "text": "Definitely. I'll also email my professor and explain, in case I need an extra day."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's a good idea. Good luck with it."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the help desk?",
+       "options": [
+        "He forgot his cloud account password.",
+        "He wants to buy a new laptop.",
+        "He needs to print his essay.",
+        "He cannot find an essay after his laptop crashed."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Where does the woman find the man's essay?",
+       "options": [
+        "On the desktop",
+        "In his email",
+        "In his cloud account",
+        "In a recovery folder"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will the man probably do next?",
+       "options": [
+        "Ask the woman to finish his essay",
+        "Write a new essay on a different topic",
+        "Return his laptop to the store",
+        "Email his professor"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the woman say, \"That's actually good news\"?",
+       "options": [
+        "The man already uploaded his essay.",
+        "The laptop does not need to be replaced.",
+        "The repair message means the file may have been saved elsewhere.",
+        "The man's essay is not due until next week."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What problem remains after the file is found?",
+       "options": [
+        "The file belongs to another student.",
+        "The file cannot be opened.",
+        "The laptop crashes again.",
+        "The most recent changes are missing."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the woman recommend?",
+       "options": [
+        "Buying a backup laptop",
+        "Asking the professor for a new topic",
+        "Writing essays by hand",
+        "Saving work to the cloud automatically"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the man's usual habit?",
+       "options": [
+        "He always finishes his essays early.",
+        "He saves his work in several places.",
+        "His unfinished work is often not backed up.",
+        "He prefers to write essays at the library."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man mention that he worked until almost midnight?",
+       "options": [
+        "To complain about his professor's deadline",
+        "To point out that the recovered version is incomplete",
+        "To explain why he is tired",
+        "To show that the laptop crashed at midnight"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the man plan to contact his professor?",
+       "options": [
+        "To change the topic of his essay",
+        "To report that the help desk was closed",
+        "To ask for help recovering his file",
+        "To prepare for the possibility of needing more time"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "The Writing Center is hiring peer tutors",
+    "speaker": "Director of the Writing Center",
+    "text": "Good afternoon, everyone. I'm the director of the campus Writing Center, and I'd like to tell you about an opportunity for next semester. We're hiring six new peer tutors. Tutors meet one-on-one with other students to help them organize ideas, strengthen arguments, and revise drafts. You don't need to be an English major. In fact, we especially need tutors from the sciences and engineering. Applicants should have completed at least one year of study and earned a B or higher in their first-year writing course. Tutors work eight to ten hours a week, and the position is paid. Before starting, all new tutors take a one-credit training course, which counts toward graduation. Applications are due on December fifteenth and must include a short writing sample, such as a paper you wrote for a class. Interviews will take place in January."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the announcement?",
+       "options": [
+        "To invite students to an English club",
+        "To announce new Writing Center hours",
+        "To find students to work as tutors",
+        "To explain a new writing course"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What grade must applicants have earned in their first-year writing course?",
+       "options": [
+        "A B or higher",
+        "Any passing grade",
+        "A C or higher",
+        "An A"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What must students include with their application?",
+       "options": [
+        "A letter from a professor",
+        "A list of their classes",
+        "A photo of their student ID",
+        "A short writing sample"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the speaker mention the sciences and engineering?",
+       "options": [
+        "To describe the papers tutors will read",
+        "To encourage students in those fields to apply",
+        "To explain where the Writing Center is located",
+        "To say that those students cannot apply"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What must new tutors do before they start working?",
+       "options": [
+        "Pass an English exam",
+        "Tutor for free for one month",
+        "Complete a training course",
+        "Interview another tutor"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When will applicants probably find out if they have been hired?",
+       "options": [
+        "On the first day of the training course",
+        "Before December fifteenth",
+        "Sometime after the January interviews",
+        "At the end of next semester"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Which student can apply for the position?",
+       "options": [
+        "A first-semester student who got an A on her first essay",
+        "A second-year chemistry major who earned a B+ in first-year writing",
+        "A third-year English major who earned a C in first-year writing",
+        "A recent graduate who works on campus"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the training course?",
+       "options": [
+        "It prepares tutors and also gives them academic credit.",
+        "It is optional for students with high grades.",
+        "It replaces the first-year writing course.",
+        "It is only for engineering students."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the speaker say the writing sample could be \"a paper you wrote for a class\"?",
+       "options": [
+        "To show that applicants do not need to write something new",
+        "To warn applicants not to submit class papers",
+        "To suggest that professors will review the applications",
+        "To explain how tutors are graded"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it in the library",
+       "distractor": "leave"
+      },
+      {
+       "context": "Are you coming to the soccer game tonight?",
+       "answer": "My manager asked me to work an extra shift",
+       "distractor": "ask"
+      },
+      {
+       "context": "What did you think of the new café?",
+       "answer": "Their sandwiches are the best I have ever eaten",
+       "distractor": "eat"
+      },
+      {
+       "context": "Can you help me move on Saturday?",
+       "answer": "I'd be happy to help you in the morning",
+       "distractor": "helping"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you in class this morning?",
+       "answer": "I missed the bus and the next one came late",
+       "distractor": "come"
+      },
+      {
+       "context": "Do you know where the meeting is?",
+       "answer": "I'm not sure which room the meeting is in",
+       "distractor": "where"
+      },
+      {
+       "context": "How did your presentation go?",
+       "answer": "It went better than I thought it would",
+       "distractor": "more"
+      },
+      {
+       "context": "Did you finish the reading for history?",
+       "answer": "I haven't had time to read all of it yet",
+       "distractor": "did"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Did the professor say anything about the final exam?",
+       "answer": "She mentioned that we should review the second half of the course",
+       "distractor": "mention"
+      },
+      {
+       "context": "Why did you decide to switch your major?",
+       "answer": "I realized that I enjoyed my economics classes much more",
+       "distractor": "enjoying"
+      },
+      {
+       "context": "Is the new library open yet?",
+       "answer": "It won't open until the construction has been completely finished",
+       "distractor": "being"
+      },
+      {
+       "context": "Have you heard back about the internship?",
+       "answer": "They told me I should hear back from them by Friday",
+       "distractor": "heard"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Okafor",
+    "course": "Education Policy",
+    "question": "Many high school students take part-time jobs during the school year. Some people believe these jobs teach responsibility and useful skills that school cannot. Others think students should spend that time on their studies and school activities. Which view do you agree with, and why?",
+    "posts": [
+     {
+      "name": "Priya",
+      "text": "I think part-time jobs are valuable. When I worked at a bakery in high school, I learned to manage my time, handle difficult customers, and save money for college. Those are skills I never practiced in a classroom. As long as students limit their hours, a job can actually make them more organized."
+     },
+     {
+      "name": "Daniel",
+      "text": "I disagree. High school is a short period, and grades during those years affect college admission and scholarships. Many students who work end up too tired to study or join clubs, sports, or volunteer projects. Students will have their whole adult lives to work, so they should focus on learning while they can."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Returning an item at a clothing store",
+    "sentences": [
+     "I'd like to return this sweater.",
+     "Do you have your receipt with you?",
+     "It doesn't fit, so I need a smaller size.",
+     "We can exchange it or give you a refund to your card.",
+     "Items on sale can only be exchanged, but this one was full price.",
+     "If you'd like, I can check whether a smaller size is available at another store near here today."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Learning a new language",
+    "questions": [
+     "Describe a language you have studied other than your first language. How did you learn it, and what was the hardest part?",
+     "Some people learn languages best in a classroom with a teacher, while others prefer apps, videos, or self-study. Which works better for you, and why?",
+     "Some people think every child should begin learning a second language in elementary school. Do you agree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
