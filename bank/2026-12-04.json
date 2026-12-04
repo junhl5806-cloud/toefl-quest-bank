@@ -1,0 +1,938 @@
+{
+ "id": "2026-12-04",
+ "date": "2026-12-04",
+ "version": 1,
+ "createdAt": "2026-12-04T09:52:27Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-04T09:52:46Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 4.5 i0: added 'this morning' so 'that was due' is complete (solver flag)",
+   "W0 5.5 i2: rewrote loose 'rising faster than I could afford' sentence; distractor now 'keep'",
+   "L2 5.5 q3: removed assumed speaker gender from attitude question",
+   "R0 3.5: 'after the rare rains' -> 'after rare rains' (style)"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How cacti survive in the desert"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Cacti are plants that can survive in very dry deserts. Their {th|ick} stems {st|ore} water {af|ter} {ra|re} rains, {mu|ch} {li|ke} a {spo|nge}. Most {ca|cti} do {n|ot} have {nor|mal} leaves. Instead, they have sharp spines, which lose very little water and protect the plant from hungry animals. Cacti also have wide, shallow roots that spread out near the surface of the ground. These roots can quickly take in rainwater before the hot sun dries it up."
+    },
+    "4.5": {
+     "paragraph": "Cacti are remarkably well adapted to deserts where rain may fall only a few times a year. Their {swo|llen} stems {func|tion} as {sto|rage} tanks, {expa|nding} to {ho|ld} {la|rge} {amo|unts} of {wa|ter} after a {st|orm} and {shri|nking} slowly during dry periods. In place of ordinary leaves, most species have spines, which reduce water loss and discourage thirsty animals. Many cacti also open their pores only at night, when cooler air lets them take in carbon dioxide while losing far less moisture."
+    },
+    "5.5": {
+     "paragraph": "Cacti exhibit a suite of adaptations that allow them to persist in arid regions where precipitation is both scarce and unpredictable. Their {succ|ulent} stems {con|tain} {tis|sue} {cap|able} of {reta|ining} {subst|antial} {vol|umes} of {wa|ter}, and {fol|ded} {surf|aces} permit the stem to expand without rupturing. Leaves have been reduced to spines, minimizing transpiration while deterring herbivores. Moreover, many species employ a specialized form of photosynthesis in which stomata open only at night, so carbon dioxide is absorbed when evaporative losses are lowest."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Workplace email",
+    "text": "From: Priya Shah, Manager, Corner Bean Cafe\nTo: All Staff\nSubject: Holiday shift sign-up\n\nHi everyone,\n\nThe holiday schedule is now posted in the break room. Please sign up for at least two shifts between December 20 and January 3 by this Friday at 5 p.m. If you have not chosen your shifts by then, I will assign them to you.\n\nThe cafe will close at 3 p.m. on December 24 and will be closed all day on December 25 and January 1. Staff who work on December 26 or January 2 will receive an extra $3 per hour, since these are usually our busiest days.\n\nIf you need to trade a shift after the schedule is final, find a coworker to cover it and let me know in writing at least 48 hours ahead.\n\nThanks,\nPriya"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the email?",
+       "options": [
+        "To invite staff to a holiday party",
+        "To announce that the cafe is closing permanently",
+        "To ask staff to sign up for holiday shifts",
+        "To explain a new pay rate for all shifts"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Where is the holiday schedule posted?",
+       "options": [
+        "In the break room",
+        "At the front counter",
+        "On the cafe's website",
+        "On the door of Priya's office"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "On which day will the cafe be closed all day?",
+       "options": [
+        "December 25",
+        "January 2",
+        "December 26",
+        "December 24"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will happen if an employee does not sign up for shifts by Friday at 5 p.m.?",
+       "options": [
+        "The employee will lose the extra hourly pay.",
+        "The employee will not work during the holidays.",
+        "The employee will have to work on December 25.",
+        "The manager will choose the employee's shifts."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why will employees receive extra pay on December 26 and January 2?",
+       "options": [
+        "Those days are official holidays.",
+        "Those days are usually very busy at the cafe.",
+        "Few employees signed up for those days last year.",
+        "The cafe will be open longer on those days."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about December 24?",
+       "options": [
+        "The cafe will be closed all day.",
+        "The cafe will be open for only part of the day.",
+        "Employees will earn an extra $3 per hour.",
+        "The cafe will open later than usual."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "After the schedule is final, an employee wants to trade his December 28 shift. What should he do?",
+       "options": [
+        "Post a note in the break room asking for a volunteer",
+        "Find a coworker to take the shift and tell Priya in writing at least two days before",
+        "Ask Priya to choose another employee for the shift",
+        "Call Priya on the morning of the shift"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which employee would most likely earn the highest hourly pay?",
+       "options": [
+        "One who works on December 20",
+        "One who works on January 2",
+        "One who works on the morning of December 24",
+        "One who works on December 31"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the cafe's employees?",
+       "options": [
+        "They can change shifts at any time without telling the manager.",
+        "They must all work on December 25.",
+        "They will be paid extra for every holiday shift.",
+        "They are expected to work during the holiday period."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Bystander Effect",
+    "text": "When an emergency happens in a public place, it seems logical that a person in trouble would be more likely to receive help if many people were nearby. However, research in social psychology suggests that the opposite can be true. This pattern, known as the bystander effect, describes the tendency of individuals to be less likely to help a victim when other people are present.\n\nIn a well-known experiment from the 1960s, psychologists John Darley and Bibb Latané had college students talk over an intercom system with other participants. During the conversation, one voice appeared to have a seizure. Students who believed they were the only listener usually went for help quickly. Those who thought several others could also hear were much slower to act, and many never responded at all.\n\nResearchers have proposed two main explanations. The first, called diffusion of responsibility, holds that each witness feels less personally obligated when the duty to act is shared among many people. The second involves social cues: in an unclear situation, people look to others for guidance, and if no one else appears alarmed, each person may conclude that nothing serious is happening. Fortunately, studies also suggest that simply knowing about the effect can make people more willing to step forward."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why college students often volunteer in their communities",
+        "Why people are sometimes less likely to help when others are present",
+        "How to give first aid during an emergency",
+        "How intercom systems changed psychology research"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"logical\" in the passage is closest in meaning to",
+       "options": [
+        "common",
+        "surprising",
+        "emotional",
+        "reasonable"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "In the experiment described in paragraph 2, which students usually went for help quickly?",
+       "options": [
+        "Students who heard several other voices",
+        "Students who knew the person having the seizure",
+        "Students who believed they were the only listener",
+        "Students who had medical training"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, what is diffusion of responsibility?",
+       "options": [
+        "The belief that only trained experts should help in an emergency",
+        "The feeling that one is less responsible when many people share the duty to act",
+        "The fear of being blamed if one's help goes wrong",
+        "The habit of asking others for advice before making any decision"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the passage, what may make people more willing to help?",
+       "options": [
+        "Talking over an intercom",
+        "Watching how others react first",
+        "Knowing about the bystander effect",
+        "Being in a large crowd"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author describe the experiment in paragraph 2?",
+       "options": [
+        "To criticize the methods that psychologists used in the 1960s",
+        "To provide evidence that the bystander effect exists",
+        "To explain how a seizure can be recognized",
+        "To show that most students ignore emergencies"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"tendency\" in the passage is closest in meaning to",
+       "options": [
+        "decision",
+        "inclination",
+        "ability",
+        "refusal"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the social cues explanation, why might a person fail to help?",
+       "options": [
+        "No one else seems alarmed, so the person decides the situation is not serious.",
+        "The person believes the victim is pretending.",
+        "The person does not know how to contact emergency services.",
+        "Other people tell the person not to get involved."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Based on paragraph 1, what would most people probably expect before learning about this research?",
+       "options": [
+        "Social psychologists already understand all emergency behavior.",
+        "Victims are more likely to get help when only one witness is present.",
+        "People in public places rarely notice emergencies.",
+        "A person in trouble is more likely to get help when many people are nearby."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, which students were slow to act or did not respond?",
+       "options": [
+        "Those who could see the other participants",
+        "Those who thought several other people could also hear",
+        "Those who had taken part in earlier experiments",
+        "Those who were the only listener"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author state that \"it seems logical that a person in trouble would be more likely to receive help if many people were nearby\"?",
+       "options": [
+        "To summarize the main finding of Darley and Latané's study",
+        "To present a common assumption that the research challenges",
+        "To argue that people should avoid crowded public places",
+        "To explain why the bystander effect is rare"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"obligated\" in the passage is closest in meaning to",
+       "options": [
+        "tempted",
+        "qualified",
+        "permitted",
+        "required"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 3? \"The second involves social cues: in an unclear situation, people look to others for guidance, and if no one else appears alarmed, each person may conclude that nothing serious is happening.\"",
+       "options": [
+        "People who are alarmed in an emergency usually ask others to guide them to safety.",
+        "Nothing serious happens in most situations, so people are right to stay calm.",
+        "In unclear situations, people ignore social cues and rely only on their own judgment.",
+        "When a situation is unclear, people may decide there is no emergency because others do not seem worried."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Based on the passage, what can be inferred about a person who witnesses an emergency alone?",
+       "options": [
+        "The person will usually wait for someone else to arrive.",
+        "The person will feel less responsible for the victim.",
+        "The person is less likely to notice the emergency.",
+        "The person is more likely to act than if many others were present."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the purpose of the final sentence of the passage?",
+       "options": [
+        "To argue that most people are naturally unwilling to help",
+        "To introduce a third explanation for the bystander effect",
+        "To question the results of the intercom experiment",
+        "To suggest that the bystander effect can be reduced"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "Yes, I closed the book.",
+        "I think it's open until midnight.",
+        "I went there yesterday morning.",
+        "The library has a lot of books."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Would you like to grab lunch after class?",
+       "options": [
+        "I liked the class a lot.",
+        "I grabbed it from my bag.",
+        "Lunch was grabbing at noon.",
+        "Sure. How about the cafe downstairs?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where did you put the stapler?",
+       "options": [
+        "It's in the top drawer of my desk.",
+        "I put on my jacket.",
+        "Yes, it's a good stapler.",
+        "I'll staple it later."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "Pretty relaxing. I mostly stayed home.",
+        "It's on the weekend.",
+        "I'll have a good weekend.",
+        "Every week has one."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "Yes, I'm taking three classes.",
+        "No, go ahead and sit down.",
+        "I took the bus today.",
+        "The seat is made of plastic."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Have you finished the reading for Thursday's seminar?",
+       "options": [
+        "I read that he finished.",
+        "Almost. I have one chapter left.",
+        "The seminar room is on Thursday.",
+        "I'll finish reading yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why is the copy machine making that noise?",
+       "options": [
+        "The machine was made in Japan.",
+        "I'll copy your notes later.",
+        "Yes, it's a very noisy room.",
+        "I think the paper is jammed again."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Could you remind me what time the meeting starts?",
+       "options": [
+        "Yes, I'll mind it.",
+        "I don't remember meeting you.",
+        "The meeting started a new project.",
+        "Sure, it starts at two thirty."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Did you hear back about the internship?",
+       "options": [
+        "The internship hears applications.",
+        "Not yet. They said they'd call by Friday.",
+        "I heard it from the back of the room.",
+        "I'll back up my files tonight."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Should I bring anything to the potluck on Saturday?",
+       "options": [
+        "The pot is in the kitchen.",
+        "I brought it last Saturday.",
+        "Saturday is my lucky day.",
+        "Maybe a salad or some drinks would be great."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the professor moved the exam up a whole week.",
+       "options": [
+        "I know. I'll have to rethink my entire study plan.",
+        "I believed the exam was easy.",
+        "Yes, the exam is on the top floor.",
+        "He moved to a new office last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "I happened to be there yesterday.",
+        "Spare time is hard to find.",
+        "No, I'd never charge you for it.",
+        "Actually, I do. Here you go."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'm totally swamped with work this week.",
+       "options": [
+        "Yes, the weather was very wet.",
+        "This week is the seventh.",
+        "The swamp is near the river.",
+        "That's rough. Let me know if I can help."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Wasn't the bookstore supposed to have our lab manuals in by now?",
+       "options": [
+        "Yes, I'm supposed to be in the lab.",
+        "It was, but the shipment got delayed.",
+        "The bookstore sells used books.",
+        "Manual cars are hard to drive."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'd think twice before signing up for that 8 a.m. class.",
+       "options": [
+        "I signed it twice already.",
+        "Good point. I'm not exactly a morning person.",
+        "I think about it at eight.",
+        "The class has eight students."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Reserving a room for a club movie night",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I'm with the film club. We'd like to reserve a room for a movie night on the fourteenth. Is this the right office?"
+     },
+     {
+      "speaker": "Man",
+      "text": "It is. How many people are you expecting?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Around sixty, I think. Last time we used a classroom, and people had to stand in the back."
+     },
+     {
+      "speaker": "Man",
+      "text": "Then a classroom won't work. The auditorium in the Student Center holds a hundred and twenty, and it's free that evening."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Perfect. Does it have a projector we can connect a laptop to?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, but only trained people can operate the equipment, so you'd need to request a technician. That's a twenty-dollar fee for the evening."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hmm. Our club budget is pretty tight. Is there any way around that?"
+     },
+     {
+      "speaker": "Man",
+      "text": "If one of your members completes our equipment training, they can run the projector themselves, and the fee is waived. The next session is this Wednesday at four."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh, that's great. Our treasurer is free on Wednesday afternoons. I'll ask her to sign up."
+     },
+     {
+      "speaker": "Man",
+      "text": "Good. Also, if you plan to serve food, you'll need to fill out a separate form at least a week in advance."
+     },
+     {
+      "speaker": "Woman",
+      "text": "We were thinking of popcorn. I'll take that form with me now, then."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the office?",
+       "options": [
+        "To return a borrowed projector",
+        "To join the film club",
+        "To apply for a job as a technician",
+        "To reserve a room for a club event"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why won't a classroom work for the event?",
+       "options": [
+        "It is too small for the number of people expected.",
+        "It costs more than the auditorium.",
+        "It is not available on the fourteenth.",
+        "It does not have a projector."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will the woman probably do next?",
+       "options": [
+        "Pay the technician fee",
+        "Take a form for serving food",
+        "Buy popcorn for the event",
+        "Attend a training session"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is the conversation mainly about?",
+       "options": [
+        "Arranging a room and equipment for a club event",
+        "Raising money for the film club's budget",
+        "Choosing a movie for the film club to show",
+        "Training new members of the film club"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How can the club avoid paying the technician fee?",
+       "options": [
+        "The club can hold the event in a classroom.",
+        "A club member can complete the equipment training.",
+        "The club can pay the fee after the event.",
+        "The club can bring its own projector."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the woman mean when she says, \"Our club budget is pretty tight\"?",
+       "options": [
+        "She would prefer not to pay the fee.",
+        "The club has already spent money on food.",
+        "The club will ask members to pay at the door.",
+        "She thinks the fee is a fair price."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman mention the last time the club used a classroom?",
+       "options": [
+        "To ask for the same classroom again",
+        "To explain why the club needs a larger room",
+        "To show that the club has held events before without problems",
+        "To complain about the condition of the classroom"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the club's treasurer?",
+       "options": [
+        "She will pay the technician fee herself.",
+        "She is responsible for choosing the movie.",
+        "She already knows how to run the projector.",
+        "She will probably attend the training on Wednesday."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the man mention a separate form?",
+       "options": [
+        "To tell the woman how to request a technician",
+        "To point out an extra requirement if the club serves food",
+        "To suggest that food is not allowed in the auditorium",
+        "To explain how to sign up for the equipment training"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "Fall turnover in lakes",
+    "text": "Today I want to talk about something that happens in many lakes every autumn, a process called fall turnover. To understand it, we first need to think about how water behaves when its temperature changes.\n\nDuring the summer, the sun warms the upper layer of a lake. Warm water is less dense than cold water, so it stays on top, floating above a layer of colder, heavier water near the bottom. These layers don't mix much. That matters, because oxygen enters a lake mainly at the surface, from the air and from algae growing near the top. So by late summer, the deep water may have very little oxygen left, and fish tend to avoid it.\n\nThen autumn arrives. As the air cools, the surface water cools too, and it becomes denser. Eventually, the top layer reaches about the same temperature as the water below. At that point, nothing is holding the layers apart, and wind blowing across the lake can mix the whole thing from top to bottom. That's turnover.\n\nTurnover has some important effects. It carries oxygen down to the deep water, and it brings nutrients that had settled on the bottom up toward the surface. Those nutrients can feed a burst of algae growth. People who live near lakes sometimes notice that the water looks cloudy or smells a little unusual for a few days. That isn't necessarily a sign of pollution. It's often just the lake mixing itself, a natural process that helps keep it healthy through the winter."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "How pollution affects lakes",
+        "Why lakes freeze from the top down",
+        "How the water in lakes mixes in autumn",
+        "How fish survive cold winters"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does warm water stay at the top of a lake in summer?",
+       "options": [
+        "Wind pushes it toward the surface.",
+        "It contains more oxygen than cold water.",
+        "Algae keep it from sinking.",
+        "It is less dense than cold water."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, where does oxygen mainly enter a lake?",
+       "options": [
+        "Through the roots of plants",
+        "At the surface",
+        "At the bottom",
+        "Through streams that flow into the lake"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What do people near lakes sometimes notice during turnover?",
+       "options": [
+        "The lake becomes much warmer.",
+        "Many fish die and float to the surface.",
+        "The water looks cloudy or smells unusual.",
+        "The water level drops quickly."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the deep water of a lake have little oxygen by late summer?",
+       "options": [
+        "Algae at the bottom remove oxygen from the water.",
+        "The layers do not mix, so oxygen from the surface does not reach the bottom.",
+        "Cold water cannot hold any oxygen.",
+        "Fish use up all the oxygen near the bottom."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, what allows the layers to mix in autumn?",
+       "options": [
+        "Rain adds fresh water to the bottom of the lake.",
+        "The surface water cools to about the same temperature as the deeper water.",
+        "Ice forms on the surface and pushes water down.",
+        "The deep water warms up and rises to the top."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is one effect of turnover?",
+       "options": [
+        "The lake loses most of its oxygen.",
+        "Fish move to the bottom of the lake permanently.",
+        "Algae stop growing for the rest of the year.",
+        "Nutrients from the bottom are carried toward the surface."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor mention that fish tend to avoid the deep water in late summer?",
+       "options": [
+        "To describe what happens to fish during turnover",
+        "To show that fish prefer warm water",
+        "To illustrate how little oxygen the deep water contains",
+        "To explain why fishing is better in autumn"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor begin by discussing how water behaves when its temperature changes?",
+       "options": [
+        "Students often confuse temperature with oxygen levels.",
+        "Temperature is the main cause of pollution in lakes.",
+        "Turnover happens only in lakes with very warm water.",
+        "Changes in water density explain why turnover happens."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor imply about cloudy water during the fall?",
+       "options": [
+        "It is a sign that the lake is unhealthy.",
+        "It does not necessarily mean that the lake is polluted.",
+        "It usually lasts throughout the winter.",
+        "It is caused by people living near the lake."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Based on the talk, what would most likely happen if a lake did not experience fall turnover?",
+       "options": [
+        "Algae would grow faster near the surface.",
+        "Its nutrients would collect near the surface.",
+        "Its deep water would continue to be low in oxygen.",
+        "Its surface water would become colder than its deep water."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How does the professor most likely view fall turnover?",
+       "options": [
+        "As something people should try to prevent",
+        "As a natural process that benefits lakes",
+        "As a growing environmental problem",
+        "As a process that scientists do not yet understand"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it at the coffee shop",
+       "distractor": "leave"
+      },
+      {
+       "context": "Are you coming to the study group tonight?",
+       "answer": "Yes but I might be a few minutes late",
+       "distractor": "lately"
+      },
+      {
+       "context": "What did the professor say about the quiz?",
+       "answer": "She said it will be on Friday instead",
+       "distractor": "told"
+      },
+      {
+       "context": "How do you usually get to campus?",
+       "answer": "I usually ride my bike when the weather is nice",
+       "distractor": "riding"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you at the meeting yesterday?",
+       "answer": "I had to finish a lab report that was due this morning",
+       "distractor": "finished"
+      },
+      {
+       "context": "Do you know if the gym is open on Sunday?",
+       "answer": "It's open but only until six in the evening",
+       "distractor": "opens"
+      },
+      {
+       "context": "Have you decided which classes to take next semester?",
+       "answer": "Not yet I'm still waiting to talk to my advisor",
+       "distractor": "waited"
+      },
+      {
+       "context": "What did you think of the guest speaker?",
+       "answer": "Her talk was much more interesting than I expected",
+       "distractor": "most"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Did the manager say why the event was postponed?",
+       "answer": "She didn't tell us why it had been postponed",
+       "distractor": "what"
+      },
+      {
+       "context": "Is the new research assistant settling in well?",
+       "answer": "He seems to be adjusting to the job quite quickly",
+       "distractor": "adjusted"
+      },
+      {
+       "context": "Why did you move to a different apartment?",
+       "answer": "The rent kept going up and I couldn't afford it anymore",
+       "distractor": "keep"
+      },
+      {
+       "context": "Would you recommend the summer research program?",
+       "answer": "Only if you're willing to spend most weekends in the lab",
+       "distractor": "spending"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You bought a used textbook from an online seller for your chemistry class. When the package arrived, you found that it was an older edition than the one listed on the website, and your professor requires the current edition. Write an email to the seller.",
+    "recipient": "Mr. Alvarez, the online bookseller",
+    "points": [
+     "Explain what you ordered and what you received.",
+     "Describe why the older edition is a problem for you.",
+     "Ask the seller to solve the problem in a specific way."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "At the front desk of a community swimming pool",
+    "sentences": [
+     "Welcome to the community swimming pool.",
+     "Please show your membership card when you arrive.",
+     "Lap swimming is available in the lanes on the left.",
+     "All children under twelve must be with an adult in the water.",
+     "Lockers are free to use, but you will need to bring your own lock.",
+     "If you would like to sign up for swimming lessons, please fill out a form at the desk."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Sports and staying active",
+    "questions": [
+     "What kinds of physical activity did you enjoy when you were younger, and do you still do them today?",
+     "Describe a time when you tried a new sport or form of exercise. How did it go?",
+     "Some people think schools should require students to take physical education every year, while others think it should be optional. Which view do you agree with, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
