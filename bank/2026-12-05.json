@@ -1,0 +1,921 @@
+{
+ "id": "2026-12-05",
+ "date": "2026-12-05",
+ "version": 1,
+ "createdAt": "2026-12-05T09:52:21Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-05T09:52:50Z",
+  "mismatches": 6,
+  "fixed": [
+   "W0 3.5 i0: phrases could swap; replaced with 'I finished reading the book you gave me' (distractor 'give')",
+   "W0 3.5 i2: distractor 'says' marginally fit; now 'snowing'",
+   "W0 4.5 i1: distractor 'meets' also valid; now 'meeting'",
+   "W0 4.5 i3: distractor 'in' interchangeable with 'of'; now 'floors'",
+   "W0 5.5 i0: 'if'/'whether' interchangeable; distractor now 'wanting'",
+   "W0 5.5 i2: 'relating' also valid; distractor now 'relate'"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How coral reefs are built"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Coral reefs look like rocks, but they are built by tiny animals. Each coral animal, called a polyp, {li|ves} inside a hard {sh|ell} that it makes from {mine|rals} in sea {wa|ter}. When a polyp dies, its shell {st|ays} behind. New polyps grow on top of the old {she|lls}, and over many years the reef gets {big|ger}. Most corals also {sh|are} their {bod|ies} with small plants called algae. The algae {ma|ke} food from sunlight, so reefs grow best in clear, warm, shallow water."
+    },
+    "4.5": {
+     "paragraph": "Coral reefs are among the largest structures created by living things, yet they are built by animals only a few millimeters wide. A coral polyp {abs|orbs} calcium from {seaw|ater} and uses it to {bu|ild} a stony {skel|eton} beneath its soft body. Polyps live in huge {colo|nies}, and when they die, new ones {gr|ow} on the {rem|ains}. Inside their tissues live {al|gae} that {pro|duce} sugars through photosynthesis and {sh|are} them with the coral. Because the algae need light, reefs form mainly in shallow, clear tropical water."
+    },
+    "5.5": {
+     "paragraph": "Coral reefs, which shelter roughly a quarter of all marine species, are constructed by colonies of tiny invertebrates called polyps. Each polyp {secr|etes} calcium carbonate, gradually {accumu|lating} a rigid {skel|eton} that {rem|ains} after the organism dies. Successive {gener|ations} build upon these deposits, so a large reef may represent thousands of years of {gro|wth}. The process depends on a {symb|iotic} relationship with algae, which {sup|ply} the coral with energy from photosynthesis. When water becomes too warm, corals {ex|pel} these partners, a {pheno|menon} known as bleaching."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Flyer",
+    "text": "WINTER CRAFT MARKET\nSaturday, December 12 | 10:00 a.m. - 4:00 p.m.\nRiverside Community Center, Main Hall\n\nShop for handmade gifts from more than 40 local artists, including candles, pottery, knitted scarves, and holiday cards. Admission is free.\n\nKids' Corner: From 11:00 a.m. to 1:00 p.m., children ages 5-12 can decorate cookies and make paper ornaments for $3 per child. All materials are provided.\n\nFood: The Riverside High School band will sell hot chocolate and soup. All money raised will help pay for the band's spring trip.\n\nParking: Spaces in the center's lot are limited. Free parking is also available at Lincoln Elementary School, one block east.\n\nWant to sell your work at our spring market? Applications are available at the front desk until January 31."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the flyer?",
+       "options": [
+        "To advertise an event where people can buy handmade items",
+        "To invite students to join the high school band",
+        "To ask local artists to teach art classes",
+        "To announce that a new parking lot has opened"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much does it cost to enter the market?",
+       "options": [
+        "$12 per family",
+        "$40",
+        "Nothing; admission is free",
+        "$3 per person"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the flyer say about parking?",
+       "options": [
+        "Visitors must pay to park at the school",
+        "Extra free parking is available at a nearby school",
+        "The community center's lot will be closed that day",
+        "Only artists may park at the community center"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What can children do at the Kids' Corner?",
+       "options": [
+        "Decorate cookies and make paper ornaments",
+        "Take a pottery class with an artist",
+        "Sell crafts that they made at home",
+        "Play music with the high school band"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How will the money from the food sales be used?",
+       "options": [
+        "It will pay for repairs to the community center",
+        "It will be given as prizes to local artists",
+        "It will help pay for a trip for the high school band",
+        "It will buy materials for the Kids' Corner"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about a parent who arrives with two children at 2:00 p.m.?",
+       "options": [
+        "The family will be required to park at the elementary school",
+        "The children will not be able to take part in the Kids' Corner",
+        "The family will have to pay $6 to enter the market",
+        "The market will close one hour after they arrive"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Who would most likely be interested in the last part of the flyer?",
+       "options": [
+        "A painter who hopes to sell her work at a future market",
+        "A student who plays in the high school band",
+        "A driver who cannot find a parking space",
+        "A parent looking for activities for young children"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the flyer mention Lincoln Elementary School?",
+       "options": [
+        "To explain where the Kids' Corner will be held",
+        "To suggest another place where visitors can park",
+        "To tell artists where to pick up applications",
+        "To show where the band will sell food"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "A family brings three children, ages 4, 7, and 10, and wants each child to do the Kids' Corner activities. Which statement is true?",
+       "options": [
+        "Only two of the children are old enough, so the family will pay $6",
+        "None of the children are old enough to take part",
+        "All three children can take part for a total of $9",
+        "The family will pay $3 in total for all three children"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Hanseatic League",
+    "text": "Between the thirteenth and seventeenth centuries, much of the trade in northern Europe was controlled by the Hanseatic League, an association of merchant groups and towns along the North and Baltic Seas. At its height, the league connected nearly two hundred towns, with the port of Lübeck serving as its unofficial capital. Members agreed to protect one another's ships, share legal privileges, and trade on favorable terms.\n\nThe league was unusual because it was never a state. It had no permanent army, no single ruler, and only an occasional assembly of representatives. Instead, its power came from cooperation. Hanseatic merchants operated large trading posts, called kontors, in foreign cities such as London, Bruges, and Bergen. Through these posts, they moved goods like grain, timber, furs, and dried fish across the region. When a ruler threatened their interests, member towns could respond with a trade embargo, refusing to buy from or sell to that ruler's territory. In 1370, after a war with Denmark, the league won a treaty that confirmed its commercial rights in the region.\n\nOver time, however, the league's influence faded. National monarchies grew stronger, Dutch and English merchants became serious competitors, and new Atlantic trade routes reduced the importance of the Baltic. By the late 1600s, the league had largely ceased to function."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How Denmark became the strongest power in the Baltic",
+        "How medieval merchants built their ships",
+        "How a trading association in northern Europe rose and declined",
+        "Why Dutch merchants stopped trading in the Baltic"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, which city served as the league's unofficial capital?",
+       "options": [
+        "Lübeck",
+        "Bergen",
+        "London",
+        "Bruges"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the passage, what were kontors?",
+       "options": [
+        "Meetings of the league's representatives",
+        "Taxes paid by member towns",
+        "Trading posts in foreign cities",
+        "Ships that carried grain and timber"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following is NOT mentioned as a good moved by Hanseatic merchants?",
+       "options": [
+        "Timber",
+        "Grain",
+        "Silk",
+        "Furs"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"height\" in the passage is closest in meaning to",
+       "options": [
+        "tallness",
+        "peak",
+        "weakness",
+        "beginning"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that the league had \"no permanent army, no single ruler\"?",
+       "options": [
+        "To argue that member towns were poorly defended",
+        "To show how the league differed from a state",
+        "To suggest that merchants preferred to live under kings",
+        "To explain why the league lost a war with Denmark"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what could member towns do when a ruler threatened their interests?",
+       "options": [
+        "Choose a new ruler for that territory",
+        "Stop trading with that ruler's territory",
+        "Send the league's army against that ruler",
+        "Move their trading posts to Lübeck"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the treaty of 1370?",
+       "options": [
+        "It showed that the league could defend its interests against a kingdom",
+        "It caused the league to lose its trading rights",
+        "It made Denmark a member of the league",
+        "It marked the end of the league"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, all of the following contributed to the league's decline EXCEPT",
+       "options": [
+        "new Atlantic trade routes",
+        "a war with Denmark",
+        "stronger national monarchies",
+        "competition from Dutch and English merchants"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"ceased\" in the passage is closest in meaning to",
+       "options": [
+        "started",
+        "pretended",
+        "stopped",
+        "continued"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the function of paragraph 2 in relation to paragraph 1?",
+       "options": [
+        "It compares Lübeck with other European capitals",
+        "It describes the daily lives of sailors in the league",
+        "It explains how the league exercised power without being a state",
+        "It gives the main reasons for the league's decline"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2? \"When a ruler threatened their interests, member towns could respond with a trade embargo, refusing to buy from or sell to that ruler's territory.\"",
+       "options": [
+        "Member towns could cut off trade with a ruler's lands if that ruler endangered their interests.",
+        "Rulers used embargoes to keep Hanseatic merchants out of their territory.",
+        "Rulers who felt threatened by member towns often refused to trade with them.",
+        "Member towns usually bought goods from threatening rulers to avoid an embargo."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the Baltic Sea from paragraph 3?",
+       "options": [
+        "The league's prosperity depended heavily on trade in the Baltic region",
+        "Baltic trade grew rapidly during the 1600s",
+        "The league avoided trading in the Baltic",
+        "English merchants controlled most of the Baltic trade"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the author mention London, Bruges, and Bergen?",
+       "options": [
+        "To list the towns that founded the league",
+        "To identify cities that competed with the league",
+        "To show where the league's assembly met",
+        "To give examples of foreign cities where the league had trading posts"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"favorable\" in the passage is closest in meaning to",
+       "options": [
+        "popular",
+        "strict",
+        "advantageous",
+        "temporary"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I took the bus this morning.",
+        "The seats are blue.",
+        "No, go ahead and sit down.",
+        "Yes, I'll take it."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "What time does the math review session start?",
+       "options": [
+        "Math is my favorite subject.",
+        "It starts at four in the library.",
+        "For about two hours.",
+        "I reviewed it last week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Can I borrow your charger for a minute?",
+       "options": [
+        "Sure, here you go.",
+        "It's a minute past nine.",
+        "My phone is new.",
+        "I borrowed it last month."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your trip home over the weekend?",
+       "options": [
+        "It was great to see my family.",
+        "I'll go home next weekend.",
+        "By train, usually.",
+        "The trip is on Friday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why is the cafeteria so crowded today?",
+       "options": [
+        "The cafeteria opens at seven.",
+        "Yes, it's a cafeteria.",
+        "I crowded the room yesterday.",
+        "I think there's a free lunch event."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Have you finished the reading for Thursday's seminar?",
+       "options": [
+        "Almost. I have one chapter left.",
+        "The seminar was on Thursday.",
+        "I'll read you a story.",
+        "Yes, I'm finishing it next week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Do you want me to save you a spot in line?",
+       "options": [
+        "I saved some money last year.",
+        "No, I didn't want one.",
+        "The line is in the spot.",
+        "That would be great, thanks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I can't find the room where our chemistry lab is supposed to be.",
+       "options": [
+        "I can find my chemistry book.",
+        "The lab report was supposed to be long.",
+        "Chemistry was my first class.",
+        "It moved to the second floor this week."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Are you going to apply for the summer internship?",
+       "options": [
+        "I applied sunscreen all summer.",
+        "I'm still deciding. The deadline is next week.",
+        "My summer was long.",
+        "The internship was last summer."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Who's in charge of booking the room for the club meeting?",
+       "options": [
+        "Yes, the meeting is in charge.",
+        "I think Maya said she'd handle it.",
+        "We met in the club last year.",
+        "The book is in the room."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped with work. Any chance you could cover my shift on Friday?",
+       "options": [
+        "I wish I could, but I'm out of town that weekend.",
+        "The swamp is full of water.",
+        "I covered the table with a cloth.",
+        "My shift ended on Friday last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have the notes from Monday's lecture, would you?",
+       "options": [
+        "I do. I'll email them to you tonight.",
+        "The lecture will be on Monday.",
+        "No, I wouldn't have.",
+        "I happened to be happy on Monday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm on the fence about taking the advanced statistics course.",
+       "options": [
+        "What's making you hesitate?",
+        "I took the course across the field.",
+        "Statistics was advanced last year.",
+        "The fence needs to be painted."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Don't you think the professor went a little overboard with the reading list?",
+       "options": [
+        "Seriously, there are twelve books on it.",
+        "I'll list the readings on board.",
+        "No, I don't think he went.",
+        "He went on a boat trip."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Mind if I tag along when you head to the bookstore?",
+       "options": [
+        "I headed there yesterday.",
+        "I tagged the books with my name.",
+        "Yes, I mind the bookstore.",
+        "Not at all. I'm leaving in ten minutes."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Resolving a final exam conflict",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Professor Lin, do you have a minute? I have a problem with the final exam schedule."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Of course. What's going on?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Your biology final is on December 15th at nine, but my chemistry final is at exactly the same time. I think the schedule changed after I registered."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That happens sometimes when rooms are reassigned. Have you talked to your chemistry professor?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I emailed him yesterday, but he said his exam can't be moved because about two hundred students are taking it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That makes sense. Well, university policy says that when two exams conflict, the smaller class offers a make-up time. My class has only forty students, so I'm the one who should help you."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's a relief. When would the make-up exam be?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'm giving one on December 16th at two in the afternoon for students with conflicts. Would that work?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, I don't have anything that day. Do I need to fill out a form?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Please submit the exam conflict form online by Friday, and attach a copy of both exam times. I can't approve it without that."
+     },
+     {
+      "speaker": "Man",
+      "text": "I'll do it tonight. Thank you so much."
+     },
+     {
+      "speaker": "Woman",
+      "text": "You're welcome. And keep studying. The make-up exam covers the same material."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to see the professor?",
+       "options": [
+        "He missed several biology classes",
+        "He wants to drop the biology course",
+        "He has two final exams at the same time",
+        "He wants to change his biology grade"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When will the man probably take the biology exam?",
+       "options": [
+        "On December 15th at nine in the morning",
+        "On Friday morning",
+        "On December 15th in the afternoon",
+        "On December 16th in the afternoon"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must the man do by Friday?",
+       "options": [
+        "Take a practice exam",
+        "Talk to his chemistry professor again",
+        "Visit the registrar's office",
+        "Submit a form online"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why can't the chemistry exam be moved?",
+       "options": [
+        "The registrar refused the request",
+        "Too many students are taking it",
+        "No other room is available",
+        "The chemistry professor will be traveling"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, why should she be the one to offer a make-up exam?",
+       "options": [
+        "Her class is smaller than the chemistry class",
+        "Her exam is shorter than the chemistry exam",
+        "She is responsible for the exam schedule",
+        "She has more free time than the other professor"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the professor imply when she says, \"I can't approve it without that\"?",
+       "options": [
+        "The man must show proof of both exam times for his request to be accepted",
+        "She does not believe the man's explanation",
+        "The form is not really necessary",
+        "The chemistry professor must approve the request first"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the cause of the exam conflict?",
+       "options": [
+        "The professor scheduled the exams at the same time on purpose",
+        "Every student in the biology class has the same conflict",
+        "The exam schedule was probably changed after the man chose his classes",
+        "The man probably misread the exam schedule"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the professor say that the make-up exam covers the same material?",
+       "options": [
+        "To suggest that the make-up exam will be easier",
+        "To remind the man that he still needs to prepare",
+        "To explain why the make-up exam is on a different day",
+        "To warn the man that the make-up exam will be longer"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the professor's attitude toward the man's situation?",
+       "options": [
+        "She thinks it is not her responsibility",
+        "She is annoyed that he did not notice the problem earlier",
+        "She doubts that he is telling the truth",
+        "She is understanding and follows the policy to help him"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Winter weather closures",
+    "speaker": "Dean of Students",
+    "text": "Good morning, everyone. With winter weather on the way, I want to explain how we'll let you know if campus closes. If snow or ice makes travel unsafe, the university will send a text alert to every student by 6:00 a.m. If you haven't signed up for alerts, please do so on the student portal this week. On a closure day, all in-person classes are canceled, but some professors may hold class online, so check your course page by 9:00 a.m. Dining halls and residence halls will stay open, although the dining halls will serve meals on a shorter schedule. Final exams will not be canceled. If campus is closed on an exam day, that exam will be moved to the next open day at the same time. Stay safe, and please don't drive unless you have to."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "The full schedule of final exams",
+        "New menus in the dining halls",
+        "What happens when the campus closes because of bad weather",
+        "How to drive safely in snow and ice"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "By what time will students receive a closure alert?",
+       "options": [
+        "9:00 a.m.",
+        "12:00 p.m.",
+        "6:00 a.m.",
+        "7:00 a.m."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the speaker ask students to do this week?",
+       "options": [
+        "Check their course pages every day",
+        "Buy warm clothes for the winter",
+        "Sign up for text alerts on the student portal",
+        "Choose new dates for their exams"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will happen to in-person classes on a closure day?",
+       "options": [
+        "They will be moved to the evening",
+        "They will be moved to the following week",
+        "They will be held as usual",
+        "They will be canceled, but some may meet online"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the speaker say about the dining halls?",
+       "options": [
+        "They will stay open but serve meals on a shorter schedule",
+        "They will close until campus reopens",
+        "They will move to the residence halls",
+        "They will serve only breakfast"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the speaker tell students to check their course pages?",
+       "options": [
+        "Exam results will be posted there",
+        "Some professors may teach their classes online",
+        "Dining hall hours will be listed there",
+        "Closure alerts will appear only there"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Suppose campus is closed on the day of a student's 2:00 p.m. final exam and reopens the next day. What will happen to the exam?",
+       "options": [
+        "It will be canceled",
+        "It will be given online that afternoon",
+        "It will be given the next day at 2:00 p.m.",
+        "It will be given the next day at 9:00 a.m."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about students who have not signed up for alerts?",
+       "options": [
+        "They may not find out about a closure early in the morning",
+        "They will not be allowed in the dining halls",
+        "Their exams will be canceled",
+        "They will have to pay a fine"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the speaker say, \"please don't drive unless you have to\"?",
+       "options": [
+        "To announce a new campus bus service",
+        "To encourage students to avoid unnecessary risks on closure days",
+        "Because the campus parking lots will be closed",
+        "Because exams will be moved to another location"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What did you do last weekend?",
+       "answer": "I finished reading the book you gave me",
+       "distractor": "give"
+      },
+      {
+       "context": "Is the library open on Sunday?",
+       "answer": "Yes but it doesn't open until noon",
+       "distractor": "opens"
+      },
+      {
+       "context": "Why are you wearing such a heavy coat?",
+       "answer": "The weather report said that it would snow",
+       "distractor": "snowing"
+      },
+      {
+       "context": "Where should I put these boxes?",
+       "answer": "You can leave them next to the front door",
+       "distractor": "leaves"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Did you get the email about the schedule change?",
+       "answer": "I don't think I received anything about it",
+       "distractor": "receive"
+      },
+      {
+       "context": "Why did you switch to a different lab section?",
+       "answer": "The old one met at the same time as my job",
+       "distractor": "meeting"
+      },
+      {
+       "context": "How did your presentation go?",
+       "answer": "It went better than I expected it to",
+       "distractor": "expect"
+      },
+      {
+       "context": "Could you tell me where the career center is?",
+       "answer": "It's on the third floor of the student union",
+       "distractor": "floors"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "What did the advisor want to know?",
+       "answer": "She wanted to know whether I had declared a major",
+       "distractor": "wanting"
+      },
+      {
+       "context": "Why was the meeting postponed?",
+       "answer": "None of the committee members were able to attend",
+       "distractor": "could"
+      },
+      {
+       "context": "Have you decided on a topic for your thesis?",
+       "answer": "I'm leaning toward something related to urban water systems",
+       "distractor": "relate"
+      },
+      {
+       "context": "What did the professor say about the late assignments?",
+       "answer": "He said he would accept them until the end of the week",
+       "distractor": "accepted"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Alvarez",
+    "course": "Educational Technology",
+    "question": "Many universities now record lectures and post them online so that students can watch them later. Some people believe this helps students learn, while others worry that it encourages students to skip class. Should universities record all lectures and make them available online? Why or why not?",
+    "posts": [
+     {
+      "name": "Kenji",
+      "text": "I think every lecture should be recorded. When I was sick for a week last semester, the recordings let me keep up with all my classes. They also help students who are learning in a second language, because we can pause and replay difficult parts. Students who want to skip class will probably skip anyway."
+     },
+     {
+      "name": "Hannah",
+      "text": "I disagree with recording every lecture. In my experience, when recordings are available, attendance drops and class discussions become much weaker because fewer people are there to participate. Professors could share their slides and notes online instead, and record a lecture only when a student has a good reason to miss it."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Scheduling a haircut at a salon",
+    "sentences": [
+     "I'd like to make an appointment.",
+     "Do you have anything open on Saturday?",
+     "We have one opening at eleven in the morning.",
+     "Would you like a trim or a completely new style?",
+     "Just a trim, please, and could you take a little off the sides?",
+     "Please arrive ten minutes early so that we have time to fill out a short new client form."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Free time and hobbies",
+    "questions": [
+     "Describe a hobby or activity you enjoy in your free time. How did you get started, and why do you like it?",
+     "Some people prefer to spend their free time alone, while others prefer to spend it with friends or family. Which do you prefer, and why?",
+     "Some people believe that schools and companies should give people more free time because rest makes them more productive. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
