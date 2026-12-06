@@ -1,0 +1,942 @@
+{
+ "id": "2026-12-06",
+ "date": "2026-12-06",
+ "version": 1,
+ "createdAt": "2026-12-06T09:52:09Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-06T09:52:25Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 3.5 i1: movie reply rewrote (good/sad clauses could swap); distractor now 'fun'",
+   "W0 4.5 i2: major reply rewrote (economics/biology could swap); distractor now 'wanting'",
+   "W0 4.5 i0: distractor 'says' -> 'told' (says was also acceptable)",
+   "L1 4.5 q0: question reworded to 'probably not buying a full-year permit' (she hadn't fully decided)"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How salt melts ice on roads"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "In winter, many cities spread salt on icy roads. Salt does not {he|at} the {i|ce}. {Ins|tead}, it {mi|xes} with the {th|in} layer of {wa|ter} that is {alw|ays} on top of ice. Salt {wa|ter} {fre|ezes} at a lower {tempe|rature} than pure water, so the ice begins to melt. As more ice melts, more salt dissolves, and the process continues. However, salt does not work well when it is very cold. On the coldest days, cities often add sand to help cars grip the road."
+    },
+    "4.5": {
+     "paragraph": "Each winter, road crews spread tons of salt to keep highways safe. Although it may {se|em} that salt {me|lts} ice {dire|ctly}, it {actu|ally} {wo|rks} by {lowe|ring} the {free|zing} point of {wa|ter}. A thin film of liquid {usu|ally} {cov|ers} ice, and salt dissolves into this film to form brine. Because brine stays liquid below zero degrees Celsius, nearby ice melts into it, creating even more brine. This effect weakens as temperatures fall, so ordinary salt becomes far less useful in extreme cold."
+    },
+    "5.5": {
+     "paragraph": "Spreading salt on frozen roads is among the most common winter maintenance practices, yet its mechanism is often misunderstood. Salt does not {gene|rate} heat; {rat|her}, it {depr|esses} the {free|zing} point of the {liq|uid} film that {pers|ists} on ice {surf|aces}. As salt {diss|olves}, the {resu|lting} brine {rem|ains} fluid at temperatures where pure water would solidify, so adjacent ice gradually melts into solution. The process becomes markedly less efficient in severe cold, prompting agencies to substitute compounds such as calcium chloride."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Westbrook Apartments Management\nTo: All Residents, Building C\nSubject: Water shutoff on Tuesday\n\nDear Residents,\n\nTo repair a leaking main pipe, the water in Building C will be turned off this Tuesday from 9 a.m. to 3 p.m. During this time, sinks, showers, and toilets will not work. We recommend filling a few bottles with water the night before.\n\nThe laundry room in Building A will stay open, and Building C residents may use it free of charge on Tuesday. Simply show your key card to the attendant.\n\nIf the repair finishes early, we will send a text message to everyone on our mailing list. If you are not on the list, please sign up at the front office.\n\nThank you for your patience,\nDana Ruiz, Property Manager"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why will the water in Building C be turned off?",
+       "options": [
+        "To test the residents' key cards",
+        "To install new showers",
+        "To clean the laundry room",
+        "To repair a leaking pipe"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "When will the water be turned off?",
+       "options": [
+        "On Tuesday from 3 p.m. to 9 p.m.",
+        "On Tuesday from 9 a.m. to 3 p.m.",
+        "On Tuesday night",
+        "On Monday from 9 a.m. to 3 p.m."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can Building C residents do on Tuesday?",
+       "options": [
+        "Pick up a new key card",
+        "Take showers in Building A",
+        "Get free bottled water at the front office",
+        "Use the laundry room in Building A for free"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the manager suggest residents do before the shutoff?",
+       "options": [
+        "Leave their apartments by 9 a.m.",
+        "Call the front office on Tuesday morning",
+        "Do their laundry on Monday",
+        "Store some water the night before"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must Building C residents do to use the laundry room for free?",
+       "options": [
+        "Sign up at the front office",
+        "Show their key card to the attendant",
+        "Bring their own laundry soap",
+        "Reply to the manager's email"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is suggested about residents who are not on the mailing list?",
+       "options": [
+        "They may not learn right away if the water comes back early.",
+        "They cannot use the laundry room in Building A.",
+        "They will have to pay for the repair.",
+        "They will receive a phone call instead of a text."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A Building C resident wants to wash clothes at noon on Tuesday. What should she do?",
+       "options": [
+        "Use the Building C laundry room after the repair begins",
+        "Ask the front office for written permission",
+        "Go to the Building A laundry room and show her key card",
+        "Pay the attendant in Building A"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the repair?",
+       "options": [
+        "It was requested by several residents.",
+        "It will continue on Wednesday.",
+        "It might be finished before 3 p.m.",
+        "It will affect every building in the complex."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which resident would benefit most from visiting the front office before Tuesday?",
+       "options": [
+        "One who wants to be told if the water returns early",
+        "One who needs to fill water bottles",
+        "One who lives in Building A",
+        "One who plans to do laundry in Building A"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Khipu: Records in Knotted String",
+    "text": "The Inca Empire, which stretched along the Andes Mountains of South America in the fifteenth and early sixteenth centuries, managed millions of people without a writing system like those used in Europe or Asia. Instead, Inca officials relied on khipu, devices made of colored cotton or wool cords tied with knots. A typical khipu had a main cord from which dozens or even hundreds of thinner cords hung.\n\nResearchers have shown that many khipu recorded numbers. The type of knot and its position on a cord indicated its value, using a base-ten system: knots near the bottom represented ones, those higher up represented tens, and so on. Specialists called khipukamayuq created and read these records, which tracked information such as population counts, taxes, and goods stored in warehouses.\n\nWhether khipu also preserved language remains debated. Spanish writers of the colonial period reported that khipu keepers could recite histories and songs from their cords. Some scholars believe that color and the direction of the knots may have encoded words, but no one has yet fully deciphered such a system. Because many khipu were destroyed after the Spanish conquest, the evidence that survives is limited."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How the Inca built roads through the Andes",
+        "How cotton and wool were produced in South America",
+        "How Spanish writers learned the Inca language",
+        "How the Inca used knotted cords to keep records"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, what were khipu made of?",
+       "options": [
+        "Clay tablets with symbols",
+        "Sheets of paper tied together",
+        "Colored cords of cotton or wool",
+        "Pieces of carved wood"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"relied\" in the passage is closest in meaning to",
+       "options": [
+        "reflected",
+        "depended",
+        "waited",
+        "insisted"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what did knots near the bottom of a cord represent?",
+       "options": [
+        "Hundreds",
+        "Ones",
+        "The name of the khipu keeper",
+        "Tens"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the passage, who created and read khipu?",
+       "options": [
+        "Spanish writers",
+        "Merchants from Europe",
+        "Farmers in every village",
+        "Specialists called khipukamayuq"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention writing systems used in Europe or Asia?",
+       "options": [
+        "To argue that the Inca system was less effective",
+        "To show that the Inca borrowed ideas from other regions",
+        "To emphasize that the Inca kept records in a different way",
+        "To explain how the Spanish learned to read khipu"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"tracked\" in the passage is closest in meaning to",
+       "options": [
+        "recorded",
+        "hunted",
+        "shipped",
+        "divided"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, which kind of information did khipu record?",
+       "options": [
+        "Weather predictions",
+        "Population counts and taxes",
+        "Maps of mountain roads",
+        "Prices of goods in Spain"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about a knot on a khipu cord?",
+       "options": [
+        "Each knot represented a single word in the Inca language.",
+        "Knots near the top of a cord were not counted.",
+        "Only one knot could be tied on each cord.",
+        "The same kind of knot could stand for different values depending on where it was tied."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, why is the evidence about khipu limited?",
+       "options": [
+        "Most khipu were too fragile to be studied.",
+        "Khipu keepers refused to share their records.",
+        "The Inca stopped using khipu before the Spanish arrived.",
+        "Many khipu were destroyed after the Spanish conquest."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that Spanish writers reported khipu keepers reciting histories and songs?",
+       "options": [
+        "To explain why so many khipu were destroyed",
+        "To argue that khipu were mainly used for entertainment",
+        "To present evidence that khipu may have recorded more than numbers",
+        "To show that Spanish writers fully understood khipu"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2? 'The type of knot and its position on a cord indicated its value, using a base-ten system: knots near the bottom represented ones, those higher up represented tens, and so on.'",
+       "options": [
+        "Only the type of knot, not its position, showed whether a number was large or small.",
+        "A knot's value depended on its type and on where it was placed, following a base-ten pattern.",
+        "Knots were always placed at the bottom of a cord to show ones and tens.",
+        "Khipu keepers invented the base-ten system so that they would no longer need knots."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"deciphered\" in the passage is closest in meaning to",
+       "options": [
+        "destroyed",
+        "ignored",
+        "decoded",
+        "collected"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the idea that color and knot direction encoded words?",
+       "options": [
+        "Most scholars have rejected it.",
+        "It is a possibility that has not been confirmed.",
+        "It was first proposed by Inca officials.",
+        "It has been proven by complete translations of several khipu."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which statement would the author most likely agree with?",
+       "options": [
+        "Khipu were mainly decorative objects with little practical use.",
+        "The base-ten system made khipu impossible for officials to read.",
+        "Spanish reports prove that khipu recorded spoken language.",
+        "The Inca showed that a large state could be run without a conventional writing system."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "The library is a quiet building.",
+        "Yes, I knew the librarian.",
+        "I closed the book last night.",
+        "I think it's open until ten."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Can you help me carry these boxes upstairs?",
+       "options": [
+        "I helped carry it tomorrow.",
+        "Yes, I like those stairs.",
+        "Sure, give me the heavy one.",
+        "The boxes were upstairs yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Where did you buy that jacket?",
+       "options": [
+        "At a small shop near my apartment.",
+        "Yes, I bought it.",
+        "My jacket is blue.",
+        "I'll buy one next week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Is it going to rain this afternoon?",
+       "options": [
+        "It rained on my afternoon.",
+        "No, I'm going to the train.",
+        "The forecast says it might, so bring an umbrella.",
+        "It was raining since tomorrow."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How was your chemistry exam?",
+       "options": [
+        "I'll be expecting it yesterday.",
+        "The exam is in the chemistry building.",
+        "Better than I expected, actually.",
+        "Chemistry is a science class."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Would you mind if I borrowed your notes from Monday's lecture?",
+       "options": [
+        "I didn't mind the lecture.",
+        "I borrowed them from the library.",
+        "Not at all. I'll email them to you tonight.",
+        "The lecture was on Monday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Why is the cafeteria so crowded today?",
+       "options": [
+        "They're giving out free pizza for the club fair.",
+        "Yes, it's a big cafeteria.",
+        "The cafeteria crowded me yesterday.",
+        "I'll be eating lunch since noon."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Have you registered for spring classes yet?",
+       "options": [
+        "Spring is my favorite season.",
+        "I registered the classes next week.",
+        "Not yet. My advisor has to approve my schedule first.",
+        "The classes were full of students."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Which bus should I take to get to the stadium?",
+       "options": [
+        "The stadium was built last year.",
+        "I took a bus to the stadium tomorrow.",
+        "Yes, you should take it.",
+        "Any bus that stops in front of the library will get you there."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "The printer in the lab is out of paper again.",
+       "options": [
+        "I printed my paper in the lab again.",
+        "I'll let the front desk know.",
+        "The lab is out of the building.",
+        "It will be out of paper yesterday."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I can't believe Professor Lin moved the deadline up to Friday.",
+       "options": [
+        "I'll move it up after I believed it.",
+        "Professor Lin moved to a new office on Friday.",
+        "Yes, Friday comes right after Thursday.",
+        "Tell me about it. I haven't even started the outline."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare phone charger, would you?",
+       "options": [
+        "The charger is a spare part of the battery.",
+        "I'd happen to charge it yesterday.",
+        "No, it happened to my phone.",
+        "I might. What kind of phone do you have?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'm thinking about dropping statistics, but I'm on the fence.",
+       "options": [
+        "Why not talk to the professor before you decide?",
+        "I dropped it on the fence yesterday.",
+        "The fence around the math building is new.",
+        "Statistics will be thought about tomorrow."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Didn't you say you were going to the career fair this morning?",
+       "options": [
+        "I'm going to say it at the fair.",
+        "The career fair is a fair career.",
+        "Yes, I'll say it this morning.",
+        "I was, but my shift at work ran late."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "If it's not too much trouble, could you save me a seat at the talk?",
+       "options": [
+        "No problem. I'll put my bag on the chair next to me.",
+        "The seats were saved by the talk.",
+        "I saved my seat yesterday.",
+        "Yes, it's a lot of trouble to talk."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Buying a campus parking permit",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I just moved off campus, so I'll be driving to class now. Can I buy a parking permit here?"
+     },
+     {
+      "speaker": "Man",
+      "text": "You can. Are you looking for a semester permit or a full-year permit?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Probably just the spring semester. How much is that?"
+     },
+     {
+      "speaker": "Man",
+      "text": "A semester permit is one hundred twenty dollars. The full year is two hundred, so it's a better deal if you think you'll drive next fall too."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'm not sure yet. I might move back into the dorms. Where can I park with a student permit?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Students can use the three large lots on the east side of campus. The lots near the main buildings are for faculty and staff."
+     },
+     {
+      "speaker": "Woman",
+      "text": "The east side is pretty far from the science building, though. All my labs are there."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's true, but a free shuttle leaves the east lots every ten minutes. Most students find it faster than walking."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay, that helps. What do I need to apply?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Just your student ID and your car's registration. You can also apply online, but if you do it here, you get the permit today."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Great, I have both with me."
+     },
+     {
+      "speaker": "Man",
+      "text": "Perfect. And remember, if the permit isn't hanging from your mirror where we can see it, you can still get a ticket."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the office?",
+       "options": [
+        "To buy a parking permit",
+        "To ask about moving into a dorm",
+        "To get a new student ID",
+        "To report a parking ticket"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Where can students with a student permit park?",
+       "options": [
+        "In the lots on the east side of campus",
+        "Next to the science building",
+        "In the lots near the main buildings",
+        "Anywhere on campus after ten o'clock"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the woman need to apply for the permit?",
+       "options": [
+        "A letter from her landlord",
+        "A copy of her class schedule",
+        "A shuttle pass",
+        "Her student ID and her car's registration"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why is the woman probably not buying a full-year permit?",
+       "options": [
+        "Her labs end after the spring semester.",
+        "She cannot afford two hundred dollars.",
+        "She might move back into the dorms.",
+        "Full-year permits are only for staff."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man mention the shuttle?",
+       "options": [
+        "To suggest that she does not need a permit",
+        "To explain why parking is expensive",
+        "To respond to the woman's concern about the distance to her labs",
+        "To recommend that she apply online"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the man, what is an advantage of applying at the office?",
+       "options": [
+        "She can choose any parking lot.",
+        "She will pay a lower price.",
+        "She will not need her registration.",
+        "She can receive the permit the same day."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the full-year permit?",
+       "options": [
+        "It allows students to park near the main buildings.",
+        "It includes free rides on the shuttle.",
+        "It can only be bought online.",
+        "It costs less than buying two semester permits."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the man's purpose when he says, \"That's true, but a free shuttle leaves the east lots every ten minutes\"?",
+       "options": [
+        "To disagree that the east lots are far away",
+        "To suggest that the woman take her labs at a different time",
+        "To acknowledge the woman's problem and offer a solution",
+        "To tell the woman she should not have moved off campus"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man give the woman a final reminder?",
+       "options": [
+        "To remind her that the shuttle stops running at night",
+        "To warn her that owning a permit does not prevent a ticket if it is not displayed",
+        "To explain that she must renew the permit every month",
+        "To tell her that the price may change next semester"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "The urban heat island effect",
+    "text": "Today let's look at a pattern that city planners pay a lot of attention to: the urban heat island effect. Basically, cities tend to be warmer than the countryside around them, and the difference is often largest at night. On a calm summer evening, a large city can be several degrees warmer than nearby farmland.\n\nSo why does this happen? One reason is the materials cities are made of. Asphalt, concrete, and dark rooftops absorb a lot of sunlight during the day and store that energy as heat. After sunset, they slowly release it, which keeps the air warm. In the countryside, by contrast, plants and moist soil use part of the sun's energy to evaporate water, and evaporation has a cooling effect. Cities have fewer plants and less exposed soil, so they lose much of that natural cooling.\n\nA second reason is human activity itself. Cars, air conditioners, and factories all give off heat. And when tall buildings stand close together, they can block the wind, so warm air stays trapped in the streets.\n\nWhy does this matter? Higher temperatures increase energy use, because people run their air conditioners longer. Extra heat can also be dangerous for elderly people during heat waves.\n\nThe good news is that cities can reduce the effect. Some are planting more trees, which provide shade and cool the air through evaporation. Others encourage light-colored, or cool, roofs that reflect sunlight instead of absorbing it. Even green roofs, which are covered with plants, can make a measurable difference."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "Why air conditioners use so much energy",
+        "Why cities are often warmer than the areas around them",
+        "How tall buildings are designed",
+        "How farmers protect crops from summer heat"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, when is the temperature difference often largest?",
+       "options": [
+        "At noon",
+        "During the winter",
+        "At night",
+        "In the early morning"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, which of these gives off heat in cities?",
+       "options": [
+        "Rivers and lakes",
+        "Trees and grass",
+        "Cars and air conditioners",
+        "Light-colored roofs"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is one way cities are reducing the effect?",
+       "options": [
+        "Building taller buildings",
+        "Planting more trees",
+        "Using more asphalt",
+        "Closing parks at night"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the professor, why does the countryside stay cooler?",
+       "options": [
+        "Farmland receives less sunlight than cities.",
+        "Plants and moist soil use the sun's energy to evaporate water.",
+        "Wind is blocked by hills in rural areas.",
+        "There are more factories in the countryside."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the professor mention tall buildings standing close together?",
+       "options": [
+        "To show that cities have run out of space",
+        "To compare them to trees that provide shade",
+        "To explain how they can trap warm air by blocking the wind",
+        "To argue that they use less energy than small buildings"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, why does the effect increase energy use?",
+       "options": [
+        "Streetlights stay on later at night.",
+        "People run their air conditioners longer.",
+        "Cars need more fuel in hot weather.",
+        "Factories must produce more goods."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How do cool roofs help reduce city temperatures?",
+       "options": [
+        "They reflect sunlight instead of absorbing it.",
+        "They block the wind from entering streets.",
+        "They are covered with plants that need water.",
+        "They release stored heat during the day."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about why cities stay warm after sunset?",
+       "options": [
+        "Plants in cities give off heat at night.",
+        "Materials such as asphalt release heat they stored during the day.",
+        "Air conditioners are used more at night than during the day.",
+        "Sunlight continues to reach city streets after dark."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How does the professor organize the lecture?",
+       "options": [
+        "By listing problems without offering any solutions",
+        "By telling the history of a scientific discovery in order",
+        "By comparing two cities and choosing the better one",
+        "By describing a pattern, explaining its causes, noting its effects, and presenting solutions"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor mention that trees cool the air through evaporation?",
+       "options": [
+        "To explain why trees need large amounts of water",
+        "To suggest that rural areas should plant fewer trees",
+        "To show that planting trees restores a cooling process cities have lost",
+        "To argue that green roofs are less effective than trees"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Based on the lecture, which area would probably be warmest on a summer night?",
+       "options": [
+        "A neighborhood park with many large trees",
+        "A crowded downtown block with dark roofs and few trees",
+        "A suburb where most houses have light-colored roofs",
+        "A wide field of crops outside the city"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going after class?",
+       "answer": "I'm going to the library to return some books",
+       "distractor": "went"
+      },
+      {
+       "context": "Did you like the movie last night?",
+       "answer": "Yes it was much funnier than I had expected",
+       "distractor": "fun"
+      },
+      {
+       "context": "Can you meet me for lunch tomorrow?",
+       "answer": "Sure I'm free any time after twelve o'clock",
+       "distractor": "freely"
+      },
+      {
+       "context": "Why do you look so tired today?",
+       "answer": "I stayed up late studying for my history exam",
+       "distractor": "stay"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "What did the professor say about the final project?",
+       "answer": "She said we can work in groups of three",
+       "distractor": "told"
+      },
+      {
+       "context": "Have you found a new apartment yet?",
+       "answer": "Not yet but I'm visiting two places this weekend",
+       "distractor": "visited"
+      },
+      {
+       "context": "Why did you change your major?",
+       "answer": "I realized I wanted a career in public health",
+       "distractor": "wanting"
+      },
+      {
+       "context": "Is the campus bookstore still selling winter jackets?",
+       "answer": "I think they sold out of most sizes last week",
+       "distractor": "sell"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you know why the meeting was canceled?",
+       "answer": "Apparently the manager had to fly out for a family emergency",
+       "distractor": "flew"
+      },
+      {
+       "context": "How did the interview go?",
+       "answer": "Better than I expected although they asked some tough questions",
+       "distractor": "asking"
+      },
+      {
+       "context": "Did you ever find out who won the scholarship?",
+       "answer": "They haven't announced the winner yet but it should be soon",
+       "distractor": "announcing"
+      },
+      {
+       "context": "What would you do differently if you took the course again?",
+       "answer": "I would start the research paper much earlier in the semester",
+       "distractor": "started"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "Your student club ordered a large cake from a bakery for its end-of-semester party. The party has now been moved to a different day because the room you reserved is no longer available. Write an email to the bakery manager.",
+    "recipient": "Ms. Okafor, the manager of the bakery",
+    "points": [
+     "Explain why the date of the party has changed.",
+     "Ask whether the bakery can deliver the cake on the new date.",
+     "Request one change to the cake's design or message."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Taking a cooking class at a community center",
+    "sentences": [
+     "Welcome to tonight's beginner cooking class.",
+     "Please wash your hands before touching any food.",
+     "Every table has a cutting board, a knife, and a bowl.",
+     "Tonight we will make a simple vegetable soup and some fresh bread.",
+     "If you have a food allergy, please tell the instructor before we start cooking tonight.",
+     "At the end of the class, you can take home any leftovers in the containers by the door."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Weather and seasons",
+    "questions": [
+     "What is the weather usually like where you live, and which season do you enjoy the most?",
+     "Tell me about a time when the weather changed your plans. What happened?",
+     "Some people believe that extreme heat or cold makes it harder for students to concentrate on their studies. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
