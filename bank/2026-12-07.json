@@ -1,0 +1,919 @@
+{
+ "id": "2026-12-07",
+ "date": "2026-12-07",
+ "version": 1,
+ "createdAt": "2026-12-07T09:52:00Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-07T09:52:08Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 4.5 #2: word order ambiguous (store hours) -> replaced item",
+   "W0 5.5 #4: two valid orders -> rewritten as 'No but it should have been delivered by now'",
+   "R0 5.5: blank 'analyzes/analyses' spelling ambiguity -> 'interprets'",
+   "all MCQ/choose options shuffled (agent flagged answer always first pre-shuffle)"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How bats use echolocation"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Bats can fly and hunt at night, even when it is completely dark. They do this by using sound. A bat makes short, high {ca|lls} that most people cannot {he|ar}. When the sound {hi|ts} an insect or a tree, it {bou|nces} back to the bat's {ea|rs}. The bat {lis|tens} to these echoes to learn where things are and how far {aw|ay} they are. This skill is called echolocation. It {he|lps} bats catch {fo|od} and avoid {wa|lls} in caves."
+    },
+    "4.5": {
+     "paragraph": "Most bats hunt in darkness, so they cannot depend on their eyes to find food. Instead, they rely on a skill called echolocation. A bat {prod|uces} rapid bursts of {so|und} that are too high for humans to {det|ect}. These sounds {tra|vel} outward and {ref|lect} off nearby {obj|ects}. By {meas|uring} how long each echo takes to {ret|urn}, the bat can judge the {dist|ance}, size, and even {move|ment} of its prey. As it gets closer to an insect, it calls faster to track it more precisely."
+    },
+    "5.5": {
+     "paragraph": "Echolocation allows many bat species to navigate and forage in complete darkness with remarkable precision. A hunting bat {em|its} ultrasonic pulses, often {exce|eding} the upper limit of human {hea|ring}, and then {inter|prets} the returning echoes. Subtle {diffe|rences} in the timing and {inte|nsity} of these echoes {ena|ble} it to {cons|truct} a detailed acoustic {m|ap} of its {surrou|ndings}. Some moths have evolved a striking countermeasure: they produce their own clicks, which appear to jam the bat's signals and help the insects escape."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Notice",
+    "text": "CAMPUS BIKE REGISTRATION – SPRING SEMESTER\n\nAll bicycles parked on campus must be registered with Campus Safety by February 1. Registration is free and takes about five minutes.\n\nHow to register:\n• Bring your bike and student ID to the Campus Safety office (Student Services Building, Room 104), Monday–Friday, 9:00 a.m.–4:00 p.m.\n• Staff will record your bike's serial number and attach a blue sticker to the frame.\n\nWhy register?\nRegistered bikes are much easier to return to their owners if they are lost or stolen. Each year, our office recovers dozens of bikes that we cannot return because there is no record of who owns them.\n\nPlease note: Unregistered bikes left at campus racks after February 15 may be removed. Removed bikes will be held for 30 days.\n\nQuestions? Email bikes@campussafety.edu"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the notice?",
+       "options": [
+        "To explain where new bike racks will be built",
+        "To advertise used bikes for sale",
+        "To tell students that they must register their bikes",
+        "To announce a new bike-sharing program"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will staff attach to a registered bike?",
+       "options": [
+        "A blue sticker",
+        "A license plate",
+        "A red tag",
+        "A metal lock"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much does it cost to register a bike?",
+       "options": [
+        "It depends on the type of bike",
+        "Nothing",
+        "Five dollars",
+        "Ten dollars per semester"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Where should students go to register their bikes?",
+       "options": [
+        "The front desk of their residence hall",
+        "The bike racks near the library",
+        "An online registration page",
+        "Room 104 in the Student Services Building"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about many of the bikes the office recovers?",
+       "options": [
+        "They belong to students from other schools.",
+        "Their owners cannot be identified.",
+        "They were taken by Campus Safety by mistake.",
+        "They were left outside during the winter."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What may happen to an unregistered bike at a campus rack after February 15?",
+       "options": [
+        "It will be registered automatically.",
+        "It will be given to another student.",
+        "Its owner will have to pay a fine.",
+        "It may be removed and kept for 30 days."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the notice mention that the office recovers dozens of bikes each year?",
+       "options": [
+        "To show that the office needs more staff",
+        "To point out an advantage of registering",
+        "To warn students that bike theft is increasing",
+        "To ask students to report lost bikes by email"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "A student plans to register her bike on a Saturday afternoon. What problem will she most likely face?",
+       "options": [
+        "Staff will not have any stickers left.",
+        "She will need to bring a photo of her bike.",
+        "The office will be closed.",
+        "She will have missed the registration deadline."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which student is most likely to be affected by the rule that takes effect after February 15?",
+       "options": [
+        "A student who leaves an unregistered bike at a campus rack",
+        "A student who registered his bike in January",
+        "A student who keeps her bike at an off-campus apartment",
+        "A student who walks to all of his classes"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Why Volcanic Soils Are So Fertile",
+    "text": "Living near an active volcano seems like a dangerous choice, yet millions of farmers around the world do exactly that. From the slopes of Mount Etna in Italy to the highlands of Java in Indonesia, some of the most productive farmland on Earth lies in the shadow of volcanoes. The reason is the soil, which is often remarkably fertile.\n\nWhen a volcano erupts, it releases ash and rock that contain minerals such as potassium, phosphorus, and magnesium. Plants need these nutrients to grow, but many older soils have lost them over time because rain gradually washes them away. Volcanic ash, in contrast, delivers a fresh supply. Because ash particles are small and porous, they also weather quickly and can begin turning into soil within a few decades. In addition, volcanic soils tend to hold water well while still allowing air to reach plant roots.\n\nThese benefits do not appear immediately, however. A thick layer of fresh ash can bury crops and make land unusable for years. Only after the ash weathers and mixes with organic matter does it become rich farmland. For this reason, farmers near volcanoes accept a trade-off: they face the risk of occasional destruction in exchange for long-term harvests that soils elsewhere cannot easily match."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why soils near volcanoes are often good for farming",
+        "Why farmers are moving away from volcanoes",
+        "How scientists predict volcanic eruptions",
+        "How rain creates new soil on mountains"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what does volcanic ash contain?",
+       "options": [
+        "Minerals such as potassium and phosphorus",
+        "Salt from the ocean",
+        "Seeds from nearby forests",
+        "Large amounts of plant roots"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the passage, why have many older soils lost their nutrients?",
+       "options": [
+        "Rain has slowly washed the nutrients away.",
+        "Farmers have stopped using them.",
+        "They are too far from the ocean.",
+        "Volcanoes have covered them with rock."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"productive\" in the passage is closest in meaning to",
+       "options": [
+        "dangerous",
+        "expensive",
+        "crowded",
+        "producing a lot"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, what can a thick layer of fresh ash do?",
+       "options": [
+        "Make crops grow taller right away",
+        "Turn into rich farmland within one season",
+        "Stop rain from falling on farms",
+        "Bury crops and make land unusable for years"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention Mount Etna and Java?",
+       "options": [
+        "To compare the sizes of two famous volcanoes",
+        "To describe places where eruptions have stopped",
+        "To explain why some volcanoes are more dangerous",
+        "To give examples of productive farming areas near volcanoes"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the passage, why does volcanic ash turn into soil relatively quickly?",
+       "options": [
+        "It contains large amounts of water.",
+        "It is heated by the volcano for many years.",
+        "Its particles are small and porous.",
+        "Farmers mix it with fertilizer."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"gradually\" in the passage is closest in meaning to",
+       "options": [
+        "slowly over time",
+        "completely",
+        "suddenly",
+        "rarely"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about farmers who live near volcanoes?",
+       "options": [
+        "They do not know that volcanoes can erupt.",
+        "They plant crops only in fresh ash.",
+        "They usually move away after each eruption.",
+        "They believe the long-term benefits outweigh the risks."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following is NOT mentioned as a benefit of volcanic soils?",
+       "options": [
+        "They hold water well.",
+        "They stay warmer than other soils.",
+        "They allow air to reach plant roots.",
+        "They supply minerals that plants need."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author begin by saying that living near an active volcano \"seems like a dangerous choice\"?",
+       "options": [
+        "To show that volcanoes are less dangerous than people think",
+        "To criticize governments for allowing farming near volcanoes",
+        "To argue that farmers should leave volcanic regions",
+        "To introduce a puzzle that the passage goes on to explain"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 3? \"Only after the ash weathers and mixes with organic matter does it become rich farmland.\"",
+       "options": [
+        "Organic matter breaks down faster than ash does on farmland.",
+        "Ash becomes good farmland only once it has broken down and combined with organic material.",
+        "Ash mixes with organic matter immediately, so it is rich farmland right away.",
+        "Farmland becomes rich only after the ash has been removed from it."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"porous\" in the passage is closest in meaning to",
+       "options": [
+        "very smooth",
+        "extremely heavy",
+        "easily melted",
+        "full of tiny holes"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Based on the passage, a very old soil in a rainy region far from any volcano would most likely",
+       "options": [
+        "contain fewer of the minerals that plants need",
+        "produce larger harvests than volcanic soil",
+        "hold more water than volcanic soil",
+        "be covered by a thick layer of ash"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the author mention that many older soils have lost nutrients over time?",
+       "options": [
+        "To suggest that farmers should avoid all older soils",
+        "To explain why volcanoes erupt more often in rainy areas",
+        "To show that rain is the main source of plant nutrients",
+        "To contrast them with the fresh supply of nutrients that ash provides"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know what time the library closes tonight?",
+       "options": [
+        "The library has a lot of books.",
+        "I closed the book last night.",
+        "Yes, I read that library book.",
+        "I think it's open until ten."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "Lunch is my favorite meal of the day.",
+        "I liked the lunch I had a class with.",
+        "Sure, I'm free at noon.",
+        "The class was very long."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "Yes, it's a backpack.",
+        "I'll buy one tomorrow.",
+        "At the campus bookstore.",
+        "It's very heavy to carry."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "The seat was blue.",
+        "I'm taking five classes.",
+        "I took the bus today.",
+        "No, go ahead and sit down."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "I'll go away next weekend.",
+        "Great, I went hiking with some friends.",
+        "It was the end of the week.",
+        "Weekends are Saturday and Sunday."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "I found it hard to study.",
+        "I couldn't find time to call you.",
+        "Student IDs are made of plastic.",
+        "Did you check your jacket pocket?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Have you finished the reading for Thursday?",
+       "options": [
+        "The reading room is upstairs.",
+        "Almost. I just have one chapter left.",
+        "Thursday comes after Wednesday.",
+        "I'll have finished it last week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why is the elevator out of service?",
+       "options": [
+        "I'll serve dinner a little later.",
+        "We took the elevator yesterday.",
+        "I heard they're repairing it this morning.",
+        "Yes, that's the elevator."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Could you send me the slides from today's meeting?",
+       "options": [
+        "Sure, I'll email them to you this afternoon.",
+        "Today is a good day for it.",
+        "I sent a meeting last week.",
+        "The meeting slid to the left."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Should I bring anything to the study group?",
+       "options": [
+        "Maybe some snacks, if you don't mind.",
+        "The group studied there last night.",
+        "I brought it to the store already.",
+        "We grouped the books by color."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm running a little behind. Could you save me a seat?",
+       "options": [
+        "The seat behind me was broken.",
+        "You should run faster in the race.",
+        "I saved some money last month.",
+        "No problem. I'll put my bag on the chair next to me."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "That presentation went way better than I expected.",
+       "options": [
+        "It went better on the bus.",
+        "See? All that practice paid off.",
+        "I expect to go that way later.",
+        "The presentation is in a gift box."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Do you mind if I open the window?",
+       "options": [
+        "My mind is open to new ideas.",
+        "Not at all. It's pretty stuffy in here.",
+        "Yes, I opened it last night.",
+        "The window faces the street."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'm thinking of dropping my chemistry class.",
+       "options": [
+        "Chemistry is the study of matter.",
+        "I'll think of you later.",
+        "I dropped my phone yesterday.",
+        "Really? Have you talked to your advisor first?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a charger I could borrow, would you?",
+       "options": [
+        "It happened last week.",
+        "Charges are paid every month.",
+        "I borrowed a book from the library.",
+        "Sure. What kind does your phone use?"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Requesting a book through interlibrary loan",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, can I help you find something?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I hope so. I need a book called Rivers and Cities for my urban history paper, but the catalog says our library doesn't own it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Let me check. You're right, we don't have it. But you can request it through interlibrary loan. We borrow it from another university for you."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh, I didn't know that was possible. Does it cost anything?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "No, it's free for students. You just fill out a short online form with the title, the author, and your student ID number."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. How long does it usually take to arrive?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Most books get here in about a week, but it can take up to two weeks during busy times, like the end of the semester."
+     },
+     {
+      "speaker": "Man",
+      "text": "Hmm, my paper is due in ten days. That might be too tight."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Then think about whether you really need the whole book. If you only need a chapter or two, we can request scanned copies instead. Those usually arrive by email in two or three days."
+     },
+     {
+      "speaker": "Man",
+      "text": "Actually, I only need the chapter about flood control. I'll request that."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Good choice. Just write the chapter title and page numbers in the comments box."
+     },
+     {
+      "speaker": "Man",
+      "text": "Perfect. Thanks, I'll fill out the form right now."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the library?",
+       "options": [
+        "To get a book that the library does not own",
+        "To ask about a job at the library",
+        "To reserve a study room",
+        "To return a book that is late"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much does interlibrary loan cost students?",
+       "options": [
+        "Nothing",
+        "It depends on the university",
+        "A small fee per book",
+        "The same as a late fee"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will the man probably do next?",
+       "options": [
+        "Fill out a request for one chapter",
+        "Buy the book at a bookstore",
+        "Change the topic of his paper",
+        "Visit another university's library"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the man say, \"That might be too tight\"?",
+       "options": [
+        "He is worried the book will not arrive before his paper is due.",
+        "He believes the library is too busy to help him.",
+        "He has too many classes this semester.",
+        "He thinks the online form is too short."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the woman, how long do scanned chapters usually take to arrive?",
+       "options": [
+        "Up to two weeks",
+        "Ten days",
+        "About one week",
+        "Two or three days"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the woman tell the man to write in the comments box?",
+       "options": [
+        "His paper's due date",
+        "The university that owns the book",
+        "The name of his professor",
+        "The chapter title and page numbers"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman ask the man to think about whether he needs the whole book?",
+       "options": [
+        "To encourage him to choose a different book",
+        "To suggest a faster way to get what he needs",
+        "To explain why his request might be rejected",
+        "To find out if he has read the book before"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about interlibrary loan near the end of the semester?",
+       "options": [
+        "Scanned chapters are no longer offered.",
+        "Books arrive faster because classes are ending.",
+        "It is not available to students then.",
+        "Many people use it, so deliveries are slower."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "If the man had needed the entire book, what would most likely have happened?",
+       "options": [
+        "He might not have received it before his deadline.",
+        "The woman would have lent him her own copy.",
+        "He could have picked it up the next day.",
+        "He would have had to pay for it."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Food scrap collection in the residence halls",
+    "speaker": "Residence life director",
+    "text": "Good evening, everyone. Starting next Monday, all residence halls will begin collecting food scraps for composting. You'll find a small green bin on each floor, right next to the recycling station. Please put fruit and vegetable peels, coffee grounds, eggshells, and used paper napkins in these bins. Do not put in plastic, glass, or any meat or dairy products, since they can attract pests and don't break down properly. Custodial staff will empty the bins every Tuesday and Friday. The finished compost will be used in the campus garden, which grows some of the vegetables served in our dining halls. If you'd like a small container for collecting scraps in your room, you can pick one up for free at the front desk while supplies last. Thanks for helping us cut down on waste."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A job opening in the campus garden",
+        "New rules for recycling plastic",
+        "A new program for collecting food scraps",
+        "Changes to dining hall hours"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Where will the green bins be placed?",
+       "options": [
+        "In the campus garden",
+        "Inside every student's room",
+        "At the entrance of each dining hall",
+        "Next to the recycling station on each floor"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which item can students put in the green bins?",
+       "options": [
+        "Coffee grounds",
+        "Cheese",
+        "Plastic cups",
+        "Glass jars"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why should students keep meat and dairy products out of the bins?",
+       "options": [
+        "They can attract pests and don't break down properly.",
+        "They are collected by the dining halls instead.",
+        "They are used to make a different kind of compost.",
+        "They are too heavy for the bins."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How often will the bins be emptied?",
+       "options": [
+        "Every Monday",
+        "Once a week",
+        "Twice a week",
+        "Every day"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Where can students get a container for their rooms?",
+       "options": [
+        "At the campus garden",
+        "At the dining hall",
+        "At the front desk",
+        "From the custodial staff"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the speaker mention the campus garden?",
+       "options": [
+        "To explain why the program starts next Monday",
+        "To invite students to volunteer in the garden",
+        "To announce that the garden is closing for winter",
+        "To show students how the compost will benefit them"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the speaker imply by saying containers are available \"while supplies last\"?",
+       "options": [
+        "Containers must be returned at the end of the semester.",
+        "Students will have to pay for a container later.",
+        "More containers will be delivered every week.",
+        "There is a limited number, so students should get one soon."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "A student has some leftover chicken from dinner. What should she do with it?",
+       "options": [
+        "Bring it to the front desk",
+        "Leave it next to the recycling station",
+        "Put it in the green bin on her floor",
+        "Keep it out of the green bin"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it in the library",
+       "distractor": "leaved"
+      },
+      {
+       "context": "What are you doing this weekend?",
+       "answer": "I am going to visit my grandparents on Saturday",
+       "distractor": "visiting"
+      },
+      {
+       "context": "Did you like the movie?",
+       "answer": "It was much better than I expected it to be",
+       "distractor": "more"
+      },
+      {
+       "context": "How do you get to work?",
+       "answer": "I usually take the bus because it is cheaper",
+       "distractor": "taking"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you at the meeting?",
+       "answer": "I had to finish a report that was due today",
+       "distractor": "finishing"
+      },
+      {
+       "context": "Have you decided on your topic yet?",
+       "answer": "I'm still trying to choose between two different ideas",
+       "distractor": "among"
+      },
+      {
+       "context": "Why are you leaving so early?",
+       "answer": "I don't want to be late for my first class",
+       "distractor": "lately"
+      },
+      {
+       "context": "What did the professor say about the exam?",
+       "answer": "She said it would cover the last three chapters",
+       "distractor": "says"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you know where the conference is being held?",
+       "answer": "I'm not sure where it will take place this year",
+       "distractor": "does"
+      },
+      {
+       "context": "What did the advisor ask you?",
+       "answer": "She wanted to know whether I had chosen a major",
+       "distractor": "did"
+      },
+      {
+       "context": "Why did you move to a new apartment?",
+       "answer": "The rent was getting too expensive for me to afford",
+       "distractor": "enough"
+      },
+      {
+       "context": "Has the package arrived yet?",
+       "answer": "No but it should have been delivered by now",
+       "distractor": "delivering"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Lena Ortiz",
+    "course": "Business Management",
+    "question": "Some companies have started offering employees a four-day workweek with the same pay but fewer total hours. Supporters say rested workers are more productive, while critics worry that work will go unfinished and customers will be unhappy. Do you think more companies should adopt a four-day workweek? Why or why not?",
+    "posts": [
+     {
+      "name": "Marcus",
+      "text": "I think more companies should try it. When people have an extra day to rest and take care of personal tasks, they come back focused and motivated. Some trial programs found that employees got about the same amount of work done in fewer hours, partly because they spent less time in unnecessary meetings."
+     },
+     {
+      "name": "Hana",
+      "text": "I'm not convinced. A four-day week might work in an office, but many jobs, like nursing or customer service, need people available every day. Those companies would have to hire more staff or squeeze five days of work into four, which could leave employees more stressed and tired than before."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "At the front desk of a veterinary clinic",
+    "sentences": [
+     "Welcome to the animal clinic today.",
+     "Please fill out this form for your pet.",
+     "The doctor will see you in about fifteen minutes.",
+     "Please keep your dog on its leash in the waiting room.",
+     "We need to update your cat's vaccinations before we can schedule a dental cleaning.",
+     "If your pet seems tired after the shot, that is normal, but call us if it lasts longer."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Technology in daily life",
+    "questions": [
+     "Tell me about a piece of technology you use every day. How does it help you?",
+     "Think about a time when technology did not work when you needed it. What happened, and how did you deal with it?",
+     "Some people say that technology has made our lives more stressful, not easier. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
