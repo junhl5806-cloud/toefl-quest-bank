@@ -1,0 +1,940 @@
+{
+ "id": "2026-12-08",
+ "date": "2026-12-08",
+ "version": 1,
+ "createdAt": "2026-12-08T09:51:50Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-08T09:51:57Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 4.5 i0: rewrote reply ('already' could move); now 'I haven't had a chance to go there' / distractor 'went'",
+   "W0 5.5 i2: removed 'already' (two valid orders); now 'I wasn't aware that registration had closed'"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How honeybees use dance to share information"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Honeybees have a special way to share information about food. When a bee finds {flo|wers} with plenty of {nec|tar}, it flies {ba|ck} to the hive and {perf|orms} a dance. If the {flo|wers} are close, the bee {mo|ves} in small {cir|cles}. If they are far {aw|ay}, it does a waggle dance in the shape of a figure eight. The {dire|ction} of the dance shows where the food is, and the {len|gth} of the waggle shows how far away it is. Other bees watch and then fly out to find the food."
+    },
+    "4.5": {
+     "paragraph": "Honeybees use a remarkable form of movement to tell one another where food can be found. When a forager {disc|overs} a rich {pa|tch} of flowers, it {ret|urns} to the hive and {perf|orms} a waggle dance on the {vert|ical} surface of the {hone|ycomb}. The {an|gle} of the dance relative to {stra|ight} up {indi|cates} the direction of the food relative to the sun, while the {dura|tion} of each waggle signals the distance. Nearby workers follow the dancer closely, and many of them soon leave to collect the same food."
+    },
+    "5.5": {
+     "paragraph": "Among the most sophisticated communication systems in the animal kingdom is the waggle dance of the honeybee. A successful forager {retu|rning} to the colony {con|veys} the {loca|tion} of a food source by {repea|tedly} tracing a figure-eight {pat|tern} on the comb. The {orien|tation} of the central waggle {seg|ment} relative to {gra|vity} encodes the bearing of the food relative to the sun, and its {dura|tion} {corre|lates} with distance. Remarkably, dancers adjust this bearing over time to compensate for the sun's movement across the sky, revealing an impressive internal sense of time."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Course syllabus",
+    "text": "ENGL 102: Academic Writing\nLate Work Policy\n\nEssays are due at the start of class on the dates listed in the course schedule. A late essay loses 5 points for each day it is late, including weekends. Essays more than four days late will not be accepted.\n\nEach student may use ONE \"grace pass\" during the semester. A grace pass gives you a 48-hour extension with no penalty. To use it, email the instructor before the original deadline. Grace passes cannot be used for the final portfolio.\n\nIf you have a serious illness or a family emergency, contact the instructor as soon as possible. Extensions in these cases require a note from a doctor or the Dean of Students office.\n\nQuestions? Come to office hours: Tuesdays and Thursdays, 1:00-2:30 p.m., Room 214."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of this text?",
+       "options": [
+        "To describe how the final portfolio is graded",
+        "To explain the rules for turning in late work",
+        "To announce a change in office hours",
+        "To list the essay topics for the course"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How many points does an essay lose for each day it is late?",
+       "options": [
+        "48 points",
+        "5 points",
+        "4 points",
+        "10 points"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When can students visit the instructor's office hours?",
+       "options": [
+        "Every weekday morning",
+        "On Monday and Wednesday afternoons",
+        "On Tuesday and Thursday afternoons",
+        "On Tuesday and Thursday mornings"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What must a student do to use a grace pass?",
+       "options": [
+        "Email the instructor before the original deadline",
+        "Visit office hours after the deadline",
+        "Get a note from a doctor",
+        "Turn in the essay at the start of class"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will happen to an essay that is turned in five days late?",
+       "options": [
+        "It will lose 5 points.",
+        "It will be graded with no penalty.",
+        "It will not be accepted.",
+        "It will lose 25 points."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is true about the final portfolio?",
+       "options": [
+        "It must be sent to the Dean of Students office.",
+        "A grace pass cannot be used for it.",
+        "It is due on the first day of class.",
+        "It can be turned in four days late with no penalty."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student becomes seriously ill on the day an essay is due, and she has already used her grace pass. What should she do?",
+       "options": [
+        "Use a second grace pass for the essay",
+        "Wait until the end of the semester to explain",
+        "Contact the instructor soon and provide a doctor's note",
+        "Turn in the essay within 48 hours without telling anyone"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "A student emails the instructor one hour after the deadline to ask to use his grace pass. What will most likely happen?",
+       "options": [
+        "He will need a note from the Dean of Students.",
+        "His essay will be treated as late.",
+        "He will receive a 48-hour extension.",
+        "He will be allowed to use the pass for his portfolio instead."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the policy mention weekends?",
+       "options": [
+        "To explain that office hours are also held on weekends",
+        "To warn that essays cannot be submitted on weekends",
+        "To show that grace passes last longer on weekends",
+        "To make clear that Saturdays and Sundays count as late days"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "How Desert Locusts Form Swarms",
+    "text": "Most of the time, the desert locust is an unremarkable insect. In its solitary phase, it is green or brown, avoids other locusts, and lives quietly in the dry regions stretching from West Africa to India. Yet under certain conditions, this same species can transform into one of the most destructive pests on Earth, forming swarms that contain billions of insects and can travel as far as 150 kilometers in a single day.\n\nThe transformation begins with rain. After unusually wet seasons, plants spread across the desert, and locusts breed rapidly. When the plants later dry out, the growing population is forced into small patches of remaining food. Constant contact with one another, especially touching on the hind legs, triggers a rise in the chemical serotonin in their nervous systems. Within hours, the insects become attracted to each other instead of avoiding each other. Over the following generations, the young also change color, developing bright yellow and black patterns, and the adults become better suited to long flights.\n\nThis gregarious phase explains why outbreaks are so difficult to control. A large swarm can eat as much food in one day as many thousands of people, devastating crops across entire regions. For this reason, monitoring agencies now track rainfall and plant growth by satellite, hoping to detect the early crowding that precedes a swarm before the insects take flight."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How farmers in West Africa grow crops",
+        "How desert locusts change from living alone to forming swarms",
+        "Why rain is rare in desert regions",
+        "Why desert locusts are green or brown"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, how do locusts in the solitary phase behave?",
+       "options": [
+        "They live in large groups.",
+        "They destroy crops across entire regions.",
+        "They avoid other locusts.",
+        "They travel long distances every day."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what begins the transformation?",
+       "options": [
+        "Attacks by other insects",
+        "A change in the color of the plants",
+        "Rain that allows plants to spread",
+        "A sudden drop in temperature"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the passage, what happens when locusts often touch one another's hind legs?",
+       "options": [
+        "They immediately lay more eggs.",
+        "They stop eating for several hours.",
+        "The amount of serotonin in their nervous systems rises.",
+        "Their legs become longer."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"devastating\" in the passage is closest in meaning to",
+       "options": [
+        "destroying",
+        "planting",
+        "measuring",
+        "protecting"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that swarms can travel 150 kilometers in a single day?",
+       "options": [
+        "To emphasize how widely a swarm can spread",
+        "To explain why locusts live in dry regions",
+        "To compare locusts with other flying insects",
+        "To show that solitary locusts are strong fliers"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, why are locusts forced into small areas?",
+       "options": [
+        "Larger animals chase them out of open areas.",
+        "Heavy rain floods most of the desert.",
+        "The plants dry out, leaving only small patches of food.",
+        "They are attracted to the smell of serotonin."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the passage, which change takes several generations rather than a few hours?",
+       "options": [
+        "Locusts becoming attracted to each other",
+        "The young developing yellow and black patterns",
+        "Locusts touching one another's hind legs",
+        "The rise in serotonin"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about solitary and swarming locusts?",
+       "options": [
+        "They eat completely different plants.",
+        "They never live in the same region.",
+        "They are related species that look alike.",
+        "They are the same species in different phases."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"unremarkable\" in the passage is closest in meaning to",
+       "options": [
+        "unknown",
+        "colorful",
+        "ordinary",
+        "dangerous"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author begin the passage by describing the solitary phase of the desert locust?",
+       "options": [
+        "To set up a contrast with the insect's destructive swarming phase",
+        "To explain how scientists first discovered serotonin",
+        "To show that the locust is harmless in all conditions",
+        "To argue that solitary locusts are more common than swarms"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2: \"When the plants later dry out, the growing population is forced into small patches of remaining food.\"",
+       "options": [
+        "The locust population grows only in small patches of desert.",
+        "As plants disappear, the larger number of locusts must crowd into the few places that still have food.",
+        "When food runs out, the locusts leave the desert entirely.",
+        "Locusts eat so much that the plants dry out and die."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following can be inferred about locusts that are kept apart from one another?",
+       "options": [
+        "They are less likely to develop swarming behavior.",
+        "They cannot survive in dry regions.",
+        "They quickly change color to yellow and black.",
+        "They produce more serotonin than crowded locusts."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, why do agencies monitor rainfall and plant growth?",
+       "options": [
+        "Satellites can count individual locusts in the desert.",
+        "These conditions can signal that crowding and swarms may follow.",
+        "Rain makes it easier to see swarms from satellites.",
+        "Locusts can only fly when the weather is dry."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"precedes\" in the passage is closest in meaning to",
+       "options": [
+        "comes before",
+        "prevents",
+        "follows",
+        "resembles"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know what time the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "Yes, I closed the book.",
+        "The library has a lot of books.",
+        "I went there last night."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "Yes, I liked it a lot.",
+        "The class is in Room 5.",
+        "I had a class yesterday.",
+        "Sure, I'm really hungry."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "Because it was heavy.",
+        "Yes, it's my backpack.",
+        "At the campus bookstore.",
+        "I'll buy it tomorrow."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "I'll be away next weekend.",
+        "It's on Saturday and Sunday.",
+        "By bus.",
+        "Pretty relaxing, thanks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Can I borrow your pen for a minute?",
+       "options": [
+        "A minute is very short.",
+        "Of course. Here you go.",
+        "I borrowed it yesterday.",
+        "No, I can't write."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "All students need an ID.",
+        "Did you check your jacket pocket?",
+        "I found my ID last week.",
+        "Yes, I can find it."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why weren't you at the study group yesterday?",
+       "options": [
+        "Yes, it was yesterday.",
+        "Because I'm going there now.",
+        "Sorry, I had to work an extra shift.",
+        "I usually study in a group."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Has the professor posted our grades yet?",
+       "options": [
+        "I'll post them yesterday.",
+        "She posted a letter to me.",
+        "Not as far as I know.",
+        "Grades are very important."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Should we take the bus or walk to the concert?",
+       "options": [
+        "I took the bus to a concert last year.",
+        "Yes, we should.",
+        "Let's walk. It's a nice evening.",
+        "The concert was amazing."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "The printer in the computer lab is out of paper again.",
+       "options": [
+        "I'll let the lab assistant know.",
+        "The lab is on the second floor.",
+        "Paper is made from trees.",
+        "I printed my paper yesterday."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped this week. Any chance we could push our meeting back?",
+       "options": [
+        "The meeting was pushed yesterday.",
+        "I'm not a strong swimmer either.",
+        "Sure, I'll push the door open for you.",
+        "No problem. How does next Tuesday sound?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a phone charger I could use, would you?",
+       "options": [
+        "My phone is fully charged, thanks.",
+        "Sorry, I left mine at home.",
+        "I'll happen to use it later.",
+        "Yes, it happened yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I don't think I'll make it to the review session in time.",
+       "options": [
+        "The review session was very helpful.",
+        "Don't worry. I'll take notes for you.",
+        "In time, you'll make more friends.",
+        "I made it myself."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Wasn't the lecture supposed to be in Room 210 today?",
+       "options": [
+        "It was moved. Check your email.",
+        "Yes, I suppose I'll give a lecture.",
+        "Two hundred and ten students came.",
+        "I'm not supposed to be here."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I could really use a second pair of eyes on my cover letter.",
+       "options": [
+        "My eyes have been tired lately.",
+        "You should see an eye doctor.",
+        "Sure, send it over and I'll take a look.",
+        "I wrote a cover letter last year."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Asking a professor for a recommendation letter",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi, Professor Alvarez. Do you have a minute? I wanted to ask you about something."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Of course, Daniel. Come in. What's on your mind?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I'm applying for a summer internship at a marine research center, and they need two letters of recommendation. I was hoping you could write one, since I took your oceanography course last spring."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'd be happy to. You did excellent work on your final project about coastal erosion. When is the deadline?"
+     },
+     {
+      "speaker": "Man",
+      "text": "The application is due on January fifteenth."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's fine, but winter break starts next week, and I'll be traveling for part of it. Could you send me a few things by Friday? I'd like your résumé, a description of the internship, and a short paragraph about why you want it."
+     },
+     {
+      "speaker": "Man",
+      "text": "Sure. Should I also send you a copy of my final project?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, that would help. It's been several months, and I want to mention specific details. Does the center want the letter uploaded online or mailed?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Uploaded. They'll email you a link once I enter your name in the system."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Good. Use my university email address, not my personal one, so the link doesn't get lost."
+     },
+     {
+      "speaker": "Man",
+      "text": "Will do. Thank you so much. I really appreciate it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "My pleasure. If the center hasn't confirmed that my letter arrived by January tenth, send me a reminder."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to see the professor?",
+       "options": [
+        "To get help with his final project",
+        "To register for her oceanography course",
+        "To ask her to write a letter of recommendation",
+        "To ask about a job at the university"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When is the internship application due?",
+       "options": [
+        "This Friday",
+        "Next spring",
+        "January fifteenth",
+        "January tenth"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How will the professor send her letter?",
+       "options": [
+        "She will mail it to the research center.",
+        "She will give it to the man.",
+        "She will email it to the man.",
+        "She will upload it online."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor want a copy of the man's final project?",
+       "options": [
+        "So she can send it to the research center",
+        "So she can grade it again",
+        "So she can show it to her new students",
+        "So she can mention specific details in her letter"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor ask the man to send his materials by Friday?",
+       "options": [
+        "The internship application is due on Friday.",
+        "Her office will be closed for the rest of the month.",
+        "She will be traveling during part of winter break.",
+        "She has many other letters to write that week."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the professor tell the man about entering her name in the system?",
+       "options": [
+        "He should use her university email address.",
+        "He should enter it after January tenth.",
+        "He should ask another professor to enter it.",
+        "He should use her personal email address."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the professor's opinion of the man?",
+       "options": [
+        "She does not remember him well.",
+        "She is unsure whether he is qualified.",
+        "She thinks he should apply for a different internship.",
+        "She thinks highly of his work."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor say, \"It's been several months\"?",
+       "options": [
+        "To explain that she may not remember his project in detail",
+        "To complain that he waited too long to ask her",
+        "To suggest that he should take her course again",
+        "To point out that the deadline has already passed"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will the man most likely do if the center has not confirmed the letter by January tenth?",
+       "options": [
+        "Ask a different professor for a letter",
+        "Mail a paper copy of the letter",
+        "Send the professor a reminder",
+        "Change the email address in the system"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "The decoy effect in pricing",
+    "text": "Today I want to talk about something called the decoy effect, which shows that our choices aren't always as rational as economists once assumed. Traditional economic theory says that if you prefer option A to option B, adding a third option, C, shouldn't change that preference. But in practice, it often does.\n\nHere's a classic example. Imagine a movie theater that sells a small popcorn for three dollars and a large for seven. Many customers choose the small, because the large seems expensive. Now the theater adds a medium size for six dollars and fifty cents. Hardly anyone buys the medium. But suddenly the large looks like a bargain. It's only fifty cents more than the medium for a lot more popcorn. So sales of the large go up. The medium is the decoy. Its job isn't to be sold; its job is to make another option look better by comparison.\n\nResearchers call this asymmetric dominance. The decoy is clearly worse than one option, which we call the target, but it isn't clearly worse than the other option. That makes the target easy to justify, and people like choices that they can easily explain to themselves.\n\nNow, the effect isn't magic. Studies suggest it's strongest when people are unfamiliar with a product and can't judge its value on their own. Experienced buyers who already know what they want are much less influenced. So for this week's assignment, I'd like you to find a possible decoy in a store or on a website and explain which option you think is the target."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "How adding an option can change which option people choose",
+        "Why people prefer small sizes of popcorn",
+        "Why movie theaters raise their prices",
+        "How economists measure the price of food"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "In the professor's example, what happens after the theater adds a medium size?",
+       "options": [
+        "Most people buy the medium popcorn.",
+        "More people buy the large popcorn.",
+        "More people buy the small popcorn.",
+        "The theater lowers the price of the large popcorn."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, what is the purpose of a decoy?",
+       "options": [
+        "To be the best-selling option",
+        "To lower the price of every option",
+        "To replace the most expensive option",
+        "To make another option look better"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor ask the students to do for their assignment?",
+       "options": [
+        "Visit a movie theater and buy popcorn",
+        "Find a possible decoy in a store or on a website",
+        "Write a report about traditional economic theory",
+        "Interview experienced shoppers"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention traditional economic theory?",
+       "options": [
+        "To explain where the popcorn example comes from",
+        "To show that the decoy effect goes against what it predicts",
+        "To introduce the topic of the next lecture",
+        "To argue that people always make rational choices"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why do very few customers buy the medium popcorn?",
+       "options": [
+        "It is more expensive than the large popcorn.",
+        "It costs almost as much as the large but gives much less popcorn.",
+        "It is the same size as the small popcorn.",
+        "The theater sells it only for a short time."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, when is the decoy effect strongest?",
+       "options": [
+        "When people are unfamiliar with a product",
+        "When there are only two options",
+        "When people are buying food",
+        "When prices are very low"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "In the professor's example, which option is the target?",
+       "options": [
+        "The medium popcorn",
+        "The small popcorn",
+        "The large popcorn",
+        "The movie ticket"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the professor imply about why people often choose the target?",
+       "options": [
+        "It is the option that most other people choose.",
+        "It is an option they can easily justify to themselves.",
+        "It is always the cheapest option available.",
+        "It is the option they are most familiar with."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following situations best illustrates the decoy effect as the professor describes it?",
+       "options": [
+        "A café sells only one size of coffee at a single price.",
+        "A magazine offers online-only access for $60, print-only for $120, and print plus online for $120.",
+        "A bakery sells day-old bread at half price in the evening.",
+        "A store lowers the price of every shirt by 20 percent."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about an experienced buyer shopping for a product she knows well?",
+       "options": [
+        "She will usually choose the most expensive option.",
+        "She is more likely to buy the decoy itself.",
+        "She will avoid stores that offer three options.",
+        "She is less likely to be influenced by a decoy."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor say, \"the effect isn't magic\"?",
+       "options": [
+        "To suggest that the effect was discovered by accident",
+        "To encourage students to try the effect on their friends",
+        "To point out that the effect has limits",
+        "To admit that the popcorn example is not realistic"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What are you doing this weekend?",
+       "answer": "I'm going to visit my grandparents in the countryside",
+       "distractor": "went"
+      },
+      {
+       "context": "Did you finish the reading for tomorrow?",
+       "answer": "Not yet I still have two chapters left",
+       "distractor": "chapter"
+      },
+      {
+       "context": "Where should we meet before the game?",
+       "answer": "Let's meet in front of the main entrance",
+       "distractor": "meeting"
+      },
+      {
+       "context": "Why are you carrying an umbrella?",
+       "answer": "The weather report said it is going to rain",
+       "distractor": "will"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "How did you like the new café downtown?",
+       "answer": "I haven't had a chance to go there",
+       "distractor": "went"
+      },
+      {
+       "context": "Are you taking any classes next semester?",
+       "answer": "I signed up for an introductory course in astronomy",
+       "distractor": "sign"
+      },
+      {
+       "context": "Did you hear back about the job interview?",
+       "answer": "They told me they would call me by Friday",
+       "distractor": "said"
+      },
+      {
+       "context": "Why is the hallway so noisy today?",
+       "answer": "Workers are replacing the old windows on this floor",
+       "distractor": "replaced"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you think you'll stay in the city after graduation?",
+       "answer": "It depends on whether I can find a job there",
+       "distractor": "weather"
+      },
+      {
+       "context": "What did the advisor recommend about your schedule?",
+       "answer": "She suggested that I take fewer courses next semester",
+       "distractor": "less"
+      },
+      {
+       "context": "Why didn't you sign up for the field trip?",
+       "answer": "I wasn't aware that registration had closed",
+       "distractor": "closing"
+      },
+      {
+       "context": "How was the guest speaker's presentation?",
+       "answer": "Her talk made me reconsider what I want to study",
+       "distractor": "reconsidering"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "The heating in your apartment stopped working two days ago, and the weather has turned very cold. You called the building's maintenance line, but no one has responded yet. Write an email to your landlord.",
+    "recipient": "Mr. Delgado, your landlord",
+    "points": [
+     "Describe the problem with the heating and when it started.",
+     "Explain how the problem is affecting you.",
+     "Ask when it can be repaired and suggest times when you will be home."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Starting a part-time job at a campus café",
+    "sentences": [
+     "Welcome to your first shift here.",
+     "Please put on an apron and name tag.",
+     "Always wash your hands before you start preparing drinks.",
+     "Fresh milk is kept in the small refrigerator under the front counter.",
+     "If a customer asks about ingredients, you can find a full list in the binder.",
+     "Before you leave at the end of your shift, please wipe down the tables and empty the trash."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Gifts and celebrations",
+    "questions": [
+     "How do people in your family usually celebrate birthdays or holidays?",
+     "Tell me about a gift you gave or received that was especially meaningful. Why was it important to you?",
+     "Some people think that giving money or a gift card is better than choosing a gift yourself. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
