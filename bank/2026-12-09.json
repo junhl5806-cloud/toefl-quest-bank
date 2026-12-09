@@ -1,0 +1,920 @@
+{
+ "id": "2026-12-09",
+ "date": "2026-12-09",
+ "version": 1,
+ "createdAt": "2026-12-09T09:49:40Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-09T09:52:19Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 3.5 i0: distractor 'eating' also fit; changed to 'eat'",
+   "W0 3.5 i3: two valid orders with 'take/taking'; replaced with alarm-clock item",
+   "W0 5.5 i3: distractor 'will' also fit; changed to 'heard'",
+   "R0 4.5: 'short' -> 'shorter' for natural phrasing",
+   "R1 4.5 q1: distractor 'four free taxi rides per year' was partly true; replaced"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How plants use night length to decide when to flower"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Many plants bloom at the same time every year. They do this by sensing how long the days and nights are. Some {pla|nts} flower in {spr|ing} when the {nig|hts} become {sho|rter}. Others {wa|it} until autumn, when the nights grow {lon|ger} again. The {lea|ves} detect the light and send a {chem|ical} signal to the buds. This {sig|nal} tells the plant that it is the right time to make flowers. Farmers use this idea to grow flowers in greenhouses all {ye|ar}."
+    },
+    "4.5": {
+     "paragraph": "Many flowering plants rely on the length of the night to decide when to bloom. Scientists call this {resp|onse} photoperiodism. So-called short-day {pla|nts}, such as chrysanthemums, {flo|wer} only when nights {exc|eed} a certain {len|gth}, which happens in late summer and autumn. Long-day plants, like {spi|nach}, bloom when nights become {sho|rter}. The {lea|ves} measure darkness and then {pro|duce} a protein that {tra|vels} to the growing tips, where it triggers flower formation. Growers can control blooming by covering plants or adding artificial light."
+    },
+    "5.5": {
+     "paragraph": "Many flowering plants time their reproduction by measuring the duration of darkness rather than daylight. This {pheno|menon}, known as photoperiodism, was {init|ially} described in terms of day length, but {exper|iments} later {demons|trated} that a brief flash of light in the {mid|dle} of the night could {pre|vent} flowering in short-day {spe|cies}. Photoreceptors in the leaves {regi|ster} these cues and stimulate the {synt|hesis} of a mobile protein, often called florigen, which {migr|ates} to the shoot apex, where it initiates the formation of flowers."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Office of Sustainability\nTo: All Staff\nSubject: New Carpool Matching Program\n\nHello everyone,\n\nStarting January 6, employees can sign up for our new carpool matching program. Just fill out the short form on the staff website with your home neighborhood and usual work hours, and we will match you with coworkers who live nearby.\n\nCarpools of three or more people will receive a free reserved parking space close to the main entrance. Carpools of two will receive a 50 percent discount on their monthly parking permit.\n\nIf your carpool partner is sick or has to leave early, you can request a free taxi ride home up to four times per year.\n\nThe sign-up deadline is December 20. Please contact Dana Price at ext. 4417 with any questions.\n\nThanks,\nOffice of Sustainability"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the email?",
+       "options": [
+        "To announce a new program that helps employees share rides",
+        "To explain a change in office working hours",
+        "To ask employees to stop driving to work",
+        "To warn employees about a shortage of parking"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will carpools of three or more people receive?",
+       "options": [
+        "A 50 percent discount on bus passes",
+        "Four free taxi rides per month",
+        "A free reserved parking space near the main entrance",
+        "A new parking permit every year"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When is the deadline to sign up?",
+       "options": [
+        "December 20",
+        "January 6",
+        "Four days after the email",
+        "At the end of the year"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What information must employees include on the form?",
+       "options": [
+        "Their parking permit number",
+        "The names of coworkers they want to ride with",
+        "The type of car they drive",
+        "Their home neighborhood and usual work hours"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will happen to a carpool of two people?",
+       "options": [
+        "It will pay half price for its monthly parking permit.",
+        "It will receive a free taxi ride every week.",
+        "It will get a free reserved parking space.",
+        "It will be matched with a third person automatically."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When can an employee request a free taxi ride home?",
+       "options": [
+        "When the parking lot is full",
+        "When their carpool partner is sick or has to leave early",
+        "When they miss the sign-up deadline",
+        "Whenever they have to work late"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Two coworkers in a carpool want the reserved parking space. What should they do?",
+       "options": [
+        "Request a free taxi ride",
+        "Contact Dana Price before January 6",
+        "Pay the full price of a parking permit",
+        "Add at least one more person to their carpool"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "An employee has already used four free taxi rides this year. What can be inferred?",
+       "options": [
+        "She must leave the carpool program.",
+        "She can no longer get free taxi rides this year.",
+        "She can request four more rides from Dana Price.",
+        "She will receive a reserved parking space instead."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The program is most likely intended to",
+       "options": [
+        "reduce the number of cars employees drive to work",
+        "increase the price of parking permits",
+        "help employees find apartments near the office",
+        "encourage employees to work from home"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Beavers as Ecosystem Engineers",
+    "text": "Few animals change their surroundings as dramatically as the beaver. By cutting down trees and piling branches, mud, and stones across streams, beavers build dams that slow the flow of water and create ponds. These ponds protect the animals from predators such as wolves, because beavers can escape underwater and enter their lodges through hidden entrances. For this reason, biologists often describe beavers as \"ecosystem engineers.\"\n\nThe effects of a beaver dam extend far beyond the beaver family itself. As water spreads out behind the dam, it soaks into the surrounding ground and raises the water table, keeping nearby soil moist even during dry summers. The still water traps sediment and pollutants, so the stream below the dam often becomes cleaner. The new wetland also attracts frogs, ducks, insects, and fish, many of which would be rare in a fast-flowing stream.\n\nNot everyone welcomes beavers, however. Their dams can flood roads, farmland, and timber, and landowners have traditionally trapped or removed them. In recent years, some communities have adopted a different approach. Instead of eliminating beavers, they install pipes through dams to keep water at an acceptable level. Many land managers now regard beavers as inexpensive partners in restoring degraded streams and storing water in regions threatened by drought."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How farmers use pipes to water their fields",
+        "How beavers change their environment and how people respond to them",
+        "How beavers build their lodges in winter",
+        "Why wolves hunt beavers in dry regions"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, how do ponds help beavers?",
+       "options": [
+        "They protect beavers from predators.",
+        "They provide trees for food.",
+        "They help beavers find other families.",
+        "They keep the beavers warm in winter."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"moist\" in the passage is closest in meaning to",
+       "options": [
+        "firm",
+        "hot",
+        "dusty",
+        "damp"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which animal does the passage say is attracted to the new wetland?",
+       "options": [
+        "Deer",
+        "Frogs",
+        "Wolves",
+        "Bears"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, what do some communities now do instead of removing beavers?",
+       "options": [
+        "They plant more trees near the streams.",
+        "They move the beavers to other streams.",
+        "They build new dams for the beavers.",
+        "They install pipes through the dams."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention wolves in paragraph 1?",
+       "options": [
+        "To show that beavers and wolves often share ponds",
+        "To show that wolves also change their environment",
+        "To give an example of a predator that beaver ponds protect against",
+        "To explain why beavers cut down trees"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, why does the stream below a dam often become cleaner?",
+       "options": [
+        "The fast-flowing water carries pollutants away.",
+        "Beavers remove pollutants from the water.",
+        "Frogs and fish eat the pollutants in the stream.",
+        "The still water behind the dam traps sediment and pollutants."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"extend\" in the passage is closest in meaning to",
+       "options": [
+        "shrink",
+        "reach",
+        "begin",
+        "repeat"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 2 about fast-flowing streams?",
+       "options": [
+        "They are usually found in dry regions.",
+        "They are cleaner than beaver ponds.",
+        "They are less suitable for many wetland animals.",
+        "They raise the water table more than ponds do."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, why have landowners traditionally removed beavers?",
+       "options": [
+        "Beavers compete with fish for food.",
+        "Beaver dams can flood roads, farmland, and timber.",
+        "Beavers carry diseases that harm farm animals.",
+        "Beaver ponds attract too many insects."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To argue that beavers should be removed from farmland",
+        "To explain how beavers choose where to build dams",
+        "To compare the costs of different kinds of dams",
+        "To present a problem caused by beavers and describe a newer way of managing it"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which sentence best expresses the essential information in the following sentence from paragraph 2? \"As water spreads out behind the dam, it soaks into the surrounding ground and raises the water table, keeping nearby soil moist even during dry summers.\"",
+       "options": [
+        "The soil near a dam stays moist because beavers carry water to it during summer.",
+        "Dry summers cause the water behind beaver dams to spread out and disappear.",
+        "Water held by a dam enters the ground nearby, which helps keep the soil wet in dry periods.",
+        "Beaver dams lower the water table, so the soil around them dries out in summer."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"degraded\" in the passage is closest in meaning to",
+       "options": [
+        "remote",
+        "damaged",
+        "frozen",
+        "narrow"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why are beavers described as useful in regions threatened by drought?",
+       "options": [
+        "They dig wells that reach deep underground water.",
+        "They cut down trees that use large amounts of water.",
+        "Their ponds hold water and help keep the surrounding ground moist.",
+        "They prevent rain from flowing into streams."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "By calling beavers \"ecosystem engineers,\" biologists most likely mean that beavers",
+       "options": [
+        "are difficult for scientists to study",
+        "reshape their environment in ways that affect many other species",
+        "are able to live in many different climates",
+        "build structures that are larger than those of other animals"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "What time does the library close tonight?",
+       "options": [
+        "Tonight is very cold.",
+        "I closed it yesterday.",
+        "At ten o'clock, I think.",
+        "The library has many books."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Did you finish the reading for class?",
+       "options": [
+        "The class is in Room 3.",
+        "Reading is my favorite hobby.",
+        "I will read it yesterday.",
+        "Not yet. I'll do it after lunch."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you like some coffee?",
+       "options": [
+        "Coffee grows in warm places.",
+        "Yes, please. With a little milk.",
+        "The coffee shop is on the corner.",
+        "I liked it last year."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Where did you buy your backpack?",
+       "options": [
+        "It's very heavy.",
+        "My back hurts a little.",
+        "At the bookstore on campus.",
+        "I will buy it next week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "No, go ahead and sit down.",
+        "The seat is a chair.",
+        "I took the bus today.",
+        "Yes, I'm taking three classes."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "Have you checked your jacket pocket?",
+        "Students need to study.",
+        "I found it very interesting.",
+        "Everywhere is far from here."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How did your interview go?",
+       "options": [
+        "Pretty well, I think. They said they'd call me next week.",
+        "It will be at three o'clock.",
+        "I went there by train.",
+        "My interview shirt is blue."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you help me move this desk?",
+       "options": [
+        "I helped him yesterday.",
+        "I moved here two years ago.",
+        "Sure. Which side should I lift?",
+        "The desk is made of wood."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Why weren't you at the meeting this morning?",
+       "options": [
+        "Yes, I met her this morning.",
+        "I'll be there this morning.",
+        "The meeting is in the morning.",
+        "I had a doctor's appointment. Did I miss anything important?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Do you want to study together for the exam?",
+       "options": [
+        "I studied history last year.",
+        "I want a new laptop.",
+        "That would be great. How about Thursday evening?",
+        "The exam was together."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped with assignments this week.",
+       "options": [
+        "The swamp is full of frogs.",
+        "That sounds rough. Let me know if I can help.",
+        "I was assigned a new seat.",
+        "It rained all week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "You might want to grab an umbrella before you head out.",
+       "options": [
+        "I want a red one.",
+        "I grabbed lunch at noon.",
+        "Oh, is it supposed to rain?",
+        "Head out the door and turn left."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I could have sworn the meeting was at two.",
+       "options": [
+        "No, they moved it to one-thirty. Didn't you get the email?",
+        "Two people came to the meeting.",
+        "It's two o'clock in London now.",
+        "I swore I would never be late."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Don't you think the professor went a bit too fast today?",
+       "options": [
+        "Today is Wednesday.",
+        "Definitely. I could barely keep up with my notes.",
+        "I'm thinking of buying a faster laptop.",
+        "She went to the store yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'd jump at the chance to study abroad.",
+       "options": [
+        "I jumped over the fence.",
+        "The chance of rain is low.",
+        "Then you should apply for the exchange program this spring.",
+        "I'll jump in the pool later."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Making up a missed chemistry lab",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi there. Are you here about the lab schedule?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes. I'm in General Chemistry, and I missed my Tuesday lab last week because I had the flu. Is there any way to make it up?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "There is. We hold make-up sessions on Friday afternoons, but you need to sign up at least two days in advance. Did you bring a note from the health center?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I did. Here it is. Does that mean my lab report won't be marked late?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Right. With the note, your report will be due one week after you finish the make-up session."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. Can I sign up for this Friday, then?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Let me check... Unfortunately, this Friday is already full. The next opening is the following Friday."
+     },
+     {
+      "speaker": "Man",
+      "text": "Hmm. That's the day before our midterm, though. I was hoping to spend that afternoon studying."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I understand. Another option is to join Professor Kim's Wednesday evening section as a guest. They're doing the same experiment this week, and they have two empty benches."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh, that's much better. Do I need her permission?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'll email her for you. Just remember to wear goggles and bring your lab notebook. Those rules are the same for every section."
+     },
+     {
+      "speaker": "Man",
+      "text": "Will do. Thanks so much for your help."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to see the woman?",
+       "options": [
+        "To find out how to make up a missed lab",
+        "To buy a new lab notebook",
+        "To drop a chemistry course",
+        "To ask about his midterm grade"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why did the man miss his lab?",
+       "options": [
+        "He was working at his job.",
+        "He forgot the time.",
+        "He was sick.",
+        "He had a midterm exam."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the woman do for the man?",
+       "options": [
+        "Email Professor Kim",
+        "Lend him a pair of goggles",
+        "Sign him up for this Friday's session",
+        "Give him a note from the health center"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the woman say about the note from the health center?",
+       "options": [
+        "It must be sent to Professor Kim.",
+        "It is needed to take the midterm.",
+        "It lets the man skip the lab completely.",
+        "It means his lab report will not be counted as late."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the man not want to attend the session on the following Friday?",
+       "options": [
+        "He will still be sick then.",
+        "He has to work that afternoon.",
+        "The experiment is different that day.",
+        "It is the day before his midterm."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will the man most likely do?",
+       "options": [
+        "Wait until after the midterm to do the lab",
+        "Ask the health center for another note",
+        "Join a Wednesday evening lab section",
+        "Attend a make-up session this Friday"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman mention that the Wednesday section has two empty benches?",
+       "options": [
+        "To explain why the experiment is easy",
+        "To suggest that the man bring a friend",
+        "To indicate that there is room for the man to join",
+        "To show that the section is not popular"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the Friday make-up sessions?",
+       "options": [
+        "They are only for students with a note.",
+        "They are taught by Professor Kim.",
+        "They often fill up quickly.",
+        "They cover a different experiment each week."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the woman say this: \"Those rules are the same for every section\"?",
+       "options": [
+        "To remind the man that he must follow the usual lab requirements as a guest",
+        "To explain why Professor Kim's section is full",
+        "To complain that the rules are too strict",
+        "To suggest that the man should switch sections permanently"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Free bike repair day",
+    "speaker": "Campus transportation coordinator",
+    "text": "Good afternoon, everyone. This Saturday, the campus transportation office is holding a free bike repair day in the parking area behind the student union, from 9 a.m. to 2 p.m. Volunteer mechanics will check your brakes, pump up your tires, and make small adjustments at no cost. Bigger repairs, like replacing a chain, can also be done, but you'll need to pay for the parts. We will also be registering bikes. Registration is free, and it helps campus police return your bike if it's ever stolen, so please bring your student ID. Everyone who registers will receive a free bike light, while supplies last. The event usually gets busy after eleven, so come early if you want to avoid a long wait. If it rains, the event will move indoors to the main hall of the student union."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A new bike parking area",
+        "A sale on used bikes",
+        "A bike race on campus",
+        "A free event for repairing and registering bikes"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What should students bring to register their bikes?",
+       "options": [
+        "A photo of their bike",
+        "A receipt for their bike",
+        "A bike light",
+        "Their student ID"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will happen if it rains?",
+       "options": [
+        "The event will move into the student union's main hall.",
+        "Only registration will take place.",
+        "The event will be canceled.",
+        "The event will move to Sunday."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the speaker say about repairs?",
+       "options": [
+        "Students must make an appointment for repairs.",
+        "Only registered bikes can be repaired.",
+        "All repairs, including new chains, are completely free.",
+        "Small adjustments are free, but students pay for parts for bigger repairs."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the speaker, why should students register their bikes?",
+       "options": [
+        "To help campus police return the bike if it is stolen",
+        "To be allowed to ride on campus",
+        "To get a discount on parking",
+        "To receive free repairs all year"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When is the best time to arrive to avoid waiting?",
+       "options": [
+        "Before eleven",
+        "Right after lunch",
+        "In the evening",
+        "Just before 2 p.m."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student's bike needs a new chain. What will most likely happen at the event?",
+       "options": [
+        "The student will be sent to a bike shop.",
+        "The chain can be replaced if the student pays for the part.",
+        "The chain will be replaced for free.",
+        "The student will receive a free chain after registering."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the speaker mention the free bike light?",
+       "options": [
+        "To explain what the mechanics will check",
+        "To encourage students to register their bikes",
+        "To advertise a new campus store",
+        "To warn students about riding at night"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the speaker imply about students who arrive after eleven?",
+       "options": [
+        "They will not be able to register.",
+        "They should go to the student union instead.",
+        "They may have to wait a long time.",
+        "They will have to pay for small adjustments."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What are you doing after class?",
+       "answer": "My friend and I are having lunch together",
+       "distractor": "eat"
+      },
+      {
+       "context": "Did you like the movie last night?",
+       "answer": "It was much better than I expected",
+       "distractor": "more"
+      },
+      {
+       "context": "Can you help me with my essay?",
+       "answer": "I would be happy to read it for you",
+       "distractor": "reading"
+      },
+      {
+       "context": "Why are you late?",
+       "answer": "My alarm clock didn't go off so I overslept",
+       "distractor": "ringing"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Have you decided on a topic for your paper?",
+       "answer": "I'm thinking about writing on the history of jazz",
+       "distractor": "wrote"
+      },
+      {
+       "context": "Why did you switch your major?",
+       "answer": "I discovered that I'm much more interested in economics",
+       "distractor": "interesting"
+      },
+      {
+       "context": "Is the computer lab open on weekends?",
+       "answer": "Yes but it closes earlier than it does on weekdays",
+       "distractor": "closed"
+      },
+      {
+       "context": "What did the doctor tell you?",
+       "answer": "She told me that I need to get more sleep",
+       "distractor": "said"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you know when the results will be posted?",
+       "answer": "I have no idea when they are going to announce them",
+       "distractor": "will"
+      },
+      {
+       "context": "Why didn't you take the job offer?",
+       "answer": "The salary wasn't high enough to cover my living expenses",
+       "distractor": "too"
+      },
+      {
+       "context": "How was the guest lecture?",
+       "answer": "It was so interesting that I lost track of time",
+       "distractor": "such"
+      },
+      {
+       "context": "Have you heard back from the scholarship committee?",
+       "answer": "Not yet but they said I would hear by Friday",
+       "distractor": "heard"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Rebecca Hale",
+    "course": "Urban Planning",
+    "question": "Some cities have closed parts of their downtown areas to cars, turning streets into spaces only for people walking and cycling. Supporters say this makes downtowns safer and livelier, but opponents argue that it hurts businesses and makes it harder for some people to get around. Should more cities create car-free zones downtown? Why or why not?",
+    "posts": [
+     {
+      "name": "Priya",
+      "text": "Yes, I think more cities should do this. When I visited a city with a car-free shopping street, it was full of people sitting at outdoor cafes and strolling around. Without traffic, the air felt cleaner and it seemed much safer for children. The shops looked busy, too, because people stayed longer."
+     },
+     {
+      "name": "Daniel",
+      "text": "I disagree. Car-free zones sound nice, but they can be difficult for older people or people with disabilities who depend on driving. Delivery trucks also need to reach stores. I think a better idea is to widen sidewalks and lower speed limits instead of banning cars completely."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Dropping off a phone at an electronics repair shop",
+    "sentences": [
+     "Thank you for coming in today.",
+     "Can you tell me what happened to your phone?",
+     "It looks like the screen is cracked in two places.",
+     "A new screen will cost about eighty dollars, and that includes the labor.",
+     "We should have it ready by tomorrow afternoon if the part is in stock.",
+     "Before you leave, please back up your photos, since the repair can sometimes erase all of your data."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Sleep and daily routines",
+    "questions": [
+     "Describe your usual morning routine. What do you do first after you wake up?",
+     "Tell me about a time when you did not get enough sleep. How did it affect your day?",
+     "Some people believe that schools and workplaces should start later in the morning so that people can get more sleep. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
