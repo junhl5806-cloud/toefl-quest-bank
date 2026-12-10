@@ -1,0 +1,941 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "version": 1,
+ "createdAt": "2026-12-10T09:52:01Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-10T09:52:01Z",
+  "mismatches": 1,
+  "fixed": [
+   "R0 3.5: 'two/the' and 'cool/cold' blanks ambiguous; now 'special', 'gentle', and blank moved from 'this' to 'flashes'",
+   "R1 5.5 q1: option A now 'Wednesday, January 6' (Jan 1 closure ambiguity)",
+   "W0 5.5 i2: 'an extra shift on weekends' -> 'extra shifts on weekends'"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How fireflies make light"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Fireflies are small beetles that can make their own light. The light comes from a special organ near the end of the body. Inside this organ, {spe|cial} chemicals {re|act} with {oxy|gen} and {pro|duce} a {gen|tle} glow {th|at} gives {o|ff} almost {n|o} heat. Fireflies {u|se} their {fla|shes} to find partners. Each kind of firefly has its own pattern of flashes, so males and females of the same species can recognize each other in the dark."
+    },
+    "4.5": {
+     "paragraph": "Fireflies are beetles that produce light through a process called bioluminescence. The glow is {cre|ated} in {spe|cial} organs {loc|ated} in {t|he} lower {abd|omen}. There, a {chem|ical} called luciferin {rea|cts} with {oxy|gen} in {t|he} presence {o|f} an enzyme. Because very little energy is lost as heat, this light is often described as cold light. Fireflies flash in patterns that differ from species to species, which helps them attract mates of their own kind."
+    },
+    "5.5": {
+     "paragraph": "Fireflies, a family of beetles found on every continent except Antarctica, generate light through bioluminescence. The {reac|tion} occurs {wit|hin} specialized {ce|lls} in {wh|ich} the {comp|ound} luciferin {i|s} oxidized {wi|th} the {assis|tance} of {a|n} enzyme {kn|own} as luciferase. Unlike a traditional light bulb, the process releases very little energy as heat. The resulting flashes serve as a courtship code, since each species emits a distinctive sequence that potential mates can interpret."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Schedule notice",
+    "text": "Campus Recreation Center: Winter Break Hours\n\nThe Recreation Center will have reduced hours during winter break (December 19 to January 11).\n\nMonday to Friday: 8:00 a.m. to 6:00 p.m.\nSaturday: 10:00 a.m. to 4:00 p.m.\nSunday: Closed\n\nThe building will be fully closed December 24 to 26 and on January 1.\n\nGroup fitness classes and the climbing wall will not be available during the break. The pool will be open on weekdays only, from 11:00 a.m. to 2:00 p.m.\n\nStudents who are not enrolled in spring classes may still use the center during the break, but they must show a valid ID from the fall semester.\n\nLocker rentals end on December 18. Please empty your locker by 6:00 p.m. that day. Items left behind will be donated.\n\nRegular hours resume January 12."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the notice?",
+       "options": [
+        "To announce the center's schedule during winter break",
+        "To invite students to a holiday party",
+        "To advertise new group fitness classes",
+        "To explain how to rent a locker for spring"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "On which day is the center closed every week during the break?",
+       "options": [
+        "Sunday",
+        "Monday",
+        "Saturday",
+        "Friday"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will happen to items left in lockers after December 18?",
+       "options": [
+        "They will be thrown away.",
+        "They will be mailed to their owners.",
+        "They will be donated.",
+        "They will be kept until January 12."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What time does the pool close on weekdays during the break?",
+       "options": [
+        "4:00 p.m.",
+        "6:00 p.m.",
+        "2:00 p.m.",
+        "11:00 a.m."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about a student who wants to swim on a Saturday during the break?",
+       "options": [
+        "The student will not be able to use the pool that day.",
+        "The student must reserve a time in advance.",
+        "The student must show a spring semester ID.",
+        "The student can swim from 10:00 a.m. to 4:00 p.m."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What must a student who is not taking spring classes do to use the center?",
+       "options": [
+        "Sign up for a locker",
+        "Show a valid ID from the fall semester",
+        "Come only on weekends",
+        "Pay a small daily fee"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student hopes to attend a group yoga class on January 5. What can be inferred?",
+       "options": [
+        "The class will be moved to the pool area.",
+        "The student must bring a fall semester ID to the class.",
+        "The class will not be offered that day.",
+        "The class will be held only in the morning."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which student would NOT be able to enter the center?",
+       "options": [
+        "A student who arrives at 3:00 p.m. on Saturday, December 19",
+        "A student who is not taking spring classes and shows a fall ID",
+        "A student who arrives at 9:00 a.m. on Wednesday, January 6",
+        "A student who arrives on the afternoon of December 25"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the notice mention an ID from the fall semester?",
+       "options": [
+        "To explain how students without spring classes can still use the center",
+        "To show which students may rent lockers during the break",
+        "To remind students that their IDs will expire in January",
+        "To warn students that IDs will be checked at the pool"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "How the Paint Tube Changed Painting",
+    "text": "For most of the history of European painting, oil paint did not keep well. Painters or their assistants ground raw pigments by hand and mixed them with oil shortly before use. To store paint briefly, they often sealed it in small pouches made from pig bladders, which were pierced with a tack when the paint was needed. These pouches were messy, hard to reseal, and likely to burst, so most serious painting took place in the studio, where materials could be prepared.\n\nIn 1841, John Goffe Rand, an American portrait painter living in London, patented a collapsible tube made of tin. Paint could now be squeezed out in small amounts and the tube closed again, keeping the remainder fresh for a long time. Color makers soon adopted the invention, and ready-made paints became widely available.\n\nThe consequences went well beyond convenience. Painters could now carry a full range of colors into fields, streets, and coastlines and work directly in front of their subjects. This practice became central to the French Impressionists, who tried to capture the shifting effects of natural light. Pierre-Auguste Renoir is reported to have said that without paint in tubes, there would have been no Impressionism. Historians point to other causes as well, such as new pigments and railways that carried artists to the countryside, but the humble tube clearly played an important role."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How an invention for storing paint changed the way artists worked",
+        "Why railways were built to the countryside",
+        "Why pig bladders were the best way to store paint",
+        "How Renoir became a famous painter"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 1, how did painters store paint for a short time before 1841?",
+       "options": [
+        "In wooden boxes",
+        "In small pouches made from pig bladders",
+        "In glass bottles",
+        "In metal cans with lids"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, what was one problem with the old way of storing paint?",
+       "options": [
+        "The paint changed color quickly.",
+        "It was too expensive for most painters.",
+        "The containers often burst.",
+        "It could only hold dark colors."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"remainder\" in the passage is closest in meaning to",
+       "options": [
+        "surface",
+        "price",
+        "rest",
+        "color"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, what did the Impressionists try to capture?",
+       "options": [
+        "Scenes from ancient history",
+        "The faces of famous people",
+        "The shifting effects of natural light",
+        "The inside of artists' studios"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention pig bladders in paragraph 1?",
+       "options": [
+        "To compare oil paint with other kinds of paint",
+        "To explain where early pigments came from",
+        "To show how inconvenient paint storage was before the tube",
+        "To describe a material used in Rand's tube"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what was an advantage of the paint tube?",
+       "options": [
+        "It was cheaper to produce than paper.",
+        "It allowed painters to mix colors inside the tube.",
+        "It let painters use a little paint and keep the rest fresh.",
+        "It made pigments brighter."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"adopted\" in the passage is closest in meaning to",
+       "options": [
+        "criticized",
+        "improved",
+        "began using",
+        "ignored"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about painting before 1841?",
+       "options": [
+        "Ready-made paints were common in stores.",
+        "Painters never mixed their own colors.",
+        "Most painters worked outdoors.",
+        "Painting outside the studio was difficult."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To list the most famous Impressionist paintings",
+        "To describe the effects of the tube on where and how artists painted",
+        "To argue that railways mattered more than the tube",
+        "To explain how Rand designed his tube"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "The word \"humble\" in the passage is closest in meaning to",
+       "options": [
+        "expensive",
+        "fragile",
+        "modest",
+        "famous"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the author include Renoir's remark?",
+       "options": [
+        "To suggest that Impressionists disliked painting outdoors",
+        "To show that Renoir invented a new kind of tube",
+        "To support the idea that the tube was important to Impressionism",
+        "To prove that historians are wrong about the tube"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in the sentence beginning \"Historians point to other causes as well\"?",
+       "options": [
+        "The tube made both new pigments and railway travel possible.",
+        "Historians doubt that the tube influenced painting at all.",
+        "Although other factors contributed, the tube was a significant one.",
+        "Historians agree that new pigments and railways mattered more than the tube."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the color makers mentioned in paragraph 2?",
+       "options": [
+        "They continued to sell paint only in pig bladders.",
+        "They were also members of the Impressionist movement.",
+        "They saw a business opportunity in selling prepared paint.",
+        "They tried to stop Rand from patenting the tube."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the author mention railways in paragraph 3?",
+       "options": [
+        "To give an example of another possible cause of Impressionism",
+        "To explain how paint tubes were shipped to London",
+        "To describe a common subject of Renoir's paintings",
+        "To show that painters preferred cities to the countryside"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "Yes, I knew it yesterday.",
+        "I closed the book already.",
+        "The library has a lot of books."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "Class starts at nine.",
+        "Sure, how about the cafeteria?",
+        "I liked the class a lot.",
+        "I had lunch tomorrow."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "I will buy it later.",
+        "At the campus bookstore.",
+        "Yes, it's a backpack.",
+        "It's very heavy."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Can you help me move this table?",
+       "options": [
+        "I moved here last year.",
+        "Of course. Where do you want it?",
+        "The table was made of wood.",
+        "Yes, it was very helpful."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "Pretty relaxing, thanks.",
+        "It's on the weekend.",
+        "Yes, it was Monday.",
+        "I will go next weekend."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I'm thinking of dropping my statistics class.",
+       "options": [
+        "Statistics are about numbers.",
+        "I dropped my phone yesterday.",
+        "Really? Have you talked to your advisor?",
+        "Yes, I'm thinking."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Has the professor posted our grades yet?",
+       "options": [
+        "I got a postcard from her.",
+        "Not yet. Maybe later today.",
+        "Yes, I will post them.",
+        "The professor is very tall."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Do you mind if I open the window?",
+       "options": [
+        "I opened a bank account.",
+        "Go ahead. It's pretty warm in here.",
+        "Yes, it's a window.",
+        "I minded it yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why is the bus so late today?",
+       "options": [
+        "There's probably traffic because of the snow.",
+        "The bus stop is outside.",
+        "I'll take the bus later.",
+        "Yes, it's late."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Who's in charge of booking the room for our meeting?",
+       "options": [
+        "I booked a flight home.",
+        "Yes, it's in charge.",
+        "The meeting was great.",
+        "I think Maria said she'd handle it."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand with these boxes.",
+       "options": [
+        "I used the boxes last week.",
+        "My hands are cold too.",
+        "You can borrow my gloves.",
+        "Sure, where do you want them?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'm not sure this paper is going anywhere.",
+       "options": [
+        "Want to talk through your argument over coffee?",
+        "Where did it go?",
+        "I'm sure you went there.",
+        "The paper is on the desk."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a charger on you, would you?",
+       "options": [
+        "My phone is new.",
+        "Sorry, I left mine in my room.",
+        "Yes, I happened to charge it.",
+        "It would happen tomorrow."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'm afraid the deadline for the scholarship has already passed.",
+       "options": [
+        "I'm not afraid of scholarships.",
+        "Please pass it to me.",
+        "Oh no. I guess I'll have to apply next year.",
+        "The deadline will pass yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Let's play it by ear for Saturday.",
+       "options": [
+        "I don't play any instruments.",
+        "We played yesterday.",
+        "My ears hurt on Saturday.",
+        "Sounds good. Just text me in the morning."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Changing a meal plan",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, welcome to Dining Services. How can I help you?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Hi. I have the unlimited meal plan right now, but I'm thinking about switching to something smaller next semester."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Sure. Can I ask why you want to change?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Well, I got a job off campus, and I'll be working most evenings. So I'll probably miss dinner in the dining hall four or five nights a week. It seems like a waste of money."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That makes sense. We have a plan with 120 meals per semester. That's about eight meals a week, and it also comes with 200 dining dollars you can spend at the campus cafés."
+     },
+     {
+      "speaker": "Man",
+      "text": "Dining dollars? Can I use those at the coffee shop in the library?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, at any campus café, including that one. Unused meals don't carry over to the next semester, but dining dollars do, as long as you stay enrolled."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh, that's good to know. Is it cheaper than what I have now?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "By about three hundred dollars a semester. But there's one thing. The change has to be made before the first day of classes. After that, you're locked into your current plan."
+     },
+     {
+      "speaker": "Man",
+      "text": "Okay. Can I do it today?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "You can. I just need your student ID, and you'll get an email confirming the change within a day."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great, here it is."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to Dining Services?",
+       "options": [
+        "To change his meal plan",
+        "To pick up his student ID",
+        "To apply for a job in the dining hall",
+        "To complain about the food"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man want a smaller meal plan?",
+       "options": [
+        "He is moving off campus.",
+        "He will be working most evenings.",
+        "He does not like the dining hall food.",
+        "He plans to cook in his room."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the woman ask the man to give her?",
+       "options": [
+        "His student ID",
+        "A letter from his employer",
+        "His class schedule",
+        "Three hundred dollars"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the woman say about dining dollars?",
+       "options": [
+        "They expire at the end of each week.",
+        "They carry over if the student stays enrolled.",
+        "They can be used only in the dining hall.",
+        "They can be exchanged for cash."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How much will the man save with the new plan?",
+       "options": [
+        "About $120 a semester",
+        "About $200 a semester",
+        "About $300 a semester",
+        "About $300 a year"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the man receive after the change is made?",
+       "options": [
+        "An email confirmation within a day",
+        "A refund for this semester",
+        "A printed receipt",
+        "A new student ID"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman mention the first day of classes?",
+       "options": [
+        "To point out the deadline for changing plans",
+        "To explain when the dining hall opens",
+        "To tell the man when dining dollars are added",
+        "To suggest that the man start his job later"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the man's current meal plan?",
+       "options": [
+        "It would make him pay for many meals he would not eat.",
+        "It is cheaper than the 120-meal plan.",
+        "It can be used only at the library coffee shop.",
+        "It does not include any dinners."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will most likely happen if the man uses only 100 of his 120 meals next semester?",
+       "options": [
+        "The extra meals will be added to his next plan.",
+        "The unused meals will be turned into dining dollars.",
+        "The unused meals will be lost.",
+        "He will get a refund for the unused meals."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "How limestone caves form",
+    "text": "Today we're going to look at how most of the world's large caves form. You might picture caves being carved out by powerful underground rivers, but the process usually starts much more quietly, with rainwater and a rock called limestone.\n\nLimestone is made mostly of calcium carbonate, often from the shells and skeletons of ancient sea creatures. Now, pure water doesn't dissolve limestone very well. But as rainwater soaks through soil, it picks up carbon dioxide. Soil is full of carbon dioxide because of decaying plants and the breathing of roots and microorganisms. The water and carbon dioxide combine to form a weak acid called carbonic acid.\n\nThis slightly acidic water seeps down into cracks in the limestone. Over thousands of years, it slowly dissolves the rock along those cracks, widening them into passages. Eventually, some passages become large enough for a person to walk through. Geologists call landscapes shaped this way karst, and they often have sinkholes, disappearing streams, and springs.\n\nHere's the interesting part. The same chemistry that dissolves the rock also decorates the cave. When water drips from a cave ceiling, it enters air that contains less carbon dioxide than the soil did. So some carbon dioxide escapes from the water, and the water can no longer hold all of its dissolved calcium carbonate. A tiny amount is left behind as a mineral deposit. Drop by drop, these deposits build stalactites hanging from the ceiling and stalagmites rising from the floor. So a cave is really both destroyed and built by water."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "How limestone caves form and develop features",
+        "How sea creatures build their shells",
+        "How underground rivers move through rock",
+        "How geologists explore deep caves"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, where does rainwater pick up most of its carbon dioxide?",
+       "options": [
+        "From the cave air",
+        "From the soil",
+        "From the limestone",
+        "From the ocean"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is limestone mostly made of?",
+       "options": [
+        "Carbonic acid",
+        "Sand and clay",
+        "Calcium carbonate",
+        "Frozen water"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What are stalagmites?",
+       "options": [
+        "Deposits that rise from the cave floor",
+        "Holes that form at the surface",
+        "Streams that disappear underground",
+        "Cracks in the cave ceiling"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention powerful underground rivers?",
+       "options": [
+        "To contrast a common idea with how caves usually begin",
+        "To introduce a type of cave found near the sea",
+        "To explain how stalactites are formed",
+        "To describe the main cause of most caves"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, why does soil contain a lot of carbon dioxide?",
+       "options": [
+        "Because limestone releases it",
+        "Because sea creatures once lived there",
+        "Because of decaying plants and the breathing of roots and microorganisms",
+        "Because rainwater carries it down from the air"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does dripping water leave mineral deposits in a cave?",
+       "options": [
+        "It becomes more acidic as it falls.",
+        "It freezes on the cave ceiling.",
+        "It loses carbon dioxide and cannot hold all of its dissolved mineral.",
+        "It gains carbon dioxide from the cave air."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which feature does the professor mention as typical of karst landscapes?",
+       "options": [
+        "Sand dunes",
+        "Sinkholes",
+        "Glaciers",
+        "Volcanic craters"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the professor mean when she says that a cave is \"both destroyed and built by water\"?",
+       "options": [
+        "Water dissolves rock to form the cave and also creates mineral formations inside it.",
+        "Water from the sea carries shells into the cave.",
+        "Floods sometimes fill caves and then drain away.",
+        "Caves collapse when too much water enters them."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about rainwater that passes through soil with very few plants?",
+       "options": [
+        "It would contain more carbonic acid.",
+        "It would form stalactites more quickly.",
+        "It could not enter cracks in the rock.",
+        "It would probably dissolve limestone more slowly."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor say, \"Here's the interesting part\"?",
+       "options": [
+        "To ask the students to share their opinions",
+        "To signal a surprising link between two processes",
+        "To change to a completely new topic",
+        "To admit that the previous point was uncertain"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How does the professor organize the information in the lecture?",
+       "options": [
+        "By listing caves in order of size",
+        "By reporting the results of a single experiment",
+        "By comparing two competing theories",
+        "By describing the stages of a process in order"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it in the car",
+       "distractor": "leave"
+      },
+      {
+       "context": "What time are we leaving for the movie?",
+       "answer": "We can go right after we finish dinner",
+       "distractor": "finished"
+      },
+      {
+       "context": "Are you coming to the study session tonight?",
+       "answer": "Yes but I have to leave early",
+       "distractor": "leaving"
+      },
+      {
+       "context": "Did you like the book I lent you?",
+       "answer": "I enjoyed it more than I expected",
+       "distractor": "enjoy"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why did you miss the meeting this morning?",
+       "answer": "My alarm didn't go off so I overslept",
+       "distractor": "went"
+      },
+      {
+       "context": "Have you decided which classes to take next term?",
+       "answer": "I'm still waiting to talk with my advisor",
+       "distractor": "waited"
+      },
+      {
+       "context": "Is the new science building open yet?",
+       "answer": "It won't open until the beginning of next semester",
+       "distractor": "opens"
+      },
+      {
+       "context": "Can you tell me where the gym is?",
+       "answer": "It's the large building right behind the library",
+       "distractor": "front"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why did the professor postpone the exam?",
+       "answer": "She wanted to give us more time to review",
+       "distractor": "giving"
+      },
+      {
+       "context": "Did you ever find out what happened to your package?",
+       "answer": "It turns out it was delivered to the wrong building",
+       "distractor": "deliver"
+      },
+      {
+       "context": "What did the manager say about the schedule?",
+       "answer": "She asked whether we could work extra shifts on weekends",
+       "distractor": "asking"
+      },
+      {
+       "context": "How was the conference you attended last week?",
+       "answer": "I wish I had stayed for the final day",
+       "distractor": "have"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You volunteer every Saturday morning at a local animal shelter, where you walk and feed the dogs. Your final exams start next week, and you will not be able to volunteer for the next two Saturdays. Write an email to the volunteer coordinator.",
+    "recipient": "Ms. Okafor, the volunteer coordinator",
+    "points": [
+     "Explain why you cannot volunteer for the next two Saturdays",
+     "Suggest a way you could still help the shelter during this time",
+     "Ask a question about returning after your exams"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Checking in at an airport counter",
+    "sentences": [
+     "May I see your passport, please?",
+     "Please put your suitcase on the scale.",
+     "Your bag is just a little over the weight limit.",
+     "You can move a few heavy items into your carry-on bag.",
+     "If you would like a window seat, I can still change your seat for you.",
+     "After you go through security, follow the signs to your gate and listen for any announcements about delays."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Reading and books",
+    "questions": [
+     "What kinds of things do you like to read in your free time?",
+     "Tell me about a book or article that changed the way you think about something. What did you learn from it?",
+     "Some people say that reading on a screen is just as good as reading a printed book. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
