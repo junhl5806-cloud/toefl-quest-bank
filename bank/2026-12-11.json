@@ -1,0 +1,919 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "version": 1,
+ "createdAt": "2026-12-11T09:53:39Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-11T09:55:11Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 3.5 #3: bus/traffic item allowed 'this morning' fronting; replaced",
+   "W0 4.5 #1: 'main/brick' swappable, then 'beside' alt distractor; rewritten, distractor 'nearer'",
+   "W0 5.5 #3: loose fit + movable 'yet', then reported-speech inversion; replaced with simpler item",
+   "MCQ/choose options shuffled"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How glaciers carve valleys"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Glaciers are huge, slow rivers of ice that form where snow builds up year after year. As a glacier {mo|ves} downhill, it {pi|cks} up rocks and {so|il} from the ground {be|low}. These rocks act {li|ke} sandpaper and scrape the {val|ley} floor. Over thousands of {ye|ars}, the ice makes the valley wider and {dee|per}. River valleys usually have a V shape, {b|ut} glacier valleys often {ha|ve} a U shape with a flat bottom and steep sides."
+    },
+    "4.5": {
+     "paragraph": "Glaciers are among the most powerful forces that shape mountain landscapes. As a glacier {sli|des} slowly downhill, it {fre|ezes} onto loose rock and {car|ries} it along. These rock pieces {gr|ind} against the bedrock, smoothing and {deep|ening} the valley. Because the ice {fi|lls} the whole valley, it erodes the sides as {we|ll} as the floor. As a {res|ult}, valleys cut by glaciers usually have a broad U shape, {wh|ile} those carved by rivers tend to {b|e} narrow and V-shaped."
+    },
+    "5.5": {
+     "paragraph": "Glacial erosion is one of the principal mechanisms by which mountain valleys are transformed over geological time. Through a process known as plucking, meltwater {se|eps} into fractures in the bedrock, {refr|eezes}, and {disl|odges} large blocks that the ice then {trans|ports} downslope. Simultaneously, debris embedded in the glacier's base {abr|ades} the underlying surface, {lea|ving} distinctive parallel scratches. Because the ice {occu|pies} the entire valley cross-section, erosion {oper|ates} on the walls as {vigor|ously} as on the floor, {prod|ucing} the characteristic U-shaped profile."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Text messages",
+    "text": "Maya (2:14 PM): Hi Josh! Any chance you could take my Saturday shift at the bookstore? My sister's graduation got moved to that morning.\nJosh (2:20 PM): Which hours? I have a study group until noon.\nMaya (2:21 PM): 1:00 to 6:00. It's mostly shelving the new arrivals and covering the register while Lena is on her break.\nJosh (2:25 PM): That works. Do I need to tell the manager?\nMaya (2:26 PM): Yes, swaps have to be approved by Carla at least 48 hours ahead, so I'll email her today and copy you. Just reply to confirm.\nJosh (2:28 PM): Sure. Could you take my Tuesday evening shift next week in return?\nMaya (2:30 PM): Happy to! I'll add that to the same email."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does Maya send the first message?",
+       "options": [
+        "To invite Josh to her sister's graduation",
+        "To ask Josh to join a study group",
+        "To ask Josh to work her Saturday shift",
+        "To complain about the bookstore manager"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What time does the Saturday shift start?",
+       "options": [
+        "1:00 PM",
+        "6:00 PM",
+        "12:00 PM",
+        "2:14 PM"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Who must approve the shift swap?",
+       "options": [
+        "Lena",
+        "Maya's sister",
+        "Carla",
+        "Josh"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will Josh do on Saturday morning?",
+       "options": [
+        "Work at the register",
+        "Attend a study group",
+        "Go to a graduation",
+        "Shelve new books"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about Lena?",
+       "options": [
+        "She is the store manager.",
+        "She is Maya's sister.",
+        "She works at the bookstore.",
+        "She is in Josh's study group."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will Maya most likely do next?",
+       "options": [
+        "Email Carla about the shift swap",
+        "Shelve the new arrivals",
+        "Ask her sister to change the graduation date",
+        "Call Lena to ask about her break"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Based on the messages, which shift swap would most likely NOT be approved?",
+       "options": [
+        "One that both employees agree to by email",
+        "One requested the day before the shift",
+        "One between two experienced employees",
+        "One requested a full week before the shift"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does Josh ask Maya to take his Tuesday evening shift?",
+       "options": [
+        "He wants a favor in return for helping her",
+        "Maya offered to work extra hours",
+        "Carla told him to work fewer evenings",
+        "He prefers shelving books on weekends"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does Maya plan to copy Josh on her email to Carla?",
+       "options": [
+        "So that he can correct her spelling",
+        "So that he can learn Lena's schedule",
+        "So that he can confirm the swap himself",
+        "So that he can forward it to his study group"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Erie Canal and the Rise of New York City",
+    "text": "In the early 1800s, moving goods from the farms of the Great Lakes region to the Atlantic coast was slow and expensive. The Appalachian Mountains blocked most routes, and wagons pulled over rough roads could carry only small loads. In 1817, New York State began building a canal that would connect the Hudson River at Albany to Lake Erie at Buffalo, a distance of about 363 miles. Many critics doubted the project, and some mockingly called it \"Clinton's Ditch,\" after Governor DeWitt Clinton, its chief supporter.\n\nThe canal opened in 1825 and quickly proved its critics wrong. Because a single horse could tow a boat carrying many tons of cargo along the calm water, shipping costs fell dramatically, by roughly 90 percent on some routes. Grain, lumber, and other goods from the interior began flowing east, while manufactured products and new settlers moved west.\n\nThe greatest beneficiary was New York City. Located at the mouth of the Hudson River, the city became the main gateway between the growing interior and international markets. Within a few decades, it had left rival ports such as Philadelphia and Boston far behind as the nation's leading center of trade and finance. The canal thus transformed not only transportation but also the economic geography of the United States."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How wagons were built in the early 1800s",
+        "How the Erie Canal changed trade and helped New York City grow",
+        "How the Appalachian Mountains were formed",
+        "The political career of DeWitt Clinton"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, why was moving goods to the coast difficult?",
+       "options": [
+        "Ships were not allowed in eastern harbors.",
+        "Farmers refused to sell their grain.",
+        "Mountains blocked most routes.",
+        "Rivers were frozen for most of the year."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which two places did the canal connect?",
+       "options": [
+        "Albany and Buffalo",
+        "Buffalo and Philadelphia",
+        "New York City and Boston",
+        "Philadelphia and Albany"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"doubted\" in the passage is closest in meaning to",
+       "options": [
+        "questioned",
+        "paid for",
+        "praised",
+        "designed"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what moved west on the canal?",
+       "options": [
+        "Only horses and boats",
+        "Grain and lumber",
+        "Manufactured products and new settlers",
+        "Goods from international markets only"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention the nickname \"Clinton's Ditch\"?",
+       "options": [
+        "To explain how the canal got its official name",
+        "To show that many people had doubts about the project",
+        "To describe the unusual shape of the canal",
+        "To show that Clinton dug the canal himself"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why did shipping costs fall?",
+       "options": [
+        "Boats on the canal used powerful steam engines.",
+        "One horse could pull a heavily loaded boat on calm water.",
+        "Wagons became much faster after 1825.",
+        "The state paid for all cargo shipped on the canal."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"dramatically\" in the passage is closest in meaning to",
+       "options": [
+        "greatly",
+        "gradually",
+        "secretly",
+        "slightly"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about New York City's location?",
+       "options": [
+        "It kept the city far from the Hudson River.",
+        "It made the city difficult for boats to reach.",
+        "It allowed the city to link canal traffic with ocean trade.",
+        "It placed the city directly on Lake Erie."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To describe how the canal was constructed",
+        "To argue that the canal was eventually a failure",
+        "To explain the canal's most important effect on one city",
+        "To compare canals built in Philadelphia and Boston"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author state that the canal \"quickly proved its critics wrong\"?",
+       "options": [
+        "To contrast the canal's success with the earlier doubts about it",
+        "To introduce a debate about costs that is still unsettled",
+        "To show that Clinton ignored the advice of engineers",
+        "To suggest that the critics later helped run the canal"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which sentence best expresses the essential information in the following sentence from paragraph 2? \"Because a single horse could tow a boat carrying many tons of cargo along the calm water, shipping costs fell dramatically, by roughly 90 percent on some routes.\"",
+       "options": [
+        "Shipping became much cheaper because one horse could move very heavy loads on the canal's calm water.",
+        "Shipping costs fell on every route because several horses towed each boat.",
+        "Horses were so expensive that shipping costs on the canal rose by about 90 percent.",
+        "The calm water allowed boats to carry horses more cheaply on some routes."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"mockingly\" in the passage is closest in meaning to",
+       "options": [
+        "proudly",
+        "scornfully",
+        "officially",
+        "cautiously"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about Philadelphia and Boston after 1825?",
+       "options": [
+        "They were connected to Lake Erie by their own canals.",
+        "They were the main supporters of the canal's construction.",
+        "They lacked a route to the interior as efficient as the Erie Canal.",
+        "They grew faster than New York City as trade centers."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the final sentence, the canal was significant mainly because it",
+       "options": [
+        "made horses the main form of transportation nationwide",
+        "ended trade between the United States and other nations",
+        "reduced the population of the Great Lakes region",
+        "changed where economic activity in the country was concentrated"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I'll close the window for you.",
+        "The library was very quiet yesterday.",
+        "Yes, I closed the book.",
+        "I think it's open until ten."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you like to grab lunch after class?",
+       "options": [
+        "Lunch was served at noon yesterday.",
+        "Sure, I'm starving.",
+        "I grabbed my bag already.",
+        "The class was about healthy food."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Excuse me, is this seat taken?",
+       "options": [
+        "I took the bus here.",
+        "It's a nice color for a seat.",
+        "No, go ahead.",
+        "The seat was comfortable last time."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Did you finish the reading for today?",
+       "options": [
+        "Today is Friday.",
+        "I'll be reading it yesterday.",
+        "The reading room is upstairs.",
+        "Almost. I have one chapter left."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where should I put these boxes?",
+       "options": [
+        "I put on my coat.",
+        "Just leave them by the door.",
+        "They were very big boxes.",
+        "At three o'clock."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "Did you check your jacket pocket?",
+        "I couldn't find it tomorrow.",
+        "Students can find the library easily.",
+        "Your ID photo looks great."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "The printer on the second floor is out of paper again.",
+       "options": [
+        "The second floor has nice windows.",
+        "I printed it twice last week.",
+        "Paper is made from trees.",
+        "I'll let the front desk know."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Are you going to Professor Lee's office hours this afternoon?",
+       "options": [
+        "I prefer working in an office.",
+        "I might, if I finish my lab report first.",
+        "I went there tomorrow.",
+        "Her office was painted last summer."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Could you send me the notes from Monday's meeting?",
+       "options": [
+        "Sure, I'll email them tonight.",
+        "I noted that you sent it.",
+        "I met him on Monday.",
+        "Monday was a long day."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why don't we study at the café instead?",
+       "options": [
+        "Good idea. It's too noisy here anyway.",
+        "We didn't study at all last year.",
+        "I studied instead of the café.",
+        "The café sells coffee and tea."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped this week. Any chance we could push our meeting back?",
+       "options": [
+        "No problem. Does next Tuesday work for you?",
+        "I'll push the door open for you.",
+        "We pushed the meeting into the room.",
+        "The swamp near campus is beautiful."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Wow, you actually finished the whole project already?",
+       "options": [
+        "I'll finish the whole project already.",
+        "No, I've never been to the projector room.",
+        "The project was finished by actual people.",
+        "Yeah, I couldn't sleep, so I just kept going."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I could really use a hand with these chairs.",
+       "options": [
+        "Sure, where do you want them?",
+        "Your hands look cold.",
+        "I used these chairs yesterday.",
+        "The chairs were handmade."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "I wouldn't happen to charge it.",
+        "Spare tires are in the trunk.",
+        "Actually, I do. Here you go.",
+        "My phone is charged by the hour."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm thinking of dropping statistics. It's way over my head.",
+       "options": [
+        "Have you tried the free tutoring center first?",
+        "The statistics show it dropped last year.",
+        "Watch your head on the way out.",
+        "I thought it was over by now."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Finding a work-study job",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, welcome to the Career Center. How can I help you today?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Hi. I was awarded work-study money in my financial aid package, but I'm not sure how to actually find a job that uses it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Good question. Work-study jobs are posted on the student jobs website, and there's a filter labeled \"work-study eligible.\" Only those positions can pay you from your award."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh, that's helpful. I saw an opening at the science library. Would that count?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Let me check. Yes, the science library position is eligible. It's ten hours a week, mostly checking out equipment and helping students find materials."
+     },
+     {
+      "speaker": "Man",
+      "text": "Ten hours sounds perfect. I have a heavy lab schedule, so I can't do much more than that."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Then it's a good fit. One thing to keep in mind: your award has a limit. Once you've earned the full amount, the job usually ends unless the department pays you from its own budget."
+     },
+     {
+      "speaker": "Man",
+      "text": "I didn't realize that. How would I know when I'm getting close?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "You can track your earnings on the financial aid portal. I'd check it every month or so."
+     },
+     {
+      "speaker": "Man",
+      "text": "Got it. Should I apply online, or bring my résumé here?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Apply online. But if you'd like, I can look over your résumé before you submit it. We have drop-in hours until four."
+     },
+     {
+      "speaker": "Man",
+      "text": "That would be great. I'll come back this afternoon."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the Career Center?",
+       "options": [
+        "To drop one of his lab classes",
+        "To return equipment to the library",
+        "To learn how to find a work-study job",
+        "To apply for financial aid for the first time"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How many hours a week is the science library job?",
+       "options": [
+        "Twenty",
+        "Twelve",
+        "Ten",
+        "Four"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the man probably do this afternoon?",
+       "options": [
+        "Start working at the science library",
+        "Visit the financial aid office",
+        "Meet with a professor about his lab",
+        "Return to have his résumé checked"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the woman, how can the man find jobs that his award can pay for?",
+       "options": [
+        "By checking the financial aid portal",
+        "By asking each department directly",
+        "By visiting the science library",
+        "By using a filter on the student jobs website"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the man think a ten-hour job is right for him?",
+       "options": [
+        "He wants to keep his weekends free.",
+        "The library is far from his dorm.",
+        "His lab classes take up much of his time.",
+        "He already has another part-time job."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the woman, what may happen once the man earns his full award?",
+       "options": [
+        "He must reapply for financial aid.",
+        "The job may end.",
+        "He will be moved to another library.",
+        "His pay will increase."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman suggest that the man check the portal regularly?",
+       "options": [
+        "So that he knows when his award is about to run out",
+        "So that he can see new job postings first",
+        "So that he can find out his lab grades",
+        "So that he can update his résumé online"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about campus departments?",
+       "options": [
+        "They pay work-study students more than other workers.",
+        "They require paper copies of résumés.",
+        "Some may keep paying a student after the award is used up.",
+        "They hire only students who major in science."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the woman's opinion of the science library job for the man?",
+       "options": [
+        "It requires skills he does not have.",
+        "It offers too few hours.",
+        "It suits his situation well.",
+        "It would be better to wait until next semester."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Changes to the lost and found",
+    "speaker": "Student Union front desk manager",
+    "text": "Good afternoon, everyone. This is a quick announcement from the Student Union front desk. Starting next Monday, our lost and found will move from the information booth on the first floor to the Student Activities Office in Room 210. We're making this change because the booth has run out of storage space. Items will now be held for thirty days instead of two weeks, which gives you more time to claim them. If you've lost something valuable, such as a phone, wallet, or laptop, please fill out the online lost item form. That way, we can contact you by email as soon as a matching item is turned in. To pick up an item, you'll need to show your student ID. Any items that are not claimed within thirty days will be donated to a local charity. Thank you."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A sale on phones and laptops",
+        "A new rule for student clubs",
+        "A charity event at the Student Union",
+        "A change to the lost and found service"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Where will the lost and found be starting next Monday?",
+       "options": [
+        "At the front desk",
+        "In Room 210",
+        "At the information booth",
+        "In the campus library"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What must students show to pick up an item?",
+       "options": [
+        "An email from the office",
+        "A receipt for the item",
+        "A form signed by a teacher",
+        "Their student ID"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why is the lost and found moving?",
+       "options": [
+        "Too many items were being stolen.",
+        "The Student Activities Office asked to run it.",
+        "The information booth has no more storage space.",
+        "The first floor is being repaired."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How long will items be held after the change?",
+       "options": [
+        "Until the end of the semester",
+        "Two weeks",
+        "Thirty days",
+        "One week"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why should students fill out the online form?",
+       "options": [
+        "So that they can get a new student ID",
+        "So that they can be told when their item is turned in",
+        "So that they can reserve a room in the Student Union",
+        "So that they can donate items to charity"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the old policy?",
+       "options": [
+        "Students had less time to claim lost items.",
+        "Items were returned by mail.",
+        "Only valuable items were accepted.",
+        "Students did not need ID to claim items."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will most likely happen to a jacket that is still unclaimed after six weeks?",
+       "options": [
+        "It will be kept until the next semester.",
+        "It will be moved back to the information booth.",
+        "It will be mailed to its owner.",
+        "It will be given to a charity."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the speaker mention phones, wallets, and laptops?",
+       "options": [
+        "To explain what will be donated to charity",
+        "To give examples of items for which the online form is especially useful",
+        "To warn students that these items are often stolen",
+        "To list the only items the office will accept"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you enjoy the concert last night?",
+       "answer": "yes the band played all of my favorite songs",
+       "distractor": "play"
+      },
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it at the library",
+       "distractor": "leaved"
+      },
+      {
+       "context": "Why were you late for class?",
+       "answer": "I missed my bus and had to wait for the next one",
+       "distractor": "missing"
+      },
+      {
+       "context": "What are you doing this weekend?",
+       "answer": "I am going to visit my grandparents in the city",
+       "distractor": "visiting"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Can you tell me where the art building is?",
+       "answer": "it's the brick building right next to the library",
+       "distractor": "nearer"
+      },
+      {
+       "context": "What did the professor say about the exam?",
+       "answer": "she said the exam will cover chapters five through eight",
+       "distractor": "covered"
+      },
+      {
+       "context": "Why didn't you sign up for the trip?",
+       "answer": "I didn't know the registration deadline was yesterday",
+       "distractor": "knew"
+      },
+      {
+       "context": "How was your first day at the new job?",
+       "answer": "my manager spent the whole morning showing me around",
+       "distractor": "show"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Have you decided which internship to accept?",
+       "answer": "I'm leaning toward the one that offers more mentorship",
+       "distractor": "lean"
+      },
+      {
+       "context": "Why was the meeting moved to Thursday?",
+       "answer": "the director had a scheduling conflict she couldn't avoid",
+       "distractor": "avoided"
+      },
+      {
+       "context": "Do you know whether the lab results came back?",
+       "answer": "not yet because the lab ran out of testing supplies",
+       "distractor": "supply"
+      },
+      {
+       "context": "What did you think of the guest lecture?",
+       "answer": "it was more engaging than I had expected it to be",
+       "distractor": "expecting"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Alvarez",
+    "course": "Education Policy",
+    "question": "Some universities allow first-year students to take all of their courses on a pass/fail basis instead of receiving letter grades. Supporters say this reduces stress during a difficult transition, while critics argue that it lowers motivation. Should universities adopt this policy for first-year students? Why or why not?",
+    "posts": [
+     {
+      "name": "Kenji",
+      "text": "I think pass/fail grading for first-year students is a smart idea. Many students are living away from home for the first time and adjusting to a completely new schedule. Without the pressure of letter grades, they could focus on actually learning and could try subjects outside their comfort zone, such as a challenging science course."
+     },
+     {
+      "name": "Rachel",
+      "text": "I disagree with Kenji. Letter grades give students clear feedback about how well they are doing. If first-year courses are only pass/fail, many students may do just enough to pass and then struggle later in harder classes. Also, graduate schools and employers sometimes want to see a student's complete academic record."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Buying tickets at an art museum",
+    "sentences": [
+     "Welcome to the City Art Museum.",
+     "Students with a valid ID get half price.",
+     "The special exhibit on the second floor closes at five.",
+     "Please leave large bags and umbrellas in the lockers near the entrance.",
+     "If you would like a guided tour, the next one starts in about fifteen minutes.",
+     "Photography is allowed in most galleries, but please do not use a camera flash near the older paintings."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Travel and trips",
+    "questions": [
+     "Tell me about a trip you have taken that you especially enjoyed. Where did you go, and what made it memorable?",
+     "When you travel, do you prefer to plan every detail in advance or to decide things as you go? Why?",
+     "Some people believe that traveling to other places is the best way to learn about the world, while others think books and the internet are enough. What is your opinion, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
