@@ -1,0 +1,944 @@
+{
+ "id": "2026-12-12",
+ "date": "2026-12-12",
+ "version": 1,
+ "createdAt": "2026-12-12T09:55:36Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-12T09:55:36Z",
+  "mismatches": 1,
+  "fixed": [
+   "W0 5.5 i2: if/whether both fit; distractor now 'what'",
+   "W0 5.5 i1: small/large swappable; new answer, distractor 'closely'",
+   "W0 3.5 i0/i1, 4.5 i0: alternate word orders; rewritten",
+   "R0 4.5: 'pro____' fit provide/produce; blank moved to 'layer'",
+   "R1 4.5 q2: detail-not-inference; replaced with seller-table inference",
+   "L2 5.5 q0: options rewritten as parallel reasons"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How tree rings record the past"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Many trees add one new ring of wood every year. In spring, the tree {gr|ows} quickly {a|nd} makes light, wide {ce|lls}. Later {i|n} the summer, growth {sl|ows} down and the {wo|od} becomes darker. Together, these {t|wo} bands {fo|rm} one ring. By {coun|ting} the rings, scientists can learn the age of a tree. Wide rings usually mean the tree had plenty of rain that {ye|ar}, while thin rings often mean a dry year."
+    },
+    "4.5": {
+     "paragraph": "Tree rings provide a natural record of the conditions a tree has experienced. Each {ye|ar}, trees {i|n} temperate regions produce a {la|yer} {o|f} new wood {ben|eath} the bark. Wood {gr|own} in spring is pale {a|nd} soft, {wh|ile} late-season wood {i|s} denser and darker. The width of each ring {dep|ends} largely on rainfall and temperature, so a sequence of rings can reveal decades of past climate. Researchers often compare many trees to identify patterns shared across an entire region."
+    },
+    "5.5": {
+     "paragraph": "Dendrochronology, the study of tree rings, allows scientists to date events with remarkable precision. Because {gro|wth} in temperate {spe|cies} is {seas|onal}, each {ri|ng} typically {corre|sponds} to a {sin|gle} year. {Varia|tions} in ring {wi|dth} reflect {fluctu|ations} in moisture and temperature, and distinctive {sequ|ences} of narrow rings can be matched across overlapping samples from living trees and old timbers. In this way, researchers have built chronologies extending back thousands of years and used them to reconstruct historical droughts."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Flyer",
+    "text": "Westbrook Community Center\nWINTER CRAFT FAIR\n\nSaturday, December 19, 10:00 a.m. to 4:00 p.m.\nMain Hall (enter through the north doors)\n\nShop for handmade gifts from more than 40 local artists: candles, pottery, knitted scarves, jewelry, and more.\n\nFree admission. Parking is limited, so please consider walking or sharing a ride.\n\nKids' Corner: Children ages 5 to 12 can make a holiday ornament for free from 11:00 a.m. to 1:00 p.m. An adult must stay with each child.\n\nWant to sell your work? A few tables are still available for $25. Sign up at the front desk by Wednesday, December 16. Sellers must bring their own tablecloth.\n\nFood: The Westbrook High School cooking club will sell soup and hot drinks. All money raised goes to the club's spring trip."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the flyer?",
+       "options": [
+        "To advertise a craft fair at a community center",
+        "To ask artists to teach art classes",
+        "To invite students on a school trip",
+        "To announce a new parking area"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much does it cost to attend the fair?",
+       "options": [
+        "$5",
+        "$40",
+        "$25",
+        "Nothing"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "When can children make an ornament?",
+       "options": [
+        "On Wednesday, December 16",
+        "From 10:00 a.m. to 4:00 p.m.",
+        "Only before 10:00 a.m.",
+        "From 11:00 a.m. to 1:00 p.m."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What must an artist do to sell work at the fair?",
+       "options": [
+        "Pay $25 and sign up by December 16",
+        "Sign up on the day of the fair",
+        "Bring 40 items to the front desk",
+        "Join the high school cooking club"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the flyer suggest walking or sharing a ride?",
+       "options": [
+        "Parking costs the same as a table",
+        "Buses do not run on Saturdays",
+        "The north doors will be closed to cars",
+        "There are not many parking spaces"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the sellers at the fair?",
+       "options": [
+        "They will receive a free tablecloth",
+        "They must sell only holiday items",
+        "Most of the tables have already been reserved",
+        "They are all students at Westbrook High School"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A parent plans to leave a 7-year-old at the Kids' Corner and shop alone. What is the problem with this plan?",
+       "options": [
+        "Seven-year-olds are too young to take part",
+        "The Kids' Corner opens only after 1:00 p.m.",
+        "An adult must stay with each child",
+        "The Kids' Corner costs $25 per child"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which person would most likely be unable to get a table at the fair?",
+       "options": [
+        "A candle maker who has never sold at a fair before",
+        "A knitter who brings her own tablecloth",
+        "A jeweler who signs up on December 15",
+        "A potter who tries to sign up on December 18"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the food sold at the fair?",
+       "options": [
+        "It is made by the local artists",
+        "It is free for people who buy crafts",
+        "It is available only in the Kids' Corner",
+        "Buying it helps pay for a student trip"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "France's Tower Telegraph",
+    "text": "Long before the electric telegraph, France built a network that could send messages across the country in a matter of hours. In 1794, the engineer Claude Chappe and his brothers completed a line of towers linking Paris to Lille, more than 200 kilometers to the north. On top of each tower stood a post with a movable crossbar and two smaller arms. By setting these parts at different angles, an operator could form nearly a hundred distinct signals, each standing for a letter, a number, or a phrase in a codebook.\n\nAn operator watched the next tower through a telescope, copied its signal, and passed it along. In good conditions, a short message could cover the whole line in about an hour, a journey that took a messenger on horseback more than a day. The government soon expanded the system, and by the 1840s it included more than five hundred stations.\n\nThe system had clear limitations, however. It could not operate at night, and fog or heavy rain often stopped it entirely. It was also expensive to staff, and it remained a tool of the state rather than a public service. When the electric telegraph arrived in the mid-1800s, offering faster service in any weather, the towers were gradually abandoned."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why Paris and Lille became important cities",
+        "An early system for sending messages using towers",
+        "The life of an engineer named Claude Chappe",
+        "How the electric telegraph was invented"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, how did operators create different signals?",
+       "options": [
+        "By raising flags with letters on them",
+        "By ringing bells a different number of times",
+        "By using lights of different colors",
+        "By setting the crossbar and arms at different angles"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, how did an operator find out which signal to pass along?",
+       "options": [
+        "He listened for a sound from the next tower",
+        "He received a letter from a messenger",
+        "He watched the next tower through a telescope",
+        "He read it in a newspaper"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"distinct\" in the passage is closest in meaning to",
+       "options": [
+        "difficult",
+        "different",
+        "early",
+        "famous"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, what was one problem with the system?",
+       "options": [
+        "It was too fast for operators to follow",
+        "It could send only numbers",
+        "It could not be used at night",
+        "It was used only by private companies"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention a messenger on horseback in paragraph 2?",
+       "options": [
+        "To show that the towers were too far apart",
+        "To show how much faster the tower system was",
+        "To describe another job that operators did",
+        "To explain how messages reached the first tower"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, what did each signal represent?",
+       "options": [
+        "A complete message of several sentences",
+        "The name of the tower that sent it",
+        "The direction of the wind",
+        "A letter, a number, or a phrase from a codebook"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"abandoned\" in the passage is closest in meaning to",
+       "options": [
+        "no longer used",
+        "made taller",
+        "rebuilt",
+        "sold"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the towers from paragraph 2?",
+       "options": [
+        "They were run by messengers on horseback",
+        "Each tower had to be visible from the next one",
+        "They were built only in large cities",
+        "They worked best in fog"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following is NOT mentioned as a limitation of the system?",
+       "options": [
+        "Bad weather could stop it",
+        "It was expensive to staff",
+        "It could not work at night",
+        "Its codebooks were often lost"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 3? \"When the electric telegraph arrived in the mid-1800s, offering faster service in any weather, the towers were gradually abandoned.\"",
+       "options": [
+        "The towers slowly went out of use once a faster telegraph that worked in all weather appeared.",
+        "The electric telegraph was faster than the towers only when the weather was bad.",
+        "People stopped using the electric telegraph because the towers worked in any weather.",
+        "The towers were torn down in the mid-1800s so that the electric telegraph could be built."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is the purpose of paragraph 3 in relation to the rest of the passage?",
+       "options": [
+        "It balances the system's achievements with its drawbacks",
+        "It gives further evidence of the system's speed",
+        "It explains how the towers were constructed",
+        "It compares the Chappe brothers with later inventors"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"remained\" in the passage is closest in meaning to",
+       "options": [
+        "was replaced by",
+        "started out as",
+        "continued to be",
+        "was compared to"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about ordinary people in France at the time?",
+       "options": [
+        "They paid a special tax to staff the towers",
+        "They generally could not use the towers to send their own messages",
+        "They preferred messengers on horseback to the towers",
+        "They were the first to use the electric telegraph"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the author mention that the system had more than five hundred stations by the 1840s?",
+       "options": [
+        "To show that the network grew considerably after its first line",
+        "To suggest that the towers were too close together",
+        "To explain why messages traveled slowly",
+        "To show that the system was cheap to operate"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "The seat is blue.",
+        "Yes, I'm sitting well.",
+        "No, go ahead and sit down.",
+        "I took it yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "What time does your bus leave?",
+       "options": [
+        "At a quarter past five.",
+        "The bus was very crowded.",
+        "I left my bag on the bus.",
+        "Yes, I take it every day."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Did you finish the reading for today?",
+       "options": [
+        "Almost. I have one more chapter.",
+        "Today is Tuesday.",
+        "The reading room is upstairs.",
+        "I will read it last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you lend me a pen?",
+       "options": [
+        "Sure, here you go.",
+        "Pens are very cheap.",
+        "It was a long letter.",
+        "I borrowed a pencil last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why are you in such a hurry?",
+       "options": [
+        "My class starts in five minutes.",
+        "Because I walked slowly.",
+        "I'm hurry tomorrow.",
+        "Yes, I'm in a hurry."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Have you heard back about the internship?",
+       "options": [
+        "The internship is in the back.",
+        "I'll hear it yesterday.",
+        "Not yet, but they said they'd call by Friday.",
+        "I heard the music too."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Do you want me to save you a seat at the lecture?",
+       "options": [
+        "I saved some money last month.",
+        "Yes, I gave a lecture.",
+        "The lecture was about history.",
+        "That would be great, thanks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "The printer in the lab is out of paper again.",
+       "options": [
+        "Paper is made from trees.",
+        "The lab printer is on the second floor.",
+        "I printed it last time again.",
+        "I'll let the front desk know."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "How did your presentation go?",
+       "options": [
+        "The projector is new.",
+        "It goes to the presentation room.",
+        "I'll present it tomorrow already.",
+        "Better than I expected, actually."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Should I bring anything to the study group?",
+       "options": [
+        "Yes, it is a group.",
+        "I brought it yesterday.",
+        "Maybe just your notes from last week.",
+        "The group studied a lot."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the deadline got pushed back again.",
+       "options": [
+        "Yes, the deadline was back yesterday.",
+        "The line at the cafeteria was long too.",
+        "Well, at least that gives us more time to polish it.",
+        "I pushed the door, but it didn't open."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You wouldn't happen to have a charger I could borrow, would you?",
+       "options": [
+        "Yes, it happened yesterday.",
+        "I think I've got one in my bag. Let me check.",
+        "I borrowed it from the library.",
+        "My phone charged it last night."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'm thinking of dropping the statistics course.",
+       "options": [
+        "I dropped my phone this morning.",
+        "I'll think about the course you dropped tomorrow.",
+        "Really? I thought you were doing fine in it.",
+        "Statistics are numbers."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Don't you think the new schedule is a bit much?",
+       "options": [
+        "It's tough, but I'm sure we'll get used to it.",
+        "I think it is new.",
+        "The schedule was printed on Monday.",
+        "Yes, a bit much schedule."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I wish I'd known about the free tutoring sooner.",
+       "options": [
+        "I knew you were coming soon.",
+        "Better late than never, right?",
+        "Yes, you wished it.",
+        "The tutoring costs too much."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Printing a research poster",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, welcome to the print center. What can I do for you?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Hi. I need to print a poster for a research conference. It's next Thursday, and I've never done this before."
+     },
+     {
+      "speaker": "Woman",
+      "text": "No problem. What size is your poster?"
+     },
+     {
+      "speaker": "Man",
+      "text": "My advisor said it should be about three feet by four feet."
+     },
+     {
+      "speaker": "Woman",
+      "text": "OK. We can print that on our large printer. You'll need to send us a PDF file, though, not a slide file. Other formats sometimes change the fonts."
+     },
+     {
+      "speaker": "Man",
+      "text": "Got it. How long does it take?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Usually two business days. During busy weeks it can take three, so I'd recommend sending it by Friday."
+     },
+     {
+      "speaker": "Man",
+      "text": "That should work. And how much will it cost?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Students pay thirty dollars for a paper poster. We also have fabric posters for forty-five. They can be folded, so they're easier to carry on a plane."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh, that's useful. The conference is in another state, so I'll be flying. I'll go with fabric."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Good choice. One more thing: check your images before you send the file. If they look blurry on your screen when you zoom in, they'll look even worse on a big poster."
+     },
+     {
+      "speaker": "Man",
+      "text": "Thanks for the tip. I'll check them tonight."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the print center?",
+       "options": [
+        "To print a poster for a conference",
+        "To buy a plane ticket",
+        "To pick up a finished poster",
+        "To ask about a job"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What type of file does the woman ask for?",
+       "options": [
+        "A PDF file",
+        "A text file",
+        "A slide file",
+        "A photo file"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much does a fabric poster cost?",
+       "options": [
+        "$30",
+        "$3",
+        "$40",
+        "$45"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the woman recommend sending the file by Friday?",
+       "options": [
+        "The large printer will be repaired after Friday",
+        "Printing may take longer during busy weeks",
+        "The man's advisor must approve it first",
+        "The price goes up after Friday"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the man choose a fabric poster?",
+       "options": [
+        "It is cheaper than a paper poster",
+        "His advisor told him to",
+        "It will be easier to take on a plane",
+        "It can be printed more quickly"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the woman mention zooming in on images?",
+       "options": [
+        "To help the man check whether his images are clear enough",
+        "To explain how to make the poster smaller",
+        "To suggest that he use fewer images",
+        "To show how the large printer works"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman say that other formats \"sometimes change the fonts\"?",
+       "options": [
+        "To explain why she needs a particular type of file",
+        "To suggest that the man choose new fonts",
+        "To show that slide files print faster",
+        "To warn him that the printer is old"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the man?",
+       "options": [
+        "He knows that his images are blurry",
+        "His conference will be held on campus",
+        "He has not printed a conference poster before",
+        "He had already decided to print on paper"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the man probably do this evening?",
+       "options": [
+        "Pick up his poster from the print center",
+        "Check the quality of the images in his poster",
+        "Change his poster to a smaller size",
+        "Ask his advisor which material to choose"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "How sand dunes move",
+    "text": "Today let's talk about sand dunes, and in particular, how they move. People often think of dunes as fixed hills, but many dunes actually travel across the desert, sometimes several meters in a single year.\n\nTo understand this, we need to look at the shape of a dune. A typical dune has two sides. The side facing the wind, called the windward side, has a long, gentle slope. The other side, called the slip face, is much steeper.\n\nNow, wind doesn't usually lift sand high into the air. Instead, grains bounce along the ground in short hops. This process is called saltation. When one grain lands, it can knock other grains loose, so the movement spreads. The wind pushes grains up the gentle windward slope, one hop at a time, until they reach the top, or crest, of the dune.\n\nAt the crest, the grains drop onto the slip face. As sand piles up there, the slope gets steeper until it can't hold any more. Then the sand slides down in small avalanches. So sand is constantly being removed from the windward side and added to the slip face. The result is that the whole dune creeps forward in the direction the wind is blowing.\n\nInterestingly, small dunes move faster than large ones. A large dune contains much more sand, so it takes far longer for the wind to carry all of it from one side to the other. This is why, in some deserts, small dunes catch up with larger ones and merge into them."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "Where the largest dunes are found",
+        "How sand dunes move across the desert",
+        "Why deserts get very little rain",
+        "How wind forms in the desert"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, what is the slip face?",
+       "options": [
+        "The steep side of a dune",
+        "The gentle side facing the wind",
+        "The flat ground between dunes",
+        "The highest point of a dune"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How does wind usually move sand grains?",
+       "options": [
+        "By carrying them in large clouds",
+        "By pushing them down the windward slope",
+        "By lifting them high into the air",
+        "By making them bounce along the ground"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, which dunes move faster?",
+       "options": [
+        "Large dunes",
+        "Dunes that have merged together",
+        "Dunes with no slip face",
+        "Small dunes"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention that people think of dunes as fixed hills?",
+       "options": [
+        "To describe the shape of most dunes",
+        "To explain why dunes are hard to study",
+        "To introduce a common belief that the lecture will correct",
+        "To show that dunes rarely change"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What happens when sand piles up on the slip face?",
+       "options": [
+        "It makes the slip face less steep",
+        "It becomes hard and stops moving",
+        "It eventually slides down in small avalanches",
+        "It is blown back to the windward side"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what is saltation?",
+       "options": [
+        "The sliding of sand down a slip face",
+        "The movement of sand grains in short hops",
+        "The slow forward movement of a whole dune",
+        "The joining of small dunes with large ones"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why do large dunes move more slowly than small dunes?",
+       "options": [
+        "Their sand grains are heavier",
+        "The wind must move much more sand",
+        "The wind is weaker near large dunes",
+        "Their slip faces are less steep"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor describe the two sides of a dune before explaining how dunes move?",
+       "options": [
+        "Because the difference between the sides is key to how dunes move",
+        "Because all dunes have about the same height",
+        "Because both sides of a dune move at the same speed",
+        "Because saltation begins high in the air above the crest"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the windward side of a moving dune?",
+       "options": [
+        "It is gradually losing sand",
+        "It grows steeper over time",
+        "It is where most avalanches happen",
+        "It faces away from the wind"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the professor mention that one landing grain can knock other grains loose?",
+       "options": [
+        "To explain why the slip face is steep",
+        "To explain how sand movement spreads across a surface",
+        "To suggest that sand grains break easily",
+        "To show that saltation rarely happens"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the lecture, what can happen when a small dune moves toward a larger one?",
+       "options": [
+        "It slows down to match the larger dune",
+        "It pushes the larger dune forward",
+        "It is blown in the opposite direction",
+        "It can catch up with it and merge into it"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going after class?",
+       "answer": "I'm going to the library to study for a test",
+       "distractor": "went"
+      },
+      {
+       "context": "Do you want to eat lunch together?",
+       "answer": "Sure let's meet in front of the cafeteria",
+       "distractor": "meeting"
+      },
+      {
+       "context": "Why do you look so tired?",
+       "answer": "I stayed up late to finish my homework",
+       "distractor": "stay"
+      },
+      {
+       "context": "How do you usually get to campus?",
+       "answer": "I usually take the bus from my apartment",
+       "distractor": "takes"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Did you find the notes from yesterday's lecture?",
+       "answer": "Yes my roommate let me take pictures of her notes",
+       "distractor": "taken"
+      },
+      {
+       "context": "What did the professor say about your essay?",
+       "answer": "She told me to add more examples to it",
+       "distractor": "said"
+      },
+      {
+       "context": "Why didn't you come to the movie last night?",
+       "answer": "I had to work an extra shift at the store",
+       "distractor": "have"
+      },
+      {
+       "context": "Are you taking the biology class next semester?",
+       "answer": "I want to but it's already full",
+       "distractor": "fully"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you know why the lab is closed today?",
+       "answer": "I heard that they are replacing some of the equipment",
+       "distractor": "replaced"
+      },
+      {
+       "context": "Have you decided where to do your internship?",
+       "answer": "I'm leaning toward the one closest to my apartment",
+       "distractor": "closely"
+      },
+      {
+       "context": "What did your advisor think of your research plan?",
+       "answer": "She wondered whether I had enough time to finish it",
+       "distractor": "what"
+      },
+      {
+       "context": "Why are you moving to a different apartment?",
+       "answer": "The rent went up more than I could afford",
+       "distractor": "rise"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You recently joined a running club at your university. The club meets for group runs at 6:00 a.m. on Tuesdays and Thursdays. You just started a new job that requires you to work early on those days, so you can no longer attend the runs. Write an email to the club president.",
+    "recipient": "Jordan, the president of the running club",
+    "points": [
+     "Explain why you can no longer attend the morning runs",
+     "Suggest another time or way you could take part in the club",
+     "Ask a question about an upcoming club event"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Getting a library card at a public library",
+    "sentences": [
+     "Hello, welcome to the public library.",
+     "Do you live here in the city?",
+     "I'll need a photo ID and proof of address.",
+     "A recent bill or a lease with your name on it works fine.",
+     "With this card, you can borrow up to twenty books and movies at one time.",
+     "You can keep most items for three weeks and renew them online if no one else is waiting."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Friends and friendship",
+    "questions": [
+     "How did you meet one of your closest friends?",
+     "Tell me about a time when a friend helped you through a difficult situation. What did your friend do?",
+     "Some people believe it is better to have a few close friends than many casual friends. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
