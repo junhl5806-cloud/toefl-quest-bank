@@ -1,0 +1,919 @@
+{
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "version": 1,
+ "createdAt": "2026-12-13T09:54:08Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-13T09:55:57Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 3.5 i0: PP could be fronted; replaced with coffee-shop item",
+   "W0 3.5 i1: fragment reply; replaced, distractor 'says'->'saying' after round 2 (said/says both fit)",
+   "W0 4.5 i1: 'only' movable; replaced with 'closes four hours earlier' item",
+   "W0 5.5 i3: 'downtown' movable; replaced with 'saves me the trouble' item"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How whales stay warm in cold water"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Whales live in very cold ocean water, but their bodies stay warm. The {ma|in} reason {i|s} a thick {la|yer} of fat called blubber. This layer lies {ju|st} under the {sk|in} and {ke|eps} heat {ins|ide} the body. In some whales, it {i|s} more than thirty centimeters thick. Blubber {al|so} stores {ene|rgy}, so whales can live for weeks without much food. Large size helps too, because a big body loses heat more slowly than a small one. Together, these features protect whales from the cold."
+    },
+    "4.5": {
+     "paragraph": "Whales spend their lives in water that is often only a few degrees above freezing, yet they maintain a body temperature similar to that of humans. Their most {impo|rtant} adaptation {i|s} blubber, a {de|nse} layer {o|f} fat {ben|eath} the skin {th|at} slows the {lo|ss} of heat. Whales {al|so} {con|trol} blood {fl|ow} to their fins and tails. In cold water, blood vessels near the surface narrow, keeping warm blood in the body's core. Their large size further reduces heat loss relative to their volume."
+    },
+    "5.5": {
+     "paragraph": "Marine mammals face a formidable thermal challenge, because water conducts heat away from the body roughly twenty-five times faster than air does. Whales {cou|nter} this {thr|ough} several {comple|mentary} {adapt|ations}. Blubber {prov|ides} {subst|antial} insulation {wh|ile} also {ser|ving} as an {ene|rgy} {res|erve} during prolonged migrations. In the flippers and flukes, arteries are surrounded by veins, creating a countercurrent exchange system in which outgoing blood warms returning blood. Furthermore, their enormous bulk minimizes the ratio of surface area to volume, limiting heat dissipation."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Store policy",
+    "text": "Hillside Hardware\nTOOL RENTAL POLICY\n\nWho can rent: Customers 18 or older with a valid photo ID and a credit card.\n\nRental periods: Tools may be rented for 4 hours, 1 day, or 1 week. A 1-day rental must be returned by closing time the next day.\n\nDeposit: A refundable deposit is required for every rental. The deposit is $50 for hand tools and $150 for power tools.\n\nLate returns: For each day a tool is late, you will be charged one additional day's rental fee.\n\nCleaning: Please return tools clean. A $15 cleaning fee will be charged for tools returned with paint, mud, or concrete on them.\n\nDamage: Report any problem with a tool right away. Customers are not charged for normal wear, but they must pay for damage caused by misuse."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of this text?",
+       "options": [
+        "To explain the rules for renting tools",
+        "To describe how to repair broken tools",
+        "To advertise a sale on power tools",
+        "To announce new store hours"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much is the deposit for a power tool?",
+       "options": [
+        "$150",
+        "$50",
+        "$15",
+        "$18"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What must customers have in order to rent a tool?",
+       "options": [
+        "A letter from an employer",
+        "A receipt from an earlier purchase",
+        "Cash for the full rental fee",
+        "A photo ID and a credit card"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "A customer rents a tool for one day on Monday morning. When must the tool be returned?",
+       "options": [
+        "Within 4 hours",
+        "By closing time on Tuesday",
+        "By the following Monday",
+        "By closing time on Monday"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What happens if a tool is returned with mud on it?",
+       "options": [
+        "The customer loses the whole deposit.",
+        "The customer can no longer rent tools.",
+        "The customer must clean it in the store.",
+        "The customer pays a $15 fee."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the deposit?",
+       "options": [
+        "It is the same amount for every kind of tool.",
+        "It is used to pay for normal wear on tools.",
+        "Customers under 18 must pay a higher deposit.",
+        "Customers usually get it back if they return tools in good condition."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A customer returns a tool from a one-week rental two days late. What will the customer most likely be charged?",
+       "options": [
+        "One additional week's rental fee",
+        "Two additional days' rental fees",
+        "A $15 late fee",
+        "The entire deposit"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which customer would most likely have to pay for damage to a tool?",
+       "options": [
+        "One whose saw blade became dull after ordinary use",
+        "One who used a small hand drill to break up concrete",
+        "One who rented a ladder for only four hours",
+        "One who returned a sander clean and on time"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "A 17-year-old wants a ladder for a school project. Based on the policy, what is the best advice?",
+       "options": [
+        "Pay the $150 deposit for power tools",
+        "Show a school ID at the front counter",
+        "Ask a parent or other adult with ID and a credit card to rent it",
+        "Rent it for 4 hours instead of 1 day"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Lasting Strength of Roman Concrete",
+    "text": "Many structures built by the ancient Romans are still standing nearly two thousand years later. The Pantheon in Rome, completed around 125 CE, has a concrete dome that remains the largest unreinforced concrete dome in the world. Harbor walls that the Romans built in the Mediterranean Sea have also survived centuries of pounding waves. Many modern concrete structures, by contrast, begin to show serious damage within a few decades.\n\nPart of the explanation lies in the ingredients. Roman builders mixed lime with volcanic ash, which was abundant near the Bay of Naples. When seawater soaked into harbor structures made from this mixture, it triggered slow chemical reactions that formed new minerals inside the concrete. Rather than weakening the material, the sea gradually made it stronger.\n\nResearchers have also proposed that small white lumps of lime, once dismissed as evidence of careless mixing, play an important role. When a crack forms and water enters, these lumps dissolve and then harden again, sealing the gap. This self-healing ability may help explain the durability of Roman buildings on land. Engineers are now studying these ancient techniques in the hope of designing concrete that lasts longer and needs to be replaced less often."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why the Romans built so many harbors",
+        "How modern concrete is produced",
+        "How the Pantheon in Rome was designed",
+        "Why Roman concrete has lasted so long"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what did Roman builders mix with lime?",
+       "options": [
+        "Small pieces of iron",
+        "Clay from rivers",
+        "Volcanic ash",
+        "Salt from seawater"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what effect did seawater have on Roman harbor structures?",
+       "options": [
+        "It washed away the lime.",
+        "It made them stronger over time.",
+        "It had no effect on them.",
+        "It caused them to crack quickly."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"abundant\" in the passage is closest in meaning to",
+       "options": [
+        "expensive",
+        "hidden",
+        "dangerous",
+        "plentiful"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, what are engineers doing now?",
+       "options": [
+        "Removing lime lumps from old buildings",
+        "Building new harbor walls in the Mediterranean Sea",
+        "Repairing the dome of the Pantheon",
+        "Studying Roman methods to make longer-lasting concrete"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention the Pantheon in paragraph 1?",
+       "options": [
+        "To compare Roman temples with modern churches",
+        "To give an example of a Roman structure that has lasted a very long time",
+        "To explain how the Romans designed domes",
+        "To show that Roman buildings were often damaged by waves"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"triggered\" in the passage is closest in meaning to",
+       "options": [
+        "prevented",
+        "slowed",
+        "measured",
+        "started"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the main purpose of paragraph 2?",
+       "options": [
+        "To argue that seawater damages most buildings",
+        "To describe where Roman builders found their workers",
+        "To explain how the ingredients of Roman concrete helped it last",
+        "To list the minerals found in modern concrete"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, what happens when water enters a crack in Roman concrete?",
+       "options": [
+        "The crack slowly grows larger over time.",
+        "New minerals form only on the surface.",
+        "The volcanic ash washes out of the concrete.",
+        "Lumps of lime dissolve and harden again, closing the crack."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the small white lumps of lime?",
+       "options": [
+        "Roman builders added them to decorate buildings.",
+        "They are found only in harbor walls.",
+        "Earlier researchers did not think they were useful.",
+        "Modern concrete already contains many of them."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention modern concrete in paragraph 1?",
+       "options": [
+        "To explain why the Pantheon was repaired",
+        "To show that modern builders copied Roman methods",
+        "To contrast its durability with that of Roman concrete",
+        "To suggest that concrete was invented recently"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"dismissed\" in the passage is closest in meaning to",
+       "options": [
+        "removed",
+        "disregarded",
+        "examined",
+        "recorded"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 2? \"When seawater soaked into harbor structures made from this mixture, it triggered slow chemical reactions that formed new minerals inside the concrete.\"",
+       "options": [
+        "Seawater entering the harbor structures caused reactions that gradually produced new minerals in the concrete.",
+        "Harbor structures were mixed with seawater so that new minerals would form quickly.",
+        "Chemical reactions in seawater formed minerals that later damaged the harbor structures.",
+        "Builders added minerals from the sea to the concrete before building harbors."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the author state that \"Rather than weakening the material, the sea gradually made it stronger\"?",
+       "options": [
+        "To emphasize a result that most people would not expect",
+        "To argue that the Romans built only near the sea",
+        "To show that volcanic ash was difficult to find",
+        "To explain why modern concrete is made with seawater"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the self-healing explanation?",
+       "options": [
+        "It is a recent idea that has not been fully proven.",
+        "It applies only to Roman harbor walls.",
+        "It was first described by Roman builders.",
+        "It is already used in most modern construction."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "What time does the next bus leave?",
+       "options": [
+        "The bus was very crowded yesterday.",
+        "In about ten minutes.",
+        "I left my bag on the bus.",
+        "I'll be leaving last week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Can I borrow your pen for a second?",
+       "options": [
+        "A second is very short.",
+        "I borrowed it last year.",
+        "Pens are cheaper online.",
+        "Sure, here you go."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "How was your chemistry exam?",
+       "options": [
+        "Better than I expected.",
+        "Chemistry is a kind of science.",
+        "The exam room is on the third floor.",
+        "I will take chemistry yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Are you coming to the club meeting tonight?",
+       "options": [
+        "Tonight is very dark.",
+        "I can't. I have to work.",
+        "I came here by bus.",
+        "The club met last month."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Would you like some help carrying those books?",
+       "options": [
+        "The books are about history.",
+        "Help is a nice word.",
+        "I helped carry them tomorrow.",
+        "Thanks, that would be great."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I think I left my laptop charger in the lab.",
+       "options": [
+        "Labs usually have big windows.",
+        "Laptops are getting cheaper.",
+        "The lab should still be open if you hurry.",
+        "I charged it tomorrow."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Do you want to split a pizza after the game?",
+       "options": [
+        "The game was split into two halves.",
+        "Pizza was first made in Italy.",
+        "Sounds good, but no mushrooms for me.",
+        "I played pizza last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "The professor moved the deadline to next Friday.",
+       "options": [
+        "Deadlines were tomorrow.",
+        "I moved here last Friday.",
+        "The professor lives far away.",
+        "Great, that gives me more time to revise."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Have you heard back about the internship?",
+       "options": [
+        "I heard the music from the back.",
+        "Not yet, but they said they'd call this week.",
+        "Internships are usually in the summer.",
+        "I will hear about it last month."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Is it okay if I open the window?",
+       "options": [
+        "Windows are made of glass.",
+        "The wind opened it last year.",
+        "I opened a bank account.",
+        "Go ahead. It's pretty warm in here."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm totally swamped with work this week.",
+       "options": [
+        "A week has seven days.",
+        "There's a swamp behind the science building.",
+        "I'll be swamped yesterday.",
+        "Let me know if I can take anything off your plate."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare umbrella, would you?",
+       "options": [
+        "Yes, I would happen.",
+        "There's an extra one in my car you can use.",
+        "Umbrellas were invented long ago.",
+        "It happened to be spare."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I can't make heads or tails of these instructions.",
+       "options": [
+        "I made it to the head office yesterday.",
+        "Let me take a look. Maybe I can figure them out.",
+        "Instructions are usually printed in black.",
+        "The coin landed on tails."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Don't you think the new schedule is a bit much?",
+       "options": [
+        "The new building is much bigger.",
+        "It's demanding, but I think we'll manage.",
+        "I scheduled it much later yesterday.",
+        "Yes, it is a bit of a schedule."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'd go easy on the hot sauce if I were you.",
+       "options": [
+        "Oh, is it really that spicy?",
+        "I went easy on the test.",
+        "If I were you, I would be you.",
+        "The hot water isn't working."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Dealing with a missing group member",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Professor Grant, do you have a minute? It's about our group project for the marketing class."
+     },
+     {
+      "speaker": "Man",
+      "text": "Of course. Is everything going okay with your group?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Mostly. Three of us are working well together, but our fourth member hasn't come to any meetings, and he hasn't answered our messages in two weeks."
+     },
+     {
+      "speaker": "Man",
+      "text": "I see. Have you told him directly what you need from him?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "We sent a group email listing his part, the market research section, but he never replied. The presentation is in ten days, and we're getting worried."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's a fair concern. First, send him one more message today, and copy me on it. Sometimes students go quiet because something difficult is happening in their lives."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay. And what if he still doesn't respond?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Then come back and see me by Friday. I'll contact him myself, and if necessary, the three of you can divide his section."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Would that affect our grade? We don't want to lose points for something we can't control."
+     },
+     {
+      "speaker": "Man",
+      "text": "It shouldn't. That's exactly why everyone fills out a peer evaluation form at the end. Part of each person's grade depends on what teammates report about their contributions."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That makes me feel much better. I'll send the email this afternoon."
+     },
+     {
+      "speaker": "Man",
+      "text": "Good. And in the meantime, keep notes on who does what. It'll make the evaluation easier to fill out."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the professor?",
+       "options": [
+        "She needs help with market research.",
+        "She wants to change her presentation topic.",
+        "She missed the last class meeting.",
+        "A member of her group is not doing his part."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor tell her to do first?",
+       "options": [
+        "Divide the missing student's section right away",
+        "Send the student one more message and copy the professor",
+        "Fill out a peer evaluation form today",
+        "Ask for a later presentation date"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When is the group's presentation?",
+       "options": [
+        "In two weeks",
+        "This Friday",
+        "In ten days",
+        "This afternoon"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor want the group to contact the student again?",
+       "options": [
+        "The student may have sent the email to the wrong address.",
+        "The professor wants the student to lead the group.",
+        "The student might be dealing with a personal problem.",
+        "The professor thinks the woman's email was too short."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the professor do if the student does not respond by Friday?",
+       "options": [
+        "Cancel the group's presentation",
+        "Contact the student himself",
+        "Lower the student's grade immediately",
+        "Give the group extra time"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the woman feel better at the end of the conversation?",
+       "options": [
+        "Her group will be allowed to present alone.",
+        "The missing student has finally replied.",
+        "The professor will write the market research section.",
+        "Grades will partly reflect each person's own contributions."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention the peer evaluation form?",
+       "options": [
+        "To reassure the woman that her group will not be unfairly penalized",
+        "To suggest that the woman should evaluate the professor",
+        "To criticize the group for not working together",
+        "To explain why the presentation date cannot change"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the professor's approach?",
+       "options": [
+        "He thinks the group should have chosen a different topic.",
+        "He believes all group members should receive the same grade.",
+        "He prefers to give the missing student a chance before stepping in.",
+        "He plans to remove the missing student from the class."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the professor advise the woman to keep notes?",
+       "options": [
+        "So that the professor can grade the presentation faster",
+        "So that the missing student can catch up quickly",
+        "So that she can study for the final exam more easily",
+        "So that the group can report contributions accurately later"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "The climbing wall reopens",
+    "speaker": "Recreation Center staff member",
+    "text": "Hi, everyone. I have some news from the Campus Recreation Center. After two months of renovation, our indoor climbing wall will reopen this Saturday. The wall is now twice as tall, and we've added new climbs for both beginners and experienced climbers. Before anyone can climb, though, you'll need to complete a free one-hour safety orientation, even if you climbed here before the renovation. That's because the new wall uses a different rope system. Orientations will run every evening at six o'clock next week, and each session is limited to ten people, so please sign up online in advance. You can borrow climbing shoes and harnesses at the front desk at no cost, but you'll need to leave your student ID while you use them. See you on the wall!"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A change in the center's hours",
+        "A climbing competition next week",
+        "A new swimming class",
+        "The reopening of the climbing wall"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must everyone do before climbing on the new wall?",
+       "options": [
+        "Complete a safety orientation",
+        "Buy new climbing shoes",
+        "Climb with an instructor every time",
+        "Pay a membership fee"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can students borrow at the front desk?",
+       "options": [
+        "Ropes and helmets",
+        "Climbing shoes and harnesses",
+        "Water bottles and snacks",
+        "Gym towels and lockers"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why must experienced climbers also take the orientation?",
+       "options": [
+        "The old orientation was too short.",
+        "Many climbers were injured last year.",
+        "The center has new staff members.",
+        "The wall now uses a different rope system."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why should students sign up for an orientation in advance?",
+       "options": [
+        "Orientations cost less online.",
+        "Sign-up at the desk will close on Saturday.",
+        "Each session has room for only ten people.",
+        "Orientations are offered only once."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What must students leave at the desk when they borrow equipment?",
+       "options": [
+        "Their student ID",
+        "A signed form",
+        "Their own shoes",
+        "A cash deposit"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student often climbed at the center last year. What does the speaker imply about her?",
+       "options": [
+        "She can begin climbing on Saturday without any training.",
+        "She must buy her own harness.",
+        "She still needs to attend an orientation before climbing.",
+        "She should help lead the orientation sessions."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about using the climbing wall?",
+       "options": [
+        "It will cost more than before the renovation.",
+        "It will be closed in the evenings next week.",
+        "Only experienced climbers will be allowed on it.",
+        "Students do not need to own climbing equipment to use it."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the speaker mention that the wall is now twice as tall?",
+       "options": [
+        "To warn students that climbing has become dangerous",
+        "To explain why the renovation took two months",
+        "To explain why orientations are limited to ten people",
+        "To highlight an improvement made during the renovation"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Do you like the new coffee shop?",
+       "answer": "yes it has become my favorite place to study",
+       "distractor": "becoming"
+      },
+      {
+       "context": "Why are you carrying an umbrella?",
+       "answer": "the news said there is a big storm coming",
+       "distractor": "saying"
+      },
+      {
+       "context": "Have you finished your science project?",
+       "answer": "no I still need to make the poster",
+       "distractor": "making"
+      },
+      {
+       "context": "What do you want to eat tonight?",
+       "answer": "I would like to try the new Thai restaurant",
+       "distractor": "tried"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why did you change your major?",
+       "answer": "I realized I wanted a career that involves more writing",
+       "distractor": "realize"
+      },
+      {
+       "context": "Is the library open on Sunday?",
+       "answer": "yes but it closes four hours earlier than usual",
+       "distractor": "closing"
+      },
+      {
+       "context": "How did the job interview go?",
+       "answer": "they asked me to come back for a second interview",
+       "distractor": "asking"
+      },
+      {
+       "context": "Could you help me move this weekend?",
+       "answer": "sure what time do you want me to come over",
+       "distractor": "wants"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why didn't the study group meet last night?",
+       "answer": "half of the members were stuck preparing for a chemistry exam",
+       "distractor": "prepared"
+      },
+      {
+       "context": "Did the manager approve your vacation request?",
+       "answer": "she approved it on the condition that I finish the report",
+       "distractor": "conditional"
+      },
+      {
+       "context": "What did you think of the new exhibit?",
+       "answer": "it was far more impressive than the reviews had suggested",
+       "distractor": "impressed"
+      },
+      {
+       "context": "Why are you taking the train instead of driving?",
+       "answer": "it saves me the trouble of finding a parking space",
+       "distractor": "saving"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Okafor",
+    "course": "Environmental Studies",
+    "question": "When people talk about fighting climate change, some argue that individuals should focus on changing their own habits, such as driving less or eating less meat. Others believe that individual actions make little difference and that people should instead push governments and companies to change. Which approach do you think is more effective, and why?",
+    "posts": [
+     {
+      "name": "Maya",
+      "text": "I think personal habits matter more than people assume. When one person starts biking to work or cutting back on meat, friends and coworkers notice, and some of them try it too. Over time, these small changes spread through whole communities and can even shift what businesses decide to sell."
+     },
+     {
+      "name": "Daniel",
+      "text": "I see Maya's point, but I believe pressure on governments and companies is far more effective. A single law requiring cleaner power plants can cut more emissions than millions of people changing their diets. Individual choices are worthwhile, but our limited time and energy should go toward voting and supporting policy change."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Shopping at a farmers market",
+    "sentences": [
+     "Welcome to the Saturday farmers market.",
+     "All of our vegetables are grown on local farms.",
+     "You can pay with cash or a card at most stands.",
+     "If you bring your own bag, you'll get a small discount on fruit.",
+     "The cooking demonstration near the main entrance starts at ten and usually lasts about thirty minutes.",
+     "Remember that dogs are welcome in the market, but they must stay on a leash at all times."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Shopping and spending",
+    "questions": [
+     "Tell me about something you bought recently that you were happy with. What was it, and why did you choose it?",
+     "Do you prefer shopping in stores or online? Why?",
+     "Some people think schools should teach students how to manage money, while others believe this should be taught at home by families. What is your opinion, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
