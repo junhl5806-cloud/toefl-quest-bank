@@ -1,0 +1,942 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "version": 1,
+ "createdAt": "2026-12-14T09:55:21Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-14T09:55:49Z",
+  "mismatches": 0,
+  "fixed": [
+   "R0 5.5: interm____ fit intermediary/intermediate; blank moved to 'hormonal'",
+   "W0 4.5 i0: involves/involving both worked; replaced item (distractor 'enjoys')",
+   "W0 3.5 i2: 'much more than I expected' also fit; distractor now 'long'",
+   "W0 3.5 i3: awkward reply to help request; replaced with math-homework item"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How octopuses change color"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Octopuses can change the color of their skin in less than a second. Their skin {cont|ains} thousands of tiny {ba|gs} filled with colored {pig|ment}. Each bag {i|s} surrounded by small {mus|cles}. When the muscles pull, the bag {stre|tches} and its color {spr|eads} across a larger area. When the muscles relax, the bag {shr|inks} again. Because these muscles {a|re} controlled by nerves, an octopus can change color very {qui|ckly}. It uses this skill to hide from enemies and to surprise the animals it hunts."
+    },
+    "4.5": {
+     "paragraph": "An octopus can alter the color and pattern of its skin almost instantly. This ability depends on specialized {ce|lls} called chromatophores. Each chromatophore is a small, elastic sac {o|f} pigment surrounded by a ring of {mus|cles}. When nerve signals {ca|use} these muscles to contract, the sac is {pul|led} open and the pigment {bec|omes} more visible. Since the muscles are linked {dire|ctly} to the brain, these {cha|nges} can happen in a fraction {o|f} a second. Octopuses use this {ra|pid} control to blend into their surroundings or to startle predators."
+    },
+    "5.5": {
+     "paragraph": "Few animals rival the octopus in its capacity for rapid camouflage. Its skin {cont|ains} dense arrays of chromatophores, elastic pigment sacs {enci|rcled} by radial muscles that are {inner|vated} directly by the brain. Because no {horm|onal} intermediary is involved, the animal can {al|ter} its appearance in a fraction of a second. Beneath these {sa|cs} lie reflective cells that {sca|tter} light, producing iridescent {hu|es} that pigment alone could {n|ot} create. Remarkably, octopuses are thought to {la|ck} color vision, which raises the question of how they match their backgrounds so accurately."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Job posting",
+    "text": "CAMPUS BOOKSTORE IS HIRING\nPart-Time Sales Assistants for the Spring Semester\n\nHours: 10 to 15 hours per week, including at least one weekend shift\nPay: $15.50 per hour\nStart date: January 11 (training on January 7 and 8)\n\nDuties:\n- Help customers find textbooks and supplies\n- Restock shelves and organize displays\n- Work the register during busy periods\n\nRequirements:\n- Must be a currently enrolled student\n- Friendly and comfortable working with the public\n- Previous retail experience is helpful but not required\n\nThe first two weeks of the semester are our busiest time of the year, so all new staff must be available for at least 20 hours per week during that period.\n\nTo apply, complete the online form on the bookstore website and attach your class schedule. Applications close December 22."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of this posting?",
+       "options": [
+        "To announce a sale on spring textbooks",
+        "To advertise part-time jobs at the campus bookstore",
+        "To describe the bookstore's new opening hours",
+        "To explain how to return used textbooks"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How much will the sales assistants be paid?",
+       "options": [
+        "$22 per hour",
+        "$20 per hour",
+        "$10 per hour",
+        "$15.50 per hour"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must applicants attach to the online form?",
+       "options": [
+        "Their class schedule",
+        "A letter from a professor",
+        "Proof of retail experience",
+        "A copy of their student ID"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "When will new assistants be trained?",
+       "options": [
+        "On January 11",
+        "On January 7 and 8",
+        "During the first weekend of the semester",
+        "On December 22"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the posting say about retail experience?",
+       "options": [
+        "It is useful, but applicants without it may still apply",
+        "All applicants must have at least one year of it",
+        "It is required only for weekend shifts",
+        "Applicants with it will receive higher pay"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the start of the spring semester?",
+       "options": [
+        "New assistants will work fewer hours than usual",
+        "The bookstore will be closed for training",
+        "The bookstore expects a large number of customers",
+        "Students will buy fewer textbooks than in the fall"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student can work only on weekdays. Why might the bookstore not hire her?",
+       "options": [
+        "The bookstore is open only on weekends",
+        "Training takes place on a weekend",
+        "Every assistant must work at least one weekend shift",
+        "Weekday shifts have already been filled"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "A student plans to work 12 hours a week all semester. What would he need to change at the start of the semester?",
+       "options": [
+        "Wait until after January 11 to apply",
+        "Work at least 20 hours a week for the first two weeks",
+        "Work only during the busiest weekend shifts",
+        "Finish his training before December 22"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which applicant is the bookstore least likely to hire?",
+       "options": [
+        "A student who has never worked in a store",
+        "A student who can work 15 hours a week",
+        "A person who completed her degree last semester",
+        "A student who is free on Sunday mornings"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Early Photography and the Problem of Time",
+    "text": "When Louis Daguerre introduced his photographic process in 1839, the public was amazed by its remarkable detail. A daguerreotype was made on a polished, silver-coated copper plate that had been treated to make it sensitive to light. However, the early plates reacted to light very slowly. Exposures often lasted several minutes, even in bright sunlight, so the first successful images showed still subjects such as buildings and statues. Anything that moved, including people walking down a street, usually left no clear trace. In one famous early view of a busy Paris boulevard, the only visible person is a man who stood still while having his boots polished.\n\nPortraits were therefore a serious challenge. Sitters had to remain motionless for a long time, often while facing strong light, and even a slight movement produced a blur. Studios devised practical solutions, such as hidden metal stands that supported a person's head and back. Within a few years, however, inventors had improved the process. Faster lenses gathered more light, and new chemical treatments made the plates far more sensitive. By the early 1840s, a portrait could be taken in well under a minute, and photography studios quickly spread through cities in Europe and America.\n\nThe story of these early images shows that a new technology often succeeds only after a series of smaller improvements makes it convenient to use."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "The word \"remarkable\" in the passage is closest in meaning to",
+       "options": [
+        "expensive",
+        "impressive",
+        "ordinary",
+        "colorful"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, what was a daguerreotype made on?",
+       "options": [
+        "A thin piece of painted glass",
+        "A sheet of treated paper",
+        "A silver-coated copper plate",
+        "A polished wooden board"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why did the first successful images mostly show buildings and statues?",
+       "options": [
+        "People did not want to be photographed",
+        "Artists preferred to sell pictures of buildings",
+        "Cameras could not be carried into homes",
+        "These subjects did not move during long exposures"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, how did studios help people sitting for portraits?",
+       "options": [
+        "They painted over any blurred areas",
+        "They let people move between short exposures",
+        "They used curtains to block out the sunlight",
+        "They used hidden stands to support the head and back"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Portraits were more popular than pictures of buildings",
+        "Daguerre invented the first camera lens in 1839",
+        "Paris was the most important center of early photography",
+        "Early photography required long exposures, but improvements soon made portraits practical"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention a man having his boots polished?",
+       "options": [
+        "To suggest that people enjoyed being photographed",
+        "To explain how Daguerre chose the subjects of his images",
+        "To show that Paris streets were crowded with workers",
+        "To illustrate that only people who stayed still appeared in early images"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"trace\" in the passage is closest in meaning to",
+       "options": [
+        "path",
+        "mark",
+        "color",
+        "noise"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, which two changes shortened exposure times?",
+       "options": [
+        "Brighter studios and larger plates",
+        "Copper plates and new kinds of paper",
+        "Faster lenses and more sensitive plates",
+        "Metal stands and stronger sunlight"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about having a portrait made before the improvements?",
+       "options": [
+        "It was more common in America than in Europe",
+        "It was often uncomfortable for the person being photographed",
+        "It was usually done indoors in dim light",
+        "It was cheaper than having a painting made"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the author mention that studios spread through cities in Europe and America?",
+       "options": [
+        "To argue that portraits had become too expensive",
+        "To explain where Daguerre built his first studio",
+        "To show that the improvements made photography widely successful",
+        "To compare the quality of European and American photographs"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "The word \"devised\" in the passage is closest in meaning to",
+       "options": [
+        "advertised",
+        "borrowed",
+        "invented",
+        "rejected"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To argue that inventors rarely receive credit for their work",
+        "To introduce the later development of color photography",
+        "To draw a general lesson about how new technologies become practical",
+        "To summarize the rest of Daguerre's career"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 1? \"Anything that moved, including people walking down a street, usually left no clear trace.\"",
+       "options": [
+        "Only people who walked slowly could be seen in the images.",
+        "Moving subjects, such as people on a street, generally did not appear clearly in the images.",
+        "Images of streets usually showed many people moving.",
+        "People walking down streets tried to avoid being photographed."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which statement would the author most likely agree with?",
+       "options": [
+        "Early photographers chose buildings mainly for artistic reasons",
+        "Daguerre's original process was impressive but not yet convenient for portraits",
+        "Portraits became less common after the early 1840s",
+        "Metal head stands were the most important improvement in early photography"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the man on the Paris boulevard?",
+       "options": [
+        "He stayed in one place long enough for the plate to record him",
+        "He had been hired by Daguerre to stand still",
+        "He was the only person on the street that day",
+        "He was moving more slowly than the other people on the street"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Is the library open on Sunday?",
+       "options": [
+        "I'm reading a library book.",
+        "Yes, from noon to six.",
+        "It was open last week.",
+        "Sunday is my favorite day."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Could you help me carry these boxes?",
+       "options": [
+        "These boxes are brown.",
+        "No, I'm not hungry.",
+        "I carried them yesterday.",
+        "Sure, where do they go?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "What time does the bus leave?",
+       "options": [
+        "Yes, it does.",
+        "I left the bus.",
+        "In about ten minutes.",
+        "It's a blue bus."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Did you finish the reading for class?",
+       "options": [
+        "Reading is a class.",
+        "The class is in Room 20.",
+        "I'll finish it last week.",
+        "Almost. I have one chapter left."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you like coffee or tea?",
+       "options": [
+        "Yes, I would.",
+        "The coffee shop is closed.",
+        "Tea, please.",
+        "I liked it."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Why weren't you at the study group last night?",
+       "options": [
+        "I'll be there last night.",
+        "I had to work late at the café.",
+        "We studied the group.",
+        "Study groups are really helpful."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Do you know if the professor posted our grades yet?",
+       "options": [
+        "I checked this morning, and they're not up yet.",
+        "My grade is a junior.",
+        "I posted my essay online.",
+        "Yes, I know the professor."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Should I bring anything to the potluck on Friday?",
+       "options": [
+        "Yes, it's on Friday.",
+        "Friday was a lot of fun.",
+        "I brought a pot to class.",
+        "Maybe a salad or some drinks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "The printer on the third floor is out of paper again.",
+       "options": [
+        "Let's try the one in the lobby, then.",
+        "The third floor is quiet.",
+        "Paper is made from trees.",
+        "I printed it again."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your interview at the bank?",
+       "options": [
+        "It went well, I think. They'll call me next week.",
+        "I need to deposit a check.",
+        "I'll interview them yesterday.",
+        "The bank is on the corner."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand with this spreadsheet.",
+       "options": [
+        "Sure, what are you stuck on?",
+        "The sheets are in the closet.",
+        "My hands are cold too.",
+        "I used a spreadsheet last year."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You haven't seen my blue umbrella anywhere, have you?",
+       "options": [
+        "I'll see it yesterday.",
+        "Blue is my favorite color too.",
+        "I think you left it by the front door.",
+        "Yes, I have an umbrella."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Don't you think the lab report deadline is a bit tight?",
+       "options": [
+        "The lab coat is too tight.",
+        "Yes, the deadline was a report.",
+        "I'll report it to the lab.",
+        "Tell me about it. I've barely started."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'm thinking of skipping the review session tomorrow.",
+       "options": [
+        "I wouldn't. The professor usually hints at what's on the exam.",
+        "She reviewed the movie last week.",
+        "I'm thinking about it too much.",
+        "Tomorrow is Thursday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Mind if I take this seat?",
+       "options": [
+        "The seats were sold out yesterday.",
+        "Yes, I'll take a seat later.",
+        "Go ahead. Nobody's sitting there.",
+        "My mind is on the test."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Adding a course after the deadline",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, how can I help you?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Hi. I want to add a course, but the online system won't let me. It says the add deadline has passed."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Right, that deadline was last Friday. Which course is it?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Introduction to Geology. My advisor told me I need one more lab science to graduate on time, and I only found out yesterday."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I see. After the deadline, you need a late-add form signed by the instructor. If she agrees, bring the form back here by this Friday. That's the final cutoff for late adds."
+     },
+     {
+      "speaker": "Man",
+      "text": "Okay. Is there a fee for adding late?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "There's a twenty-five-dollar late fee, but we waive it if your advisor writes a short note explaining the situation."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great, I'll ask her today. Do you know if the class still has space?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Let me check. It's full, but the instructor can still let you in. Some instructors allow one or two extra students."
+     },
+     {
+      "speaker": "Man",
+      "text": "Hmm. And what if she says no?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Then you could look at Introduction to Astronomy. It also counts as a lab science, and it has open seats."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's good to know. I'll talk to the geology professor first, though. Her class fits my schedule better."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the office?",
+       "options": [
+        "He wants to change his advisor",
+        "He wants to drop a class",
+        "He needs to pay a parking fine",
+        "He cannot add a course online"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man need in order to add the course?",
+       "options": [
+        "A new student ID card",
+        "A letter from his parents",
+        "A form signed by the instructor",
+        "Permission from the dean"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which course does the woman suggest as another option?",
+       "options": [
+        "Advanced Geology",
+        "Introduction to Astronomy",
+        "Introduction to Biology",
+        "General Chemistry"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the man want to take the geology course?",
+       "options": [
+        "His advisor teaches the course",
+        "He has always been interested in rocks",
+        "It is easier than the other science courses",
+        "He needs one more lab science to graduate on time"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How can the man avoid paying the late fee?",
+       "options": [
+        "By getting a note from his advisor",
+        "By paying online instead of in person",
+        "By turning in the form before Friday",
+        "By choosing a course with open seats"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man prefer the geology course to the astronomy course?",
+       "options": [
+        "It still has open seats",
+        "It fits his schedule better",
+        "His advisor recommended it",
+        "Only geology counts as a lab science"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the woman imply when she says the class is full but the instructor can still let him in?",
+       "options": [
+        "The man should choose a different course",
+        "The man will have to pay an extra fee",
+        "The man still has a chance of getting into the course",
+        "The man must wait until another student drops"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the man's situation?",
+       "options": [
+        "He has taken Introduction to Astronomy before",
+        "His advisor refused to help him",
+        "He learned about the requirement only after the add deadline",
+        "He has already failed a lab science course"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Suppose the geology professor signs the form next Monday. What problem will the man most likely face?",
+       "options": [
+        "His advisor's note will no longer be accepted",
+        "He will have to pay a fee of twenty-five dollars",
+        "It will be too late to add the course",
+        "The class will no longer have a lab"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "How plants spread their seeds",
+    "text": "Today I want to talk about a problem that every plant faces: how to move its seeds away from itself. That may sound strange. Why not just let the seeds fall to the ground nearby? Well, a seed that lands right under its parent has to compete with that parent for light, water, and nutrients, and it usually loses. So plants have evolved several ways to send their seeds farther away.\n\nThe first method is wind. Think of a dandelion. Each seed is attached to a tiny, fluffy structure that works like a parachute, so even a light breeze can carry it a long distance. Maple trees use a different design. Their seeds have a flat wing, and they spin like little helicopter blades as they fall. The spinning slows them down, which gives the wind more time to push them sideways.\n\nA second method is to use animals. Many plants surround their seeds with sweet fruit. A bird eats the fruit, flies off, and later drops the seeds somewhere else, often along with a bit of natural fertilizer. Other seeds, like burrs, have tiny hooks that catch on an animal's fur, so they get carried along without the animal even noticing.\n\nFinally, some plants do the job themselves. Certain plants, such as witch hazel, have seed pods that dry out and then suddenly burst open, throwing the seeds several meters away.\n\nSo, the next time you see a dandelion blowing in the wind or a burr stuck to your sock, remember that these are different solutions to the same basic problem."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "Ways plants move their seeds away from the parent plant",
+        "How seeds grow into adult plants",
+        "How birds find fruit to eat",
+        "Why dandelions spread so quickly in gardens"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why is it a problem for a seed to land under its parent?",
+       "options": [
+        "Animals are more likely to eat it there",
+        "The soil under a plant is usually too dry",
+        "It must compete with the parent for light, water, and nutrients",
+        "The wind will blow it away"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How do dandelion seeds travel?",
+       "options": [
+        "They catch on the fur of animals",
+        "Their pods burst open and throw them",
+        "Birds eat them and drop them later",
+        "The wind carries them on parachute-like structures"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How do burrs travel to new places?",
+       "options": [
+        "Their hooks catch on animals' fur",
+        "They float down rivers",
+        "They spin like helicopter blades",
+        "They are hidden inside sweet fruit"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor ask, \"Why not just let the seeds fall to the ground nearby?\"",
+       "options": [
+        "To check whether students did the reading",
+        "To introduce the reason plants spread their seeds",
+        "To disagree with a common scientific theory",
+        "To suggest that most seeds do fall nearby"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How are maple seeds different from dandelion seeds?",
+       "options": [
+        "They have a flat wing that makes them spin",
+        "They are heavier and fall straight down",
+        "They float on water to reach new places",
+        "They are carried by birds instead of wind"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, what extra benefit can a seed get from being eaten by a bird?",
+       "options": [
+        "It stays warm while inside the bird",
+        "It may be dropped along with natural fertilizer",
+        "It grows hooks that protect it",
+        "It is carried to a place with more sunlight"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What do the plants described in the last method have in common?",
+       "options": [
+        "Their seeds have wings for flying",
+        "Their dry seed pods burst open and throw the seeds",
+        "Their fruit attracts many different animals",
+        "Their seeds are carried by insects"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "How does the professor organize the information in the lecture?",
+       "options": [
+        "By comparing two competing theories",
+        "By describing events in the order they happened",
+        "By describing a problem and then several solutions to it",
+        "By reporting the results of a series of experiments"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about seeds with hooks, compared with seeds inside fruit?",
+       "options": [
+        "They spread without offering the animal any food",
+        "They are carried only by birds",
+        "They travel farther than seeds carried by wind",
+        "They usually harm the animals that carry them"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the professor mention that maple seeds spin as they fall?",
+       "options": [
+        "To compare maple seeds with burrs",
+        "To show that maple seeds are heavier than dandelion seeds",
+        "To show that spinning protects the seed from animals",
+        "To explain how the spinning lets the wind carry them farther"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor mean by saying these are \"different solutions to the same basic problem\"?",
+       "options": [
+        "Each method helps seeds avoid competing with their parent",
+        "Dandelions and burrs are closely related plants",
+        "Scientists still disagree about how seeds spread",
+        "Most seeds fail to grow no matter how they travel"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you put the keys to the car?",
+       "answer": "I think I left them in your jacket pocket",
+       "distractor": "leave"
+      },
+      {
+       "context": "What are you doing this weekend?",
+       "answer": "I'm going to visit my grandparents in the countryside",
+       "distractor": "went"
+      },
+      {
+       "context": "How was the movie last night?",
+       "answer": "It was much longer than I expected",
+       "distractor": "long"
+      },
+      {
+       "context": "Did you understand today's math homework?",
+       "answer": "Not really I got stuck on the last two problems",
+       "distractor": "stick"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why did you change your major?",
+       "answer": "I found out I enjoy my literature classes much more",
+       "distractor": "enjoys"
+      },
+      {
+       "context": "Did the professor accept your late paper?",
+       "answer": "She did but she lowered my grade a little",
+       "distractor": "lowest"
+      },
+      {
+       "context": "Where can I find the application form?",
+       "answer": "You can download it from the department's website",
+       "distractor": "downloaded"
+      },
+      {
+       "context": "Have you decided where to live next year?",
+       "answer": "I'm hoping to share an apartment with two classmates",
+       "distractor": "sharing"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "What did your advisor say about your schedule?",
+       "answer": "She wondered whether I could handle five classes at once",
+       "distractor": "handled"
+      },
+      {
+       "context": "Why is the lab closed today?",
+       "answer": "The equipment that broke last week hasn't been repaired yet",
+       "distractor": "repairing"
+      },
+      {
+       "context": "Did you get the scholarship?",
+       "answer": "I won't know until the committee announces its decision",
+       "distractor": "announcing"
+      },
+      {
+       "context": "Why did you choose this university?",
+       "answer": "I was told that its engineering program is among the best",
+       "distractor": "telling"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You signed up for an eight-week pottery class at your local community center. The class was supposed to meet on Wednesday evenings, but you just received a message saying that it will now meet on Thursday evenings. You work a part-time job on Thursday evenings. Write an email to the class instructor.",
+    "recipient": "Ms. Alvarez, the pottery instructor",
+    "points": [
+     "Explain why you can no longer attend the class at the new time",
+     "Ask whether another section or option might work for you",
+     "Ask what will happen to the fee you have already paid"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Renting skis at a ski shop",
+    "sentences": [
+     "Welcome to the ski rental shop.",
+     "Have you rented skis from us before?",
+     "First, please fill out this form with your height and weight.",
+     "We use that information to adjust the bindings so they fit you safely.",
+     "Your rental includes skis, boots, and poles, but helmets cost an extra ten dollars.",
+     "Please return all of your equipment by four thirty, because the shop closes early on weekdays in winter."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Music in daily life",
+    "questions": [
+     "What kind of music do you usually listen to, and when do you listen to it?",
+     "Tell me about a time when music helped you relax or focus on something important. What happened?",
+     "Some people think all schools should require students to learn a musical instrument. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
