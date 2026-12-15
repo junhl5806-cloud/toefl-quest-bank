@@ -1,0 +1,918 @@
+{
+ "id": "2026-12-15",
+ "date": "2026-12-15",
+ "version": 1,
+ "createdAt": "2026-12-15T09:55:30Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-15T09:55:30Z",
+  "mismatches": 1,
+  "fixed": [
+   "R0 5.5: blank 'oppo____' fit opposing/opposite; moved blank to 'bulges'",
+   "R0 3.5: same opposite/opposing ambiguity; moved blank to 'side'",
+   "W0 3.5 i0: second word order possible; replaced with grandparents-in-small-town item",
+   "W0 3.5 i2: nouns swappable (coffee shop/theater); replaced with cafeteria pizza item",
+   "W0 5.5 i2: movable 'during rush hour', then cost/costs distractor issue (round 2); replaced with repair-shop item",
+   "R2 4.5 q vocab: distractor 'narrow' too close to 'tight'; changed to 'comfortable'",
+   "Options reshuffled (R2 3.5 had all keys at same index)"
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How the Moon causes ocean tides"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "The ocean rises and falls about twice a day, and these changes are called tides. Tides are {cau|sed} {mai|nly} by the Moon. The Moon's gravity {pu|lls} on the {wa|ter} of the {oc|ean}. The water on the side of Earth {clo|sest} to the Moon is pulled {tow|ard} it, so it {fo|rms} a bulge. Another bulge forms on the opposite {si|de}. As Earth turns, a place {pas|ses} through both bulges each day. That is why many coasts have two high tides and two low tides daily."
+    },
+    "4.5": {
+     "paragraph": "Along most coastlines, the sea rises and falls in a regular pattern known as the tides. This motion {res|ults} {prim|arily} from the Moon's gravitational {pu|ll}, which is {stro|ngest} on the side of Earth that {fa|ces} the Moon. There, the ocean {bul|ges} outward. A second bulge {deve|lops} on the far side, {wh|ere} the Moon's pull is {wea|kest}. As Earth {rot|ates}, each location passes through both bulges, which is why many places experience two high tides in a period slightly longer than one day."
+    },
+    "5.5": {
+     "paragraph": "Tides, the periodic rise and fall of sea level, are governed largely by the gravitational interaction between Earth and the Moon. Because gravitational {fo|rce} {dimin|ishes} with {dist|ance}, the Moon {attr|acts} the near side of Earth more {stro|ngly} than its center, and its center more strongly than the far side. This {diffe|rence} {stre|tches} the oceans into two opposing {bul|ges}. The Sun {exe|rts} a similar but weaker {infl|uence}; when the Sun and Moon align, their effects combine to produce especially large spring tides."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Hannah Ortiz, Volunteer Coordinator, Eastside Food Bank\nTo: Weekend Volunteers\nSubject: Extra sorting shifts for the holiday food drive\n\nHi everyone,\n\nThank you for helping with our holiday food drive! Donations have been arriving faster than we expected, so we are adding extra sorting shifts on Saturday, December 19, and Sunday, December 20. Each shift runs either from 9:00 a.m. to 12:00 p.m. or from 1:00 to 4:00 p.m.\n\nPlease sign up through the volunteer portal by Thursday so we can plan snacks and supplies. Wear closed-toe shoes, since you will be lifting and moving heavy boxes. Volunteers under 16 must come with an adult.\n\nIf our parking lot is full, you may park at the church across the street. Thank you for making this season brighter for so many families!\n\nHannah"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why did Hannah write this email?",
+       "options": [
+        "To thank donors for giving money to the food bank",
+        "To ask volunteers to sign up for extra sorting shifts",
+        "To announce that the food drive has ended",
+        "To ask volunteers to bring snacks to the food bank"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How long is each sorting shift?",
+       "options": [
+        "Three hours",
+        "Six hours",
+        "Four hours",
+        "Two hours"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What should volunteers wear?",
+       "options": [
+        "Food bank T-shirts",
+        "Closed-toe shoes",
+        "Work gloves",
+        "Warm winter coats"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why is the food bank adding more shifts?",
+       "options": [
+        "It is receiving more donations than it expected.",
+        "The food bank is moving to a new building.",
+        "Families have asked for longer opening hours.",
+        "Many regular volunteers are away for the holidays."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does Hannah ask volunteers to sign up by Thursday?",
+       "options": [
+        "So the food bank can order closed-toe shoes",
+        "So the food bank can plan snacks and supplies",
+        "So volunteers can bring an adult with them",
+        "So volunteers can choose where to park"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about a 14-year-old who wants to help sort food?",
+       "options": [
+        "The teenager must be accompanied by an adult.",
+        "The teenager must sign up after Thursday.",
+        "The teenager may only work the morning shift.",
+        "The teenager is not allowed to volunteer."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A volunteer arrives for a shift and finds no open spaces in the food bank's lot. According to the email, what should the volunteer do?",
+       "options": [
+        "Park at the church across the street",
+        "Call Hannah to ask about other parking",
+        "Wait until a space opens in the lot",
+        "Go home and sign up for a later shift"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does Hannah mention lifting and moving heavy boxes?",
+       "options": [
+        "To explain why shifts last only a few hours",
+        "To explain why volunteers need closed-toe shoes",
+        "To warn volunteers that the work is too difficult for most people",
+        "To ask volunteers to bring their own boxes"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about this year's holiday food drive?",
+       "options": [
+        "It will continue every weekend until spring.",
+        "It has not collected enough food for local families.",
+        "It has been more successful than the organizers predicted.",
+        "It is being run for the first time this year."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Railroads and the Invention of Standard Time",
+    "text": "Until the late 1800s, most American towns kept their own local time. Clocks were set by the position of the Sun, so noon arrived when the Sun was highest in the sky. Because the Sun appears to move westward, noon in one city came a few minutes earlier than noon in a city to its west. For people who rarely traveled far, these small differences caused no real problems.\n\nThe spread of railroads changed this situation. Trains connected distant cities on tight schedules, and each railroad company chose its own time standard, often the local time of the city where it had its headquarters. By the 1870s, dozens of different railroad times were in use across the United States. A single station might post several clocks showing different times, and travelers who needed to change trains frequently became confused. Such inconsistency made schedules hard to follow and increased the risk of accidents on shared tracks.\n\nTo solve the problem, the railroads acted on their own. On November 18, 1883, they adopted a system of four standard time zones across the country, each one hour apart. Many towns quickly followed the railroads' lead, although some resisted for years. The federal government did not make standard time official until 1918, which shows how private industry, rather than law, first reshaped the way Americans measured the day."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why trains became faster during the 1800s",
+        "How the federal government built the first railroads",
+        "How clocks were invented and improved over time",
+        "How the needs of railroads led to standard time zones"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, how did towns set their clocks before standard time?",
+       "options": [
+        "By the schedules of the railroads",
+        "By the time in the nation's capital",
+        "By the position of the Sun",
+        "By a time signal from the government"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, how did a railroad company often choose its time?",
+       "options": [
+        "It used the time of the largest city on its route.",
+        "It changed its time at every station along the route.",
+        "It asked the federal government to choose a time.",
+        "It used the local time of the city where it had its headquarters."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "When did the railroads adopt standard time zones?",
+       "options": [
+        "In 1883",
+        "In 1918",
+        "In the early 1800s",
+        "In the 1870s"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"rarely\" in the passage is closest in meaning to",
+       "options": [
+        "never",
+        "usually",
+        "not often",
+        "happily"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that noon in one city came earlier than noon in a city to its west?",
+       "options": [
+        "To explain why local times differed from place to place",
+        "To describe how trains traveled from east to west",
+        "To show that western cities had more accurate clocks",
+        "To argue that people in the West woke up later"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what problem did train travelers face?",
+       "options": [
+        "Railroad companies refused to publish their schedules.",
+        "Clocks in the same station could show different times.",
+        "Tickets cost more for trips that crossed several towns.",
+        "Trains rarely stopped at stations in small towns."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, which of the following is true of the new time zones?",
+       "options": [
+        "Each zone followed the local time of a large city.",
+        "Each zone was one hour apart from the next.",
+        "There were dozens of zones across the country.",
+        "The zones were created by the federal government."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the federal government from paragraph 3?",
+       "options": [
+        "It made standard time official only after many people were already using it.",
+        "It created standard time to reduce railroad accidents.",
+        "It strongly opposed the railroads' time zones in 1883.",
+        "It required all towns to adopt standard time immediately."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"tight\" in the passage is closest in meaning to",
+       "options": [
+        "secure",
+        "strict",
+        "comfortable",
+        "expensive"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author state that \"for people who rarely traveled far, these small differences caused no real problems\"?",
+       "options": [
+        "To show that local time was more accurate than standard time",
+        "To explain why towns refused to build railroad stations",
+        "To argue that most Americans did not care about accurate time",
+        "To suggest that local time became a serious problem only when long-distance travel increased"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2? \"A single station might post several clocks showing different times, and travelers who needed to change trains frequently became confused.\"",
+       "options": [
+        "Travelers were confused because they rarely needed to change trains.",
+        "Because one station could display several different times, travelers changing trains were often confused.",
+        "Travelers often changed trains because stations had too many clocks.",
+        "Stations posted several clocks so that travelers could change trains more easily."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about some towns?",
+       "options": [
+        "They adopted standard time before the railroads did.",
+        "They were not served by any railroad.",
+        "They continued to use local time for some time after 1883.",
+        "They created additional time zones of their own."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the author, what does the history of standard time show?",
+       "options": [
+        "Laws are usually the fastest way to change people's habits.",
+        "Local time was abandoned because it was difficult to calculate.",
+        "A private industry changed how time was measured before the law did.",
+        "The federal government controlled the railroads in the 1800s."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"inconsistency\" in the passage is closest in meaning to",
+       "options": [
+        "lack of uniformity",
+        "poor quality",
+        "slow speed",
+        "high cost"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I closed the book last night.",
+        "Yes, I'll know it tomorrow.",
+        "I think it's open until midnight.",
+        "The library has a lot of books."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "I liked the class a lot last year.",
+        "I got lunch there tomorrow.",
+        "Lunch is my favorite meal of the day.",
+        "Sure, I'm free after twelve."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "I'll buy it next week.",
+        "It's big enough for my laptop.",
+        "At the campus bookstore. It was on sale.",
+        "My back hurts a little today."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I took the bus this morning.",
+        "No, go ahead and sit down.",
+        "The seats in this room are new.",
+        "Yes, I'm taking five classes."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your chemistry exam?",
+       "options": [
+        "Chemistry is a kind of science.",
+        "I'll be in chemistry class.",
+        "The exam room is upstairs.",
+        "Better than I expected, actually."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Have you finished the reading for Thursday's seminar?",
+       "options": [
+        "The seminar room was finished last year.",
+        "Almost. I just have the last chapter left.",
+        "Thursday comes after Wednesday.",
+        "I read it next week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Can you remind me where we're meeting for the group project?",
+       "options": [
+        "In the study room on the second floor of the library.",
+        "We met them last semester.",
+        "The project is worth twenty percent.",
+        "I'll remind you of your project grade."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I can't believe the printer is broken again.",
+       "options": [
+        "Let's try the one in the computer lab.",
+        "The printer was new in 2010.",
+        "It broke me again.",
+        "I believe you printed it."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Do you mind if I open the window?",
+       "options": [
+        "My mind is open to new ideas.",
+        "Windows are expensive to replace.",
+        "I'd mind the window if I could.",
+        "Not at all. It's pretty warm in here."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Weren't you supposed to work at the café today?",
+       "options": [
+        "Yes, I prefer tea to coffee.",
+        "I switched shifts with a coworker.",
+        "The café is supposed to be good.",
+        "I'll be working there yesterday."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand moving these boxes.",
+       "options": [
+        "Moving is expensive these days.",
+        "My hands are cold today.",
+        "Sure. Where do you want them?",
+        "I used those boxes last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You wouldn't happen to have a charger I could borrow, would you?",
+       "options": [
+        "It would happen tomorrow.",
+        "I borrowed a book from the library.",
+        "I think there's one in my bag. Let me check.",
+        "Chargers are sold at the bookstore."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "The professor's lecture went way over my head today.",
+       "options": [
+        "Same here. Maybe we should go to her office hours.",
+        "Her head was covered by a hat.",
+        "Yes, the ceiling in that room is very high.",
+        "She'll lecture again at noon tomorrow."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm on the fence about signing up for the spring trip.",
+       "options": [
+        "I signed my name on the form.",
+        "The fence around the field is new.",
+        "The trip went really well.",
+        "What's holding you back?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Mind grabbing me a coffee while you're out?",
+       "options": [
+        "I don't mind coffee being hot.",
+        "No problem. How do you take it?",
+        "My mind is on my exams.",
+        "I was out yesterday."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Planning to study abroad",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi. I'm thinking about studying abroad next fall, but I'm not sure where to start."
+     },
+     {
+      "speaker": "Man",
+      "text": "Well, you're in the right place. Do you have a particular country in mind?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'd love to go to Spain. I've taken two years of Spanish, so I think I could handle classes there."
+     },
+     {
+      "speaker": "Man",
+      "text": "That helps a lot. Our partner university in Spain requires at least two years of language study, so you qualify. The application deadline is February first."
+     },
+     {
+      "speaker": "Woman",
+      "text": "February? That's sooner than I thought. What do I need to submit?"
+     },
+     {
+      "speaker": "Man",
+      "text": "An application form, a short essay about your goals, and one recommendation letter from a professor. I'd ask your professor soon, since professors get a lot of requests in January."
+     },
+     {
+      "speaker": "Woman",
+      "text": "OK. I'm also worried about money. Will studying abroad cost a lot more than staying here?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Not necessarily. Through our exchange program, you pay the same tuition you pay here. You'd mainly need to budget for the flight and your living expenses."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's a relief. And will my credits transfer?"
+     },
+     {
+      "speaker": "Man",
+      "text": "They will, but meet with your academic advisor first to choose courses that count toward your major."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'll schedule that this week. Thanks so much!"
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To pay her tuition for next fall",
+        "To change her major",
+        "To get information about studying abroad",
+        "To ask for help with her Spanish homework"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When is the application deadline?",
+       "options": [
+        "At the end of this week",
+        "Next fall",
+        "In January",
+        "February first"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must the woman include with her application?",
+       "options": [
+        "A letter from her academic advisor",
+        "A test score in Spanish",
+        "A copy of her plane ticket",
+        "A recommendation letter from a professor"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the woman qualify for the program in Spain?",
+       "options": [
+        "She has already visited Spain.",
+        "She has a professor in Spain.",
+        "She has excellent grades in her major.",
+        "She has studied Spanish for two years."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the man suggest asking a professor for a letter soon?",
+       "options": [
+        "The letter must be written in Spanish.",
+        "Professors receive many requests in January.",
+        "The deadline for letters is earlier than the application deadline.",
+        "Professors are away during the spring."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will the woman probably do next?",
+       "options": [
+        "Write a letter to the partner university",
+        "Sign up for another Spanish class",
+        "Make an appointment with her academic advisor",
+        "Buy a plane ticket to Spain"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman say this: \"February? That's sooner than I thought.\"",
+       "options": [
+        "She wants to apply for a different semester.",
+        "She realizes she has less time to prepare than she expected.",
+        "She thinks the man has made a mistake about the date.",
+        "She is happy that she will hear back quickly."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the man imply about the cost of the exchange program?",
+       "options": [
+        "It is too expensive for most students.",
+        "It is cheaper than studying at home in every way.",
+        "It may not cost much more than studying at home.",
+        "It does not include tuition."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the man suggest about choosing courses abroad?",
+       "options": [
+        "The partner university will choose the courses for her.",
+        "Credits from abroad usually do not transfer.",
+        "The woman should take only Spanish language courses.",
+        "The woman should choose them with her advisor so they count toward her major."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Extra study space for finals week",
+    "speaker": "Student Union staff member",
+    "text": "Good afternoon, everyone. This is a quick announcement from the Student Union. Since final exams begin next Monday, we're opening extra study space for the whole week. The ballroom on the second floor will be open from 7 a.m. to 2 a.m., with long tables, power outlets, and free coffee in the evenings. Please keep in mind that the ballroom is for quiet study only. If you'd like to work with a group, you can reserve one of the meeting rooms on the third floor through the Student Union website. Each group can book a room for up to two hours a day. Finally, our food court will stay open until midnight instead of closing at nine. Good luck on your exams!"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the announcement?",
+       "options": [
+        "To tell students about extra study space during finals",
+        "To invite students to a party in the ballroom",
+        "To explain new rules for the food court",
+        "To announce the dates of final exams"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Where can groups of students work together?",
+       "options": [
+        "In the ballroom on the second floor",
+        "In the library",
+        "In meeting rooms on the third floor",
+        "In the food court"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will be free in the ballroom in the evenings?",
+       "options": [
+        "Printing",
+        "Coffee",
+        "Laptops",
+        "Snacks"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why is the Student Union opening extra study space?",
+       "options": [
+        "Students asked for a new food court.",
+        "The library is closed for repairs.",
+        "Final exams start next week.",
+        "The ballroom was recently renovated."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How can a group get a meeting room?",
+       "options": [
+        "By asking a staff member in the ballroom",
+        "By calling the food court",
+        "By arriving at 7 a.m.",
+        "By reserving it on the Student Union website"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What change is being made to the food court?",
+       "options": [
+        "It will close later than usual.",
+        "It will serve free food.",
+        "It will move to the third floor.",
+        "It will open earlier than usual."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about a group that wants a meeting room for three hours on the same day?",
+       "options": [
+        "It cannot book a room for that long.",
+        "It must pay an extra fee.",
+        "It must book the room before 7 a.m.",
+        "It must reserve the ballroom instead."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the speaker say the ballroom is for quiet study only?",
+       "options": [
+        "To explain why coffee is served only in the evenings",
+        "To indicate that students who want to talk should use another space",
+        "To suggest that the ballroom is too small for groups",
+        "To warn students that the ballroom will close early"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the speaker imply about the food court?",
+       "options": [
+        "It will be closed during finals week.",
+        "It normally opens at 7 a.m.",
+        "It is usually open all night.",
+        "It normally closes at nine."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What did you do last weekend?",
+       "answer": "i visited my grandparents who live in a small town",
+       "distractor": "lives"
+      },
+      {
+       "context": "Why are you leaving so early?",
+       "answer": "i need to catch the bus that leaves at noon",
+       "distractor": "leaving"
+      },
+      {
+       "context": "Why are you in such a good mood today?",
+       "answer": "the cafeteria started selling my favorite kind of pizza",
+       "distractor": "sold"
+      },
+      {
+       "context": "Did you like the book I lent you?",
+       "answer": "yes it was the most exciting story i've ever read",
+       "distractor": "more"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Have you decided which classes to take next semester?",
+       "answer": "not yet but i'm leaning toward an art history course",
+       "distractor": "leaned"
+      },
+      {
+       "context": "Why didn't Jordan come to the meeting?",
+       "answer": "he said that his car broke down on the highway",
+       "distractor": "breaks"
+      },
+      {
+       "context": "Is the new gym worth joining?",
+       "answer": "the equipment is much better than what the old one had",
+       "distractor": "best"
+      },
+      {
+       "context": "Could you tell me where the registrar's office is?",
+       "answer": "it's on the first floor of the administration building",
+       "distractor": "floors"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "What did the professor say about the final paper?",
+       "answer": "she wants us to submit a draft before winter break",
+       "distractor": "submitting"
+      },
+      {
+       "context": "How did the interview go?",
+       "answer": "i'm not sure whether they were impressed by my answers",
+       "distractor": "impressive"
+      },
+      {
+       "context": "Why are you taking the train instead of driving?",
+       "answer": "my car has been in the repair shop since monday",
+       "distractor": "fixed"
+      },
+      {
+       "context": "Did you ever hear back about the internship?",
+       "answer": "they offered me the position and i start in january",
+       "distractor": "offering"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Lindqvist",
+    "course": "Education Policy",
+    "question": "Some universities require every student to complete a certain number of community service hours before graduating. Supporters say this teaches responsibility and connects students with their communities. Others argue that service should be voluntary and that students' time is better spent on their studies or on paid work. Should universities make community service a graduation requirement, and why?",
+    "posts": [
+     {
+      "name": "Daniel",
+      "text": "I support the requirement. Many students would never discover volunteering on their own, but once they try it, they often keep going. When I tutored children at a public library for my high school's service program, I realized I wanted to become a teacher. A requirement simply opens a door that some people would never open themselves."
+     },
+     {
+      "name": "Aisha",
+      "text": "I disagree with making it mandatory. Many students already work part-time to pay for school, and required hours would put even more pressure on them. Also, when people are forced to volunteer, they may just do the minimum and not really care about the work. Service means more when people choose it freely."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Checking in at a dentist's office",
+    "sentences": [
+     "Please have a seat over there.",
+     "The dentist is running about ten minutes late.",
+     "Could you fill out this short form about your health history?",
+     "We'll also need to see your insurance card and a photo ID, please.",
+     "If you'd like to schedule your next cleaning, I can do that after your visit.",
+     "We send a text reminder two days before each appointment, so please keep your phone number updated."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Food and cooking",
+    "questions": [
+     "Tell me about a meal you enjoy making or eating. What is it, and why do you like it?",
+     "Do you prefer cooking at home or eating at restaurants? Why?",
+     "Some people believe restaurants should be required to show calorie information on their menus, while others think this is unnecessary. What is your opinion, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
