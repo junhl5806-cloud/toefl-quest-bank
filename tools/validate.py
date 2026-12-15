@@ -51,11 +51,47 @@ def check_words(wd):
             seen.add(x["w"].lower())
             if not re.search(r"\b" + re.escape(x["w"].split()[0][:4]), x["ex"], re.I): err(w, "example sentence should use the word")
 
+STOP = set("because between through another however although during before after should would could people students student which there their about these those other often while where whether".split())
+def content_words(t): return set(w for w in re.findall(r"[a-z]+", t.lower()) if len(w) >= 6 and w not in STOP)
+
+def check_topics(s):
+    """Every task needs its own topic: two texts sharing many content words are flagged (Jaccard > 0.15)."""
+    texts = {}
+    for t in s.get("tasks") or []:
+        d = {**(t.get("shared") or {}), **((t.get("byLevel") or {}).get("4.5") or {})}
+        if t.get("kind") == "ctw": texts[t["key"]] = re.sub(r"\{([^|}]+)\|([^}]+)\}", r"\1\2", d.get("paragraph", ""))
+        elif t.get("kind") == "conversation": texts[t["key"]] = " ".join(l.get("text", "") for l in d.get("lines", []))
+        elif d.get("text"): texts[t["key"]] = d["text"]
+    keys = list(texts)
+    for i in range(len(keys)):
+        for j in range(i + 1, len(keys)):
+            a, b = content_words(texts[keys[i]]), content_words(texts[keys[j]])
+            if a and b and len(a & b) / len(a | b) > 0.15:
+                err(f"{keys[i]}+{keys[j]}", "same topic in two tasks (shared words: " + ", ".join(sorted(a & b)[:8]) + "); give each task its own topic")
+
+PRON = {"woman": re.compile(r"\b(she|her|hers|herself)\b", re.I), "man": re.compile(r"\b(he|him|his|himself)\b", re.I)}
+def check_speakers(where, kind, d, date):
+    if kind == "conversation":
+        sp = {str(l.get("speaker")) for l in d.get("lines", [])}
+        if sp != {"Woman", "Man"}: err(where, 'conversation speakers must be exactly "Woman" and "Man"')
+    if kind in ("talk", "announcement"):
+        g = d.get("gender")
+        if g is None and date >= "2026-12-16": err(where, 'needs "gender": "woman" or "man" for the speaker (sets the voice)')
+        elif g is not None and g not in ("woman", "man"): err(where, 'gender must be "woman" or "man"')
+        elif g:
+            wrong = PRON["man" if g == "woman" else "woman"]
+            for i, q in enumerate(d.get("questions") or []):
+                o = q.get("options") or []; a = q.get("answer")
+                txt = str(q.get("q", "")) + " " + (str(o[a]) if isinstance(a, int) and 0 <= a < len(o) else "")
+                if re.search(r"\b(professor|speaker|lecturer)\b", txt, re.I) and wrong.search(txt):
+                    err(f"{where}.q{i}", f"pronoun does not match the speaker's gender ({g})")
+
 def validate(s):
     for k in ("id", "date", "levels", "tasks"):
         if k not in s: err("set", f"missing {k}")
     if s.get("levels") != LEVELS: err("set", f"levels must be {LEVELS}")
     if "words" in s: check_words(s["words"])
+    check_topics(s)
     tasks = s.get("tasks") or []
     if [t.get("key") for t in tasks] != [k for k, _, _ in TEMPLATE]:
         err("set", "tasks must be in order " + ",".join(k for k, _, _ in TEMPLATE)); return
@@ -67,6 +103,7 @@ def validate(s):
             if lv not in bl: err(key, f"byLevel missing {lv}")
         for lv in LEVELS:
             d = {**sh, **(bl.get(lv) or {})}; w = f"{key}[{lv}]"
+            check_speakers(w, kind, d, str(s.get("date", "")))
             if kind == "ctw":
                 p = d.get("paragraph", "")
                 blanks = re.findall(r"\{([^|}]+)\|([^}]+)\}", p)
