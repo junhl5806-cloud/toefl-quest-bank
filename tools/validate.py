@@ -36,10 +36,26 @@ def check_mcq(where, qs, n, text=None):
         if m and text is not None and not re.search(r"\b" + re.escape(m.group(1)) + r"\b", text, re.I):
             err(w, f'vocab word "{m.group(1)}" not found in passage')
 
+def check_words(wd):
+    """Optional daily warm-up words: {"3.5":[6],"4.5":[6],"5.5":[6]} each {w,pos,ko,ex}."""
+    if not isinstance(wd, dict): err("words", "must be an object keyed by level"); return
+    for lv in LEVELS:
+        ws = wd.get(lv)
+        if not isinstance(ws, list) or len(ws) != 6: err(f"words[{lv}]", "needs exactly 6 words"); continue
+        seen = set()
+        for i, x in enumerate(ws):
+            w = f"words[{lv}].{i}"
+            if not isinstance(x, dict) or not all(str(x.get(k, "")).strip() for k in ("w", "pos", "ko", "ex")): err(w, "needs w, pos, ko, ex"); continue
+            if not re.fullmatch(r"[A-Za-z][A-Za-z' -]*", x["w"]): err(w, "w must be an English word or phrase")
+            if x["w"].lower() in seen: err(w, "duplicate word")
+            seen.add(x["w"].lower())
+            if not re.search(r"\b" + re.escape(x["w"].split()[0][:4]), x["ex"], re.I): err(w, "example sentence should use the word")
+
 def validate(s):
     for k in ("id", "date", "levels", "tasks"):
         if k not in s: err("set", f"missing {k}")
     if s.get("levels") != LEVELS: err("set", f"levels must be {LEVELS}")
+    if "words" in s: check_words(s["words"])
     tasks = s.get("tasks") or []
     if [t.get("key") for t in tasks] != [k for k, _, _ in TEMPLATE]:
         err("set", "tasks must be in order " + ",".join(k for k, _, _ in TEMPLATE)); return
