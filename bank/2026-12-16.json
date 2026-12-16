@@ -1,0 +1,1060 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "version": 1,
+ "createdAt": "2026-12-16T09:54:30Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-16T09:55:56Z",
+  "mismatches": 3,
+  "fixed": [
+   "All MCQ/choose/ctw keys matched the blind solve",
+   "W0 4.5 i3: distractor 'can' also fit (asked if I can); changed to 'worked'",
+   "W0 5.5 i2: design/engineering swappable; replaced with career-in-designing-buildings item",
+   "W0 5.5 i3: 'Not until residents raised concerns' gave odd meaning; replaced with developers-add-parking item",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "migrate",
+    "pos": "v.",
+    "ko": "(동물이) 이동하다, 이주하다",
+    "ex": "Many birds migrate south when the weather turns cold."
+   },
+   {
+    "w": "route",
+    "pos": "n.",
+    "ko": "경로, 길",
+    "ex": "Merchants chose the safest route across the desert."
+   },
+   {
+    "w": "shelter",
+    "pos": "n.",
+    "ko": "피난처, 머물 곳",
+    "ex": "The travelers looked for shelter before the storm arrived."
+   },
+   {
+    "w": "remind",
+    "pos": "v.",
+    "ko": "상기시키다, 일깨우다",
+    "ex": "The notice reminds employees to submit their forms early."
+   },
+   {
+    "w": "prepare",
+    "pos": "v.",
+    "ko": "준비하다",
+    "ex": "Students should prepare a few questions before the job fair."
+   },
+   {
+    "w": "exchange",
+    "pos": "v.",
+    "ko": "교환하다, 주고받다",
+    "ex": "Traders met in the courtyard to exchange goods and news."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "navigate",
+    "pos": "v.",
+    "ko": "길을 찾다, 항해하다",
+    "ex": "Some birds navigate by the position of the stars."
+   },
+   {
+    "w": "landmark",
+    "pos": "n.",
+    "ko": "주요 지형지물, 랜드마크",
+    "ex": "Rivers and mountains can serve as landmarks for migrating birds."
+   },
+   {
+    "w": "merchant",
+    "pos": "n.",
+    "ko": "상인",
+    "ex": "A merchant might travel for months to sell silk in distant markets."
+   },
+   {
+    "w": "retain",
+    "pos": "v.",
+    "ko": "(기억 등을) 유지하다, 보유하다",
+    "ex": "Spaced review helps students retain information longer."
+   },
+   {
+    "w": "accommodate",
+    "pos": "v.",
+    "ko": "수용하다, 숙박시키다",
+    "ex": "A large inn could accommodate hundreds of travelers and their animals."
+   },
+   {
+    "w": "interval",
+    "pos": "n.",
+    "ko": "간격",
+    "ex": "Reviewing material at regular intervals improves long-term memory."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "orientation",
+    "pos": "n.",
+    "ko": "방향 감각, 방위 파악",
+    "ex": "Young birds rely on an inborn sense of orientation during their first migration."
+   },
+   {
+    "w": "patronage",
+    "pos": "n.",
+    "ko": "후원",
+    "ex": "Many caravanserais were built under the patronage of local rulers."
+   },
+   {
+    "w": "consolidate",
+    "pos": "v.",
+    "ko": "(기억·지위 등을) 굳히다, 강화하다",
+    "ex": "Sleep helps the brain consolidate newly learned information."
+   },
+   {
+    "w": "conduit",
+    "pos": "n.",
+    "ko": "통로, 전달 수단",
+    "ex": "Trade routes served as a conduit for ideas as well as goods."
+   },
+   {
+    "w": "deliberate",
+    "pos": "adj.",
+    "ko": "의도적인, 신중한",
+    "ex": "Effective learning requires a deliberate effort to recall information."
+   },
+   {
+    "w": "counterintuitive",
+    "pos": "adj.",
+    "ko": "직관에 반하는",
+    "ex": "It seems counterintuitive, but a little forgetting can strengthen memory."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How migrating birds find their way"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Every year, many birds fly thousands of kilometers between their summer and winter homes. Scientists have {lea|rned} that birds use {sev|eral} tools to find their {w|ay}. Some birds {fol|low} rivers and mountains like a {m|ap}. Others use the sun during the day and the {st|ars} at {ni|ght}. Many {bi|rds} can also {se|nse} Earth's magnetic field, which works like a natural {com|pass}. By using these clues together, young birds can make long trips they have never made before."
+    },
+    "4.5": {
+     "paragraph": "Many birds migrate thousands of kilometers each year, often returning to the exact same nesting site. Researchers believe they {re|ly} on a {combi|nation} of {cl|ues}. During the day, birds can {ju|dge} direction from the {posi|tion} of the sun, while {migr|ants} that fly at night {ori|ent} themselves using star patterns. In addition, many {spe|cies} appear to {det|ect} Earth's magnetic field. Familiar {land|marks}, such as coastlines and mountain ranges, help them make final adjustments near the end of the journey."
+    },
+    "5.5": {
+     "paragraph": "Avian migration poses a remarkable navigational problem: how can a bird weighing only a few grams locate a wintering ground thousands of kilometers away? Evidence {sugg|ests} that birds {inte|grate} multiple {sou|rces} of information. Experiments in planetariums have shown that some {spe|cies} learn to {ori|ent} by the stars, while others {cali|brate} a sun {com|pass} against the time of day. More {intri|guing} still, specialized {prot|eins} in the eye may allow birds to {perc|eive} Earth's magnetic field."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Policy",
+    "text": "Fresh Valley Market - Employee Notice\nHOLIDAY SHIFT SWAP POLICY\n\nThe store will be very busy from December 20 to January 2, so please read these rules before changing your schedule.\n\n1. You may trade a shift with another employee only if both of you work in the same department.\n2. Submit a swap form to your supervisor at least 48 hours before the shift. Swaps made without approval will not be accepted.\n3. No employee may work more than 40 hours in one week during this period. Your supervisor will check this before approving a swap.\n4. Employees who work on December 25 or January 1 will receive one and a half times their regular pay.\n\nSwap forms are available at the customer service desk. Questions? Contact Luis Romero in Human Resources."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the notice mainly about?",
+       "options": [
+        "How to apply for a job at the store",
+        "A holiday sale on groceries at the store",
+        "New opening hours for the customer service desk",
+        "Rules for trading work shifts during the holidays"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Where can employees get a swap form?",
+       "options": [
+        "At the customer service desk",
+        "In the employee break room",
+        "From Luis Romero's office",
+        "On the store's website"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How much notice must employees give before a shift swap?",
+       "options": [
+        "At least one week",
+        "At least 24 hours",
+        "At least 48 hours",
+        "At least 40 hours"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Which employees can trade shifts with each other?",
+       "options": [
+        "Employees who have worked at the store for a year",
+        "Employees who work on December 25",
+        "Employees who work fewer than 20 hours a week",
+        "Employees who work in the same department"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the notice, what will a supervisor check before approving a swap?",
+       "options": [
+        "That no one will work more than 40 hours in a week",
+        "That the employee has worked on a holiday before",
+        "That Luis Romero has signed the swap form",
+        "That the customer service desk has enough forms"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about an employee who works on December 25?",
+       "options": [
+        "The employee must work in the same department as Luis Romero.",
+        "The employee will receive January 1 off.",
+        "The employee will earn more per hour than usual.",
+        "The employee will not be allowed to swap any shifts."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A cashier wants to give her Saturday shift to a coworker from the bakery department. What will most likely happen?",
+       "options": [
+        "The swap will be approved if she submits the form on time.",
+        "Luis Romero will have to approve the swap personally.",
+        "The coworker will receive one and a half times regular pay.",
+        "The swap will not be allowed because they work in different departments."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "An employee is already scheduled for 38 hours in the week of December 21. Why might the supervisor reject the employee's request to take an extra four-hour shift that week?",
+       "options": [
+        "Swaps are not permitted until after January 2.",
+        "It would put the employee over the weekly hour limit.",
+        "The request was made more than 48 hours in advance.",
+        "Shifts that week are paid at a higher rate."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the notice mention that the store will be very busy?",
+       "options": [
+        "To announce that the store will hire extra workers",
+        "To encourage customers to shop earlier in December",
+        "To explain why the customer service desk will close early",
+        "To explain why stricter rules for schedule changes are needed"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Caravanserais: Inns Along the Silk Road",
+    "text": "For centuries, merchants traveling the overland trade routes that linked China, Central Asia, Persia, and the Mediterranean faced a constant problem: where to stop for the night. Deserts and mountain passes offered little shelter, and travelers carrying valuable goods were easy targets for thieves. The solution was the caravanserai, a fortified roadside inn built to house traders, their animals, and their cargo.\n\nMost caravanserais followed a similar design. A high outer wall surrounded a large open courtyard, and a single gate, which could be locked at night, served as the only entrance. Around the courtyard were small rooms where merchants slept and stored their goods, while camels and horses were kept in stables nearby. Many were spaced about a day's journey apart, roughly 30 to 40 kilometers, so that a caravan could travel from one to the next before dark. Rulers and wealthy patrons often paid for their construction, since busy trade routes brought taxes and prestige.\n\nCaravanserais did more than provide safety. Because merchants from many regions gathered in the same courtyard, these inns became places where goods were bought and sold, news was exchanged, and languages, religions, and technologies spread. In this sense, they helped turn a string of trade routes into a network of cultural exchange."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How camels were trained to cross deserts",
+        "The kinds of goods that merchants sold in China",
+        "Roadside inns that protected traders on long trade routes",
+        "Why rulers built walls around their cities"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, what problem did merchants face?",
+       "options": [
+        "They had to pay high taxes in every city.",
+        "They could not find buyers for their goods.",
+        "They did not know the languages of other regions.",
+        "They needed safe places to stop for the night."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How many entrances did a typical caravanserai have?",
+       "options": [
+        "Six",
+        "Two",
+        "One",
+        "Four"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, why were many caravanserais about 30 to 40 kilometers apart?",
+       "options": [
+        "So each ruler could control only one of them",
+        "So travelers could reach the next one in one day",
+        "Because camels needed water every 40 kilometers",
+        "Because thieves never traveled that far"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"valuable\" in the passage is closest in meaning to",
+       "options": [
+        "worth a lot of money",
+        "rarely seen",
+        "very heavy",
+        "easy to break"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention deserts and mountain passes in paragraph 1?",
+       "options": [
+        "To show why travelers needed safe places to stay",
+        "To explain where most rulers lived",
+        "To compare two different kinds of trade routes",
+        "To describe the goods that merchants carried"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what was the purpose of the single gate?",
+       "options": [
+        "It allowed the inn to be closed securely at night.",
+        "It let more caravans enter at the same time.",
+        "It gave travelers a clear view of the road.",
+        "It let animals enter separately from people."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the passage, why did rulers and wealthy patrons pay to build caravanserais?",
+       "options": [
+        "They wanted to live in the caravanserais themselves.",
+        "Busy trade routes brought them taxes and prestige.",
+        "They needed stables for their own horses.",
+        "They hoped to stop merchants from traveling at night."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about merchants who stayed in caravanserais?",
+       "options": [
+        "They rarely carried anything valuable.",
+        "They usually stayed in one inn for several weeks.",
+        "They traveled mostly by boat.",
+        "They often met people from distant places."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"fortified\" in the passage is closest in meaning to",
+       "options": [
+        "strengthened for defense",
+        "recently built",
+        "extremely large",
+        "richly decorated"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that caravanserais were spaced about a day's journey apart?",
+       "options": [
+        "To suggest that caravans rarely traveled more than 40 kilometers in total",
+        "To show that their locations were planned around travelers' needs",
+        "To argue that they were too far apart to be useful",
+        "To explain why rulers built them close to large cities"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 3? \"Because merchants from many regions gathered in the same courtyard, these inns became places where goods were bought and sold, news was exchanged, and languages, religions, and technologies spread.\"",
+       "options": [
+        "The inns were built mainly to spread religions and languages, and trade was only a secondary purpose.",
+        "Since traders from different regions met in these inns, the inns became centers of both trade and cultural exchange.",
+        "Merchants from different regions refused to share courtyards, so separate inns were built for trade and for religion.",
+        "Goods were bought and sold in the courtyards, but news and ideas rarely passed between merchants."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about travel between caravanserais?",
+       "options": [
+        "Most caravans traveled at night to avoid the heat.",
+        "Caravans tried to avoid being on the road after dark.",
+        "Merchants usually traveled alone rather than in groups.",
+        "Travelers paid the same fee at every caravanserai."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the function of paragraph 3 in the passage as a whole?",
+       "options": [
+        "It describes the physical layout of a typical caravanserai.",
+        "It compares caravanserais with the hotels of today.",
+        "It presents evidence that caravanserais were often unsafe.",
+        "It explains a broader significance of caravanserais beyond their practical purpose."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"prestige\" in the passage is closest in meaning to",
+       "options": [
+        "respect and status",
+        "personal comfort",
+        "public safety",
+        "military strength"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Excuse me, is this the line for the bookstore cashier?",
+       "options": [
+        "I bought a book last week.",
+        "Yes, it starts right behind me.",
+        "The cashier was lining up.",
+        "No, I don't read lines."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "When is our history paper due?",
+       "options": [
+        "It was a history class.",
+        "Next Monday, I think.",
+        "Because the paper is long.",
+        "I paid it yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "Sure, I'm starving.",
+        "I had class after lunch.",
+        "She liked the lunch.",
+        "The class was long."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Did you finish the reading for today?",
+       "options": [
+        "Yes, today is Tuesday.",
+        "I'll finished it yesterday.",
+        "Almost. I just have a few pages left.",
+        "Reading is in the library."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Can I borrow your pen for a second?",
+       "options": [
+        "Of course. Here you go.",
+        "The pen is a nice color.",
+        "I borrowed it a second time.",
+        "No, it's two o'clock."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "The printer in the computer lab is out of paper again.",
+       "options": [
+        "I'll let the front desk know.",
+        "Again, I'll be out.",
+        "I printed it in the lab again.",
+        "Paper is made from trees."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Have you decided which elective you're taking?",
+       "options": [
+        "I'm leaning toward photography.",
+        "Elective classes are taking.",
+        "The election was last week.",
+        "Yes, I'll decide it yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Sorry I'm late. The bus took forever.",
+       "options": [
+        "I'm sorry I took the bus.",
+        "The bus is late forever.",
+        "No worries. We just got started.",
+        "Forever is a long time."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Do you know if the gym is open on Sunday?",
+       "options": [
+        "Yes, I know the gym.",
+        "The gym was very crowded.",
+        "I think it opens at noon on weekends.",
+        "Sunday is my favorite day."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I can't decide whether to live on campus next year.",
+       "options": [
+        "I lived next to the year.",
+        "The campus was decided last year.",
+        "Yes, next year is soon.",
+        "What are the main pros and cons for you?"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could use a second pair of eyes on my cover letter.",
+       "options": [
+        "You should get your eyes checked.",
+        "Sure, send it over and I'll take a look.",
+        "I wrote a letter to my second cousin.",
+        "The cover comes in pairs."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Looks like the study room's been double-booked.",
+       "options": [
+        "The room looks double.",
+        "We studied in it twice yesterday.",
+        "Let's see if the front desk can find us another one.",
+        "I booked two books."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm not sure the professor's going to buy that excuse.",
+       "options": [
+        "The professor doesn't buy things on campus.",
+        "The excuse costs too much.",
+        "You're right. I'd better just tell the truth.",
+        "Professors are never sure."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You're not still working on that lab report, are you?",
+       "options": [
+        "Reports are due every week.",
+        "Yes, I worked on it tomorrow.",
+        "The lab was reported still.",
+        "Afraid so. The data analysis is taking longer than I expected."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I wouldn't count on the shuttle running on time today.",
+       "options": [
+        "The time is running out of today.",
+        "I would count to ten.",
+        "Then I'll leave a little earlier to be safe.",
+        "I counted the shuttles yesterday."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Getting ready for a job fair",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, welcome to the Career Center. What can I help you with?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Hi. There's a job fair next Thursday, and I'd like someone to look at my resume before then. I've never been to one."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Sure, let me take a look. Hmm, it's well organized, but your work experience section only lists your job titles."
+     },
+     {
+      "speaker": "Man",
+      "text": "Is that a problem? I worked at a bike shop for two summers, and now I tutor math."
+     },
+     {
+      "speaker": "Woman",
+      "text": "It's a good start, but employers want to know what you actually accomplished. At the bike shop, did you do more than sell bikes?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Actually, yes. I set up a system for tracking repair orders, and the shop finished repairs faster after that."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's exactly the kind of thing to include. Write it as a short bullet point that starts with an action verb, like \"created\" or \"organized.\""
+     },
+     {
+      "speaker": "Man",
+      "text": "Got it. Should I bring a lot of copies to the fair?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Bring at least fifteen. And research the companies on the list beforehand, so you can ask specific questions instead of just asking what they do."
+     },
+     {
+      "speaker": "Man",
+      "text": "That makes sense. Is there anything else I should prepare?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Practice a thirty-second introduction about yourself. We're running a practice session on Tuesday afternoon, if you're free."
+     },
+     {
+      "speaker": "Man",
+      "text": "I have a lab until three, but I can come after that. Thanks a lot."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the Career Center?",
+       "options": [
+        "To get help with his resume before a job fair",
+        "To ask about changing his lab schedule",
+        "To apply for a job at a bike shop",
+        "To sign up to work as a math tutor"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What problem does the woman find in the man's resume?",
+       "options": [
+        "It is not organized very well.",
+        "It is much too long.",
+        "It is missing his contact information.",
+        "It lists his job titles but not what he accomplished."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How many copies of his resume does the woman tell the man to bring?",
+       "options": [
+        "At least fifteen",
+        "At least five",
+        "At least fifty",
+        "At least thirty"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the woman ask the man whether he did more than sell bikes?",
+       "options": [
+        "To find out whether he could repair her bike",
+        "To check whether his job dates are correct",
+        "To help him find an accomplishment to add to his resume",
+        "To suggest that he work at the bike shop again"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the woman, why should the man research the companies before the fair?",
+       "options": [
+        "So he does not need to attend the practice session",
+        "So he can ask them specific questions",
+        "So he can bring fewer copies of his resume",
+        "So he knows which companies hire math tutors"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will the man probably do on Tuesday?",
+       "options": [
+        "Skip his lab to attend a practice session",
+        "Go to the job fair",
+        "Attend a practice session after his lab",
+        "Work at the bike shop"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the repair-tracking system the man set up?",
+       "options": [
+        "It caused problems for the bike shop.",
+        "It should be left off his resume.",
+        "It was something the woman had suggested earlier.",
+        "It is the kind of achievement employers want to see."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the woman mention action verbs such as \"created\" and \"organized\"?",
+       "options": [
+        "To explain what employers ask at job fairs",
+        "To list jobs that he should apply for",
+        "To show him how to describe his accomplishments",
+        "To correct grammar mistakes in his resume"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the woman's opinion of the man's resume?",
+       "options": [
+        "She thinks it is a good start that needs more detail.",
+        "She thinks he should rewrite all of it.",
+        "She thinks it is ready for the job fair as it is.",
+        "She thinks it is too detailed for a job fair."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "The spacing effect",
+    "gender": "woman",
+    "text": "Let's say you have a big exam in two weeks, and you plan to study for six hours in total. Is it better to study for six hours the night before, or for one hour a day spread over six days? Most students choose the first option, and most of them feel confident afterward. But research tells a different story.\n\nThis is called the spacing effect. Back in the 1880s, the German psychologist Hermann Ebbinghaus tested his own memory by learning lists of nonsense syllables. He found that he forgot material quickly at first, but that reviewing it at intervals helped him keep it much longer. Since then, hundreds of studies have confirmed his finding. When the total study time is the same, spreading it out leads to better long-term memory than cramming it into one session.\n\nWhy does this happen? One explanation is that a little forgetting is actually useful. When you return to material after a break, you have to work a bit harder to recall it, and that effort strengthens the memory. When you cram, the information is still fresh, so reviewing it feels easy, but it doesn't make the memory much stronger.\n\nSo why do people keep cramming? Partly because it feels effective. Right after a long session, the material seems familiar, and we mistake that familiarity for real learning.\n\nFor your own studying, the lesson is simple. Start earlier, study in shorter sessions, and test yourself on old material instead of just rereading it."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "Why students should study late at night",
+        "How to write good exam questions",
+        "Why spreading out study time helps memory",
+        "The life of a famous German scientist"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What did Ebbinghaus use to test his memory?",
+       "options": [
+        "Lists of German poems",
+        "Lists of nonsense syllables",
+        "His students' exam scores",
+        "Pictures of familiar objects"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, why do many students cram?",
+       "options": [
+        "Cramming makes them feel confident.",
+        "Their teachers tell them to cram.",
+        "They have less total time to study.",
+        "It helps them remember things for years."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the professor recommend?",
+       "options": [
+        "Rereading notes many times the night before",
+        "Studying in shorter sessions over several days",
+        "Studying for six hours without a break",
+        "Avoiding tests on old material"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor begin by asking about a six-hour study plan?",
+       "options": [
+        "To explain why exams should be shorter",
+        "To show that six hours is too long to study",
+        "To find out how many students have an exam soon",
+        "To introduce the idea that spaced study works better"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, how can a little forgetting be helpful?",
+       "options": [
+        "Recalling the material takes effort, which strengthens memory.",
+        "It makes old material seem more familiar.",
+        "It lets students learn new material faster.",
+        "It helps students feel confident before a test."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What did hundreds of later studies show?",
+       "options": [
+        "Nonsense syllables are easier to remember than real words.",
+        "Cramming works better when total study time is longer.",
+        "Memory gets weaker when material is reviewed at intervals.",
+        "Ebbinghaus's finding about spaced review was correct."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor imply about the familiarity students feel after cramming?",
+       "options": [
+        "It proves the material has been learned.",
+        "It can be mistaken for real learning.",
+        "It disappears after six hours of study.",
+        "It happens only to students who study at night."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention Ebbinghaus's experiments with nonsense syllables?",
+       "options": [
+        "To show that memory differs greatly from person to person",
+        "To suggest that students should study alone",
+        "To criticize the methods of early psychology",
+        "To describe the origin of research on the spacing effect"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, why does reviewing crammed material do little to strengthen memory?",
+       "options": [
+        "The brain cannot store information late at night.",
+        "Students usually study the wrong material.",
+        "The information is still fresh, so recalling it takes little effort.",
+        "The total study time is usually shorter."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about a student who studies one hour a day for six days?",
+       "options": [
+        "The student will feel more confident after each session than someone who crams.",
+        "The student will probably remember the material longer than someone who crams for six hours.",
+        "The student will forget most of the material soon after the exam.",
+        "The student will need more total time to learn the same material."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the professor's view of rereading as a study method?",
+       "options": [
+        "She thinks it works only for nonsense syllables.",
+        "She thinks it is the best way to prepare.",
+        "She thinks it should be done the night before.",
+        "She thinks testing yourself is more effective."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going after class?",
+       "answer": "I'm going to the library to return some books",
+       "distractor": "returned"
+      },
+      {
+       "context": "Why are you so tired today?",
+       "answer": "I stayed up late to finish my science project",
+       "distractor": "stay"
+      },
+      {
+       "context": "Did you like the new cafeteria?",
+       "answer": "The food was good but the lines were too long",
+       "distractor": "longer"
+      },
+      {
+       "context": "How do you get to campus?",
+       "answer": "I usually take the bus because it's cheaper than driving",
+       "distractor": "cheap"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "What did the librarian tell you?",
+       "answer": "She said the book I requested would arrive on Friday",
+       "distractor": "says"
+      },
+      {
+       "context": "Why didn't you join the hiking trip?",
+       "answer": "I had already promised to help my roommate move out",
+       "distractor": "promising"
+      },
+      {
+       "context": "Is the new printer working yet?",
+       "answer": "Not yet because the technician hasn't been able to fix it",
+       "distractor": "fixing"
+      },
+      {
+       "context": "What did your manager ask you?",
+       "answer": "He asked if I could work an extra shift this weekend",
+       "distractor": "worked"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why was the meeting postponed?",
+       "answer": "Several committee members were unable to attend on such short notice",
+       "distractor": "attending"
+      },
+      {
+       "context": "What did the professor think of your proposal?",
+       "answer": "She wanted to know how I would collect enough reliable data",
+       "distractor": "collecting"
+      },
+      {
+       "context": "Why did you change your major?",
+       "answer": "I realized that I would rather spend my career designing buildings",
+       "distractor": "designed"
+      },
+      {
+       "context": "Did the city approve the new park?",
+       "answer": "Not until the developers agreed to add more parking spaces",
+       "distractor": "agreeing"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You have a monthly membership at a fitness center near your apartment. You have just been offered a two-month summer internship in another city, so you will not be able to use the gym during that time. Write an email to the manager of the fitness center.",
+    "recipient": "Mr. Patel, the fitness center manager",
+    "points": [
+     "Explain why you will be away and for how long",
+     "Ask whether you can pause your membership instead of canceling it",
+     "Ask what you need to do to restart your membership when you return"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Picking up a prescription at a pharmacy",
+    "sentences": [
+     "Hello, are you picking something up?",
+     "Can I please have your date of birth?",
+     "Your prescription is ready, but the price has changed a little.",
+     "Your insurance no longer covers this brand, so I can offer a cheaper version.",
+     "It contains the same medicine and works the same way, but it has a different name.",
+     "If you have any questions about how to take it, our pharmacist can talk with you right now."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Staying organized",
+    "questions": [
+     "How do you usually keep track of your assignments, appointments, or other tasks?",
+     "Tell me about a time when you forgot something important or ran out of time. What happened, and what did you learn from it?",
+     "Some people say that using a phone app to plan your day is better than using a paper planner. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
