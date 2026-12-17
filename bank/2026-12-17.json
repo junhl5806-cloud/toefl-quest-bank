@@ -1,0 +1,1037 @@
+{
+ "id": "2026-12-17",
+ "date": "2026-12-17",
+ "version": 1,
+ "createdAt": "2026-12-17T09:55:22Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-17T09:55:22Z",
+  "mismatches": 4,
+  "fixed": [
+   "All MCQ, choose and ctw keys matched the blind solve",
+   "W0 3.5 i3: clauses reversible (pizza/service); replaced with waited-for-food item",
+   "W0 4.5 i1: numbers/writing reversible; replaced with first-classes-made-me-realize item (distractor 'realized' after recheck)",
+   "W0 4.5 i2: statistics/research methods reversible; replaced with drop-one-class item",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "thread",
+    "pos": "n.",
+    "ko": "실, 가닥",
+    "ex": "A spider pulls a thin thread of silk from its body."
+   },
+   {
+    "w": "trade",
+    "pos": "n.",
+    "ko": "무역, 거래",
+    "ex": "Trade between distant cities grew when travel became safer."
+   },
+   {
+    "w": "volunteer",
+    "pos": "v.",
+    "ko": "자원봉사하다",
+    "ex": "Many students volunteer at community gardens on weekends."
+   },
+   {
+    "w": "require",
+    "pos": "v.",
+    "ko": "요구하다, 필요로 하다",
+    "ex": "The lab requires all new members to complete safety training."
+   },
+   {
+    "w": "safety",
+    "pos": "n.",
+    "ko": "안전",
+    "ex": "Safety rules protect everyone who works in a laboratory."
+   },
+   {
+    "w": "receipt",
+    "pos": "n.",
+    "ko": "영수증, 수령증",
+    "ex": "Merchants received a paper receipt in exchange for their coins."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "flexible",
+    "pos": "adj.",
+    "ko": "유연한, 융통성 있는",
+    "ex": "Spider silk is both strong and flexible."
+   },
+   {
+    "w": "transaction",
+    "pos": "n.",
+    "ko": "거래",
+    "ex": "Paper money made large transactions much easier."
+   },
+   {
+    "w": "mandatory",
+    "pos": "adj.",
+    "ko": "의무적인",
+    "ex": "Safety training is mandatory for anyone who works in the lab."
+   },
+   {
+    "w": "currency",
+    "pos": "n.",
+    "ko": "통화, 화폐",
+    "ex": "The jiaozi was one of the earliest forms of paper currency."
+   },
+   {
+    "w": "temporary",
+    "pos": "adj.",
+    "ko": "일시적인, 임시의",
+    "ex": "The reduced shuttle schedule is only temporary."
+   },
+   {
+    "w": "revenue",
+    "pos": "n.",
+    "ko": "수입, 수익",
+    "ex": "Many news websites earn most of their revenue from advertising."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "tensile",
+    "pos": "adj.",
+    "ko": "인장의, 잡아당기는 힘에 관한",
+    "ex": "Spider silk has a tensile strength comparable to that of steel."
+   },
+   {
+    "w": "proliferate",
+    "pos": "v.",
+    "ko": "급증하다, 확산되다",
+    "ex": "Paper notes proliferated as officials printed more of them."
+   },
+   {
+    "w": "depreciate",
+    "pos": "v.",
+    "ko": "가치가 떨어지다",
+    "ex": "When too much money circulates, the currency tends to depreciate."
+   },
+   {
+    "w": "intrinsic",
+    "pos": "adj.",
+    "ko": "본질적인, 고유한",
+    "ex": "Paper money has little intrinsic value compared with metal coins."
+   },
+   {
+    "w": "curtail",
+    "pos": "v.",
+    "ko": "축소하다, 줄이다",
+    "ex": "The university curtailed shuttle service during the winter break."
+   },
+   {
+    "w": "prerequisite",
+    "pos": "n.",
+    "ko": "전제 조건, 선수 과목",
+    "ex": "Passing the online quiz is a prerequisite for the in-person session."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How spiders make silk"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Spiders make silk inside their bodies. The silk starts as a liquid, but it becomes a solid thread when the spider pulls it out. Spider silk is very {str|ong} for its {si|ze}. Some kinds are {stro|nger} than steel of the same {wei|ght}. Spiders use silk for many {thi|ngs}. They {bu|ild} webs to {ca|tch} insects, wrap their {eg|gs}, and make {saf|ety} lines in case they {fa|ll}. Scientists hope to copy spider silk to make new materials."
+    },
+    "4.5": {
+     "paragraph": "Spiders produce silk in special glands inside their abdomens. The silk begins as a liquid protein, but as the spider {pu|lls} it through tiny {open|ings}, the {mole|cules} line up and the {liq|uid} turns into a solid {fi|ber}. This {pro|cess} gives spider silk an {unu|sual} combination of strength and {flexi|bility}. A {sin|gle} web may {con|tain} several types of silk, each designed for a different job, such as building the frame or trapping prey."
+    },
+    "5.5": {
+     "paragraph": "Spider silk is a protein fiber whose mechanical properties have long fascinated materials scientists. Spun from {speci|alized} glands, it {comb|ines} a {ten|sile} strength {compa|rable} to that of steel with an {elast|icity} that allows it to {str|etch} considerably before {brea|king}. This {combi|nation} lets a web {abs|orb} the {ene|rgy} of a flying insect without tearing. Because spiders are too territorial to be raised in large groups, researchers have turned to genetically modified bacteria and yeast to produce silk proteins on an industrial scale."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Rosa Delgado, Maple Street Community Garden\nTo: All plot holders\nSubject: Winter cleanup day - Saturday, December 19\n\nHi everyone,\n\nOur winter cleanup day is this Saturday from 9 a.m. to noon. Please remove dead plants and any tools, pots, or hoses from your plot before then. Anything left in a plot after Saturday will be moved to the shed, and you can pick it up until January 15.\n\nWe will also cover the shared compost bins and repair the north fence, so we need extra help. If you can stay for the whole morning, please reply by Friday so I know how many sandwiches to order.\n\nPlot fees for next year are due February 1. Holders who volunteer on Saturday will get $10 off.\n\nThanks,\nRosa"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the email?",
+       "options": [
+        "To ask plot holders to buy new tools",
+        "To invite plot holders to a holiday party",
+        "To announce that the garden will close",
+        "To give plot holders information about a cleanup day"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "When will the cleanup take place?",
+       "options": [
+        "On Saturday morning",
+        "On January 15",
+        "On February 1",
+        "On Friday afternoon"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What should plot holders do before Saturday?",
+       "options": [
+        "Order sandwiches for the volunteers",
+        "Remove dead plants and their belongings from their plots",
+        "Repair the fence near their plots",
+        "Pay their fees for next year"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will happen to a hose that is left in a plot after Saturday?",
+       "options": [
+        "It will be thrown away.",
+        "It will be moved to the shed.",
+        "It will be given to another plot holder.",
+        "It will stay in the plot until spring."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does Rosa ask people to reply by Friday?",
+       "options": [
+        "So she knows who needs a key to the shed",
+        "So she can assign plots for next year",
+        "So she can collect plot fees early",
+        "So she knows how much food to order"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about plot holders who do not volunteer on Saturday?",
+       "options": [
+        "They will lose their plots next year.",
+        "They cannot pick up items from the shed.",
+        "They will pay the full plot fee for next year.",
+        "They must help repair the fence later."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A plot holder left some pots in her plot and will be out of town until January 20. What is most likely true?",
+       "options": [
+        "She will not be able to collect the pots within the period Rosa mentions.",
+        "Her pots will stay in her plot until she returns.",
+        "She will receive $10 off her plot fee.",
+        "Rosa will mail the pots to her home."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which of the following is NOT mentioned as a task for Saturday?",
+       "options": [
+        "Removing dead plants",
+        "Repairing the north fence",
+        "Covering the compost bins",
+        "Planting winter vegetables"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does Rosa most likely mention the $10 discount?",
+       "options": [
+        "To apologize for raising plot fees",
+        "To thank people who repaired the fence last year",
+        "To explain why fees are due in February",
+        "To encourage more people to help on Saturday"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The First Paper Money",
+    "text": "For most of history, trade depended on coins made of metal. In China, the most common coins were made of copper or iron and had a square hole in the center so that they could be strung together. These coins worked well for small purchases, but they were heavy. A merchant buying goods in large quantities might need to carry thousands of coins, which was slow, tiring, and attractive to thieves.\n\nIn the tenth century, merchants in the province of Sichuan, where heavy iron coins were used, began leaving their coins with trusted shops. In return, they received paper receipts that could be exchanged for coins later. Because these receipts were far easier to carry, people soon began using them to pay one another directly. In 1024, the Song government took control of the system and issued the world's first official paper money, called jiaozi.\n\nThe new currency made trade more efficient, but it created a problem that governments still face today. Printing money cost almost nothing, so officials were tempted to print more whenever they needed funds, especially during wars. When too many notes circulated, each one bought less, and prices rose sharply. Paper money had solved the problem of weight, only to introduce the problem of inflation."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How paper money began in China and a problem it caused",
+        "Why the Song government fought many wars",
+        "Why copper coins were better than iron coins",
+        "How merchants protected their goods from thieves"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 1, what was a problem with metal coins?",
+       "options": [
+        "They broke easily.",
+        "They could only be used in one province.",
+        "They were heavy to carry in large amounts.",
+        "They had no value outside of China."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what did merchants receive when they left their coins with shops?",
+       "options": [
+        "Iron coins",
+        "Paper receipts",
+        "Goods from the shop",
+        "Copper coins with holes"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"trusted\" in the passage is closest in meaning to",
+       "options": [
+        "wealthy",
+        "reliable",
+        "distant",
+        "famous"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, why did prices rise sharply?",
+       "options": [
+        "The government stopped printing money.",
+        "Merchants refused to accept paper money.",
+        "Too many paper notes were in use.",
+        "Coins became too heavy to carry."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention thieves in paragraph 1?",
+       "options": [
+        "To describe how the government protected trade",
+        "To point out another disadvantage of carrying many coins",
+        "To show that merchants were often dishonest",
+        "To explain why coins had a square hole"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, how did the paper receipts become a form of money?",
+       "options": [
+        "The shops refused to give back the coins.",
+        "Merchants melted down their iron coins.",
+        "The government ordered merchants to use them.",
+        "People started using them to pay each other directly."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the paper receipts used before 1024?",
+       "options": [
+        "They could not be exchanged for coins.",
+        "They were used everywhere in China.",
+        "They were issued by private shops rather than by the government.",
+        "They were worth more than official paper money."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"circulated\" in the passage is closest in meaning to",
+       "options": [
+        "were printed in color",
+        "were collected by officials",
+        "were destroyed",
+        "were passed from person to person"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, when were officials especially likely to print more money?",
+       "options": [
+        "At the start of each year",
+        "When coins became scarce",
+        "When merchants asked for it",
+        "During wars"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the purpose of paragraph 1 in relation to the passage as a whole?",
+       "options": [
+        "It compares Chinese coins with those used in other countries.",
+        "It argues that metal coins were superior to paper money.",
+        "It describes the problem that led to the development of paper money.",
+        "It explains how the Song government gained control of trade."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in the sentence \"Paper money had solved the problem of weight, only to introduce the problem of inflation\"?",
+       "options": [
+        "Inflation happened only because paper money was lighter than coins.",
+        "Because of inflation, paper money became as heavy as coins.",
+        "Paper money solved both the problem of weight and the problem of inflation.",
+        "Paper money made currency easier to carry but led to rising prices."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"tempted\" in the passage is closest in meaning to",
+       "options": [
+        "trained",
+        "forbidden",
+        "hesitant",
+        "inclined"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the author imply about the problem described in paragraph 3?",
+       "options": [
+        "It affected only the province of Sichuan.",
+        "It continues to affect governments in modern times.",
+        "It was solved soon after paper money was introduced.",
+        "It was caused mainly by dishonest merchants."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "It can be inferred from paragraph 2 that paper receipts may have first appeared in Sichuan partly because",
+       "options": [
+        "merchants there did not trust shops",
+        "the government there printed money for wars",
+        "copper was more common there than iron",
+        "the coins used there were especially heavy"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know what time the library closes tonight?",
+       "options": [
+        "I think it's open until midnight.",
+        "The library has many books.",
+        "I'd like a cup of tea.",
+        "I closed the book last night."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Can I borrow your pen for a second?",
+       "options": [
+        "I borrowed it last year.",
+        "It was a good second.",
+        "The second class is at ten.",
+        "Sure, here you go."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "The week ends on Sunday.",
+        "Great, I went hiking with friends.",
+        "It's on the table.",
+        "I'll be busy next weekend."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I took a seat yesterday.",
+        "No, go ahead and sit down.",
+        "The seats are blue.",
+        "Yes, I'm taking a math class."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Have you finished the homework for tomorrow?",
+       "options": [
+        "Almost, I just have one question left.",
+        "Tomorrow is Friday.",
+        "I will finish it last night.",
+        "The home is very big."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Why don't we meet at the café before the study group?",
+       "options": [
+        "The study group met yesterday.",
+        "Good idea. How about at three?",
+        "Because the café was closed.",
+        "I studied in a group last year."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "Students identify with the team.",
+        "Did you check your coat pocket?",
+        "You can't find students here.",
+        "I found it very interesting."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Has the professor posted our grades yet?",
+       "options": [
+        "The grades will post last week.",
+        "She posted a letter at the post office.",
+        "Not yet. She said they'd be up by Friday.",
+        "I'm in the second grade."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you mind turning the music down a little?",
+       "options": [
+        "I don't mind the music turning.",
+        "I turned down the job offer.",
+        "Music is my favorite subject.",
+        "Oh, sorry. I didn't realize it was so loud."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Did you sign up for the volunteer trip?",
+       "options": [
+        "Trips are fun in the summer.",
+        "Yes, I registered this morning.",
+        "I'll sign it yesterday.",
+        "The sign was on the door."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand moving these boxes.",
+       "options": [
+        "Sure. Where do you want them?",
+        "You moved here a year ago.",
+        "I used the boxes last week.",
+        "My hands are cold today."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You're not going to the lecture tonight, are you?",
+       "options": [
+        "The lecture hall is enormous.",
+        "Actually, I am. I need the notes for my paper.",
+        "I lectured last night.",
+        "Tonight is a good night."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Don't tell me the printer's jammed again.",
+       "options": [
+        "Afraid so. I'll go get the technician.",
+        "I printed it again yesterday.",
+        "Jam is good on toast.",
+        "I won't tell you anything about printers."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm on the fence about taking statistics this term.",
+       "options": [
+        "Statistics are numbers.",
+        "What's making you hesitate?",
+        "You should sit on a chair instead.",
+        "The fence was painted last term."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Mind if I tag along to the museum on Saturday?",
+       "options": [
+        "The museum was built long ago.",
+        "I'll tag the museum on Saturday.",
+        "Not at all. The more the merrier.",
+        "Yes, I minded it last Saturday."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Safety training for a research lab",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi, are you here about the undergraduate research position?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes. Professor Okafor said I could start working in her lab next week, but she told me to talk to you first."
+     },
+     {
+      "speaker": "Man",
+      "text": "Right. I'm the lab manager. Before anyone starts, they need to complete our safety training. Have you done it yet?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "No, not yet. Is it a long course?"
+     },
+     {
+      "speaker": "Man",
+      "text": "There are two parts. The first part is online and takes about two hours. You watch some videos and then pass a short quiz."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That sounds fine. What's the second part?"
+     },
+     {
+      "speaker": "Man",
+      "text": "It's an in-person session. I show you where the eyewash station and the fire extinguishers are, and how to throw away chemical waste correctly."
+     },
+     {
+      "speaker": "Woman",
+      "text": "When are those sessions held?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Usually on Tuesdays at four, but next Tuesday's session is already full. The one after that is two weeks away."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh no. Is there any other option? I was really hoping to start next week."
+     },
+     {
+      "speaker": "Man",
+      "text": "Well, I could do a quick session with you on Monday morning at nine, as long as you've passed the online quiz before then. Just bring the certificate you get at the end."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That works perfectly. I'll do the online part this weekend."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To find out what she must do before working in the lab",
+        "To complain about a quiz grade",
+        "To return a fire extinguisher",
+        "To ask for a job as a lab manager"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the online part of the training include?",
+       "options": [
+        "Videos and a short quiz",
+        "A tour of the lab",
+        "A written report",
+        "A meeting with the professor"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man ask the woman to bring on Monday?",
+       "options": [
+        "A pair of safety glasses",
+        "The certificate from the online quiz",
+        "Her student ID card",
+        "A letter from the professor"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the man, what happens in the in-person session?",
+       "options": [
+        "He shows where safety equipment is and how to get rid of chemical waste.",
+        "Students practice experiments with the professor.",
+        "Students take a second online quiz.",
+        "He explains how to apply for a research position."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man offer to meet the woman on Monday?",
+       "options": [
+        "He is not available on Tuesdays.",
+        "She failed the online quiz.",
+        "The regular session is full, and waiting would delay her start.",
+        "The professor asked him to meet her early."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the woman probably do this weekend?",
+       "options": [
+        "Sign up for next Tuesday's session",
+        "Complete the online part of the training",
+        "Meet with Professor Okafor",
+        "Visit the lab to see the equipment"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man mention that the next regular session after Tuesday is two weeks away?",
+       "options": [
+        "To show that the training is not very important",
+        "To explain why a different arrangement is needed",
+        "To complain that the sessions are too popular",
+        "To suggest that the woman start later in the term"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the man's offer?",
+       "options": [
+        "It must be approved by Professor Okafor.",
+        "It replaces the online part of the training.",
+        "It depends on the woman finishing the online quiz first.",
+        "It is available to every new student."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the woman imply when she says, \"Is there any other option? I was really hoping to start next week\"?",
+       "options": [
+        "She has already finished the online training.",
+        "She thinks the training is unnecessary.",
+        "She would prefer to work in a different lab.",
+        "She does not want to wait two weeks to begin working."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Winter break shuttle schedule",
+    "speaker": "Transportation Services staff member",
+    "gender": "man",
+    "text": "Attention, students. This is an announcement from Campus Transportation Services about shuttle service during winter break. Starting Saturday, December 19, shuttles will run every forty minutes instead of every fifteen, and service will end at 8 p.m. instead of midnight. The shuttle to the off-campus apartments will not run at all from December 24 through January 1. If you are staying in those apartments over the break, you can request a ride through our free on-demand van service. Just call our office at least two hours before you need to travel. Regular service will return on January 11, the first day of spring classes. You can check real-time shuttle locations at any time on the transportation website. Have a safe and restful break."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the announcement?",
+       "options": [
+        "To introduce a new parking policy",
+        "To ask students to leave campus early",
+        "To explain changes to shuttle service during the break",
+        "To announce the start of spring classes"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Starting December 19, how often will the shuttles run?",
+       "options": [
+        "Every fifteen minutes",
+        "Every forty minutes",
+        "Every two hours",
+        "Once in the morning and once at night"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When will regular shuttle service return?",
+       "options": [
+        "On January 1",
+        "On December 24",
+        "On December 19",
+        "On January 11"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Which shuttle will stop running completely for part of the break?",
+       "options": [
+        "The shuttle to the airport",
+        "All shuttles after 8 p.m. starting January 11",
+        "The shuttle to the off-campus apartments",
+        "The shuttle to the library"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the speaker, what must students do to use the van service?",
+       "options": [
+        "Buy a ticket on the website",
+        "Show a spring class schedule",
+        "Wait at the shuttle stop at 8 p.m.",
+        "Call the office at least two hours before traveling"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the speaker mention the transportation website?",
+       "options": [
+        "To ask students to complete a survey",
+        "To explain how to buy a parking permit",
+        "To show where the new schedule was first posted",
+        "To tell students where they can see shuttle locations"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student living in the off-campus apartments needs to get to campus at 10 a.m. on December 28. What should the student do?",
+       "options": [
+        "Take the shuttle that leaves at midnight",
+        "Wait for the shuttle, which comes every forty minutes",
+        "Call the transportation office by 8 a.m. that day",
+        "Wait until January 11 to travel"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about a student who wants to ride a shuttle at 10 p.m. on December 20?",
+       "options": [
+        "The student must request the van service a day ahead.",
+        "No shuttle will be running at that time.",
+        "The shuttle will run only to the off-campus apartments.",
+        "The student will have to wait about fifteen minutes."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the speaker mention that January 11 is the first day of spring classes?",
+       "options": [
+        "To explain when and why the usual schedule will resume",
+        "To suggest that students return to campus early",
+        "To remind students to register for classes",
+        "To warn that the van service will cost money then"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What are you doing this weekend?",
+       "answer": "I'm going to visit my grandparents in the country",
+       "distractor": "visited"
+      },
+      {
+       "context": "Why were you late this morning?",
+       "answer": "The bus didn't come so I had to walk",
+       "distractor": "walked"
+      },
+      {
+       "context": "Do you want to watch a movie tonight?",
+       "answer": "I'd love to but I have a lab report due",
+       "distractor": "loved"
+      },
+      {
+       "context": "How was the new restaurant?",
+       "answer": "We waited almost an hour before our food arrived",
+       "distractor": "arriving"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Did you hear back about the internship?",
+       "answer": "They told me I would get an answer next week",
+       "distractor": "answered"
+      },
+      {
+       "context": "Why did you change your major?",
+       "answer": "My first classes made me realize I wanted to teach",
+       "distractor": "realized"
+      },
+      {
+       "context": "What did the advisor say about your schedule?",
+       "answer": "She said I should drop one class to reduce my workload",
+       "distractor": "dropping"
+      },
+      {
+       "context": "Where should I put these chairs?",
+       "answer": "Could you stack them against the wall near the door",
+       "distractor": "stacking"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why was the meeting moved to Friday?",
+       "answer": "Not enough members were available to attend on Wednesday",
+       "distractor": "availability"
+      },
+      {
+       "context": "What did you think of the guest lecture?",
+       "answer": "I had no idea that bees could recognize human faces",
+       "distractor": "known"
+      },
+      {
+       "context": "Is the professor accepting late papers?",
+       "answer": "Only if you contact her before the deadline has passed",
+       "distractor": "passing"
+      },
+      {
+       "context": "How did the team respond to the new policy?",
+       "answer": "Most of them wondered why it had been approved so quickly",
+       "distractor": "approving"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Brennan",
+    "course": "Media Studies",
+    "question": "Many news organizations now charge readers a subscription fee to read their articles online, while others offer news for free and earn money from advertising. Which approach do you think is better for the public, and why?",
+    "posts": [
+     {
+      "name": "Maya",
+      "text": "I think subscriptions are better. When a news site depends on advertising, it needs as many clicks as possible, so it often publishes shocking headlines instead of careful reporting. If readers pay directly, the organization has a reason to focus on quality. I'd rather pay a few dollars a month for news I can trust."
+     },
+     {
+      "name": "Ethan",
+      "text": "I prefer free news. Not everyone can afford several subscriptions, and if the best reporting is hidden behind a paywall, only wealthy people will be well informed. That's bad for a democracy. Advertising isn't perfect, but it allows students, retirees, and low-income families to read the same news as everyone else."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Asking for help at a hardware store",
+    "sentences": [
+     "Do you need help finding something?",
+     "Light bulbs are in aisle seven, near the back.",
+     "This size should fit most lamps, but check the box first.",
+     "If you're fixing a leaky faucet, you'll probably need a new washer too.",
+     "We can cut a copy of your key while you wait, but it takes about ten minutes.",
+     "Please keep your receipt, because you can return any unopened items within thirty days for a full refund."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Working in groups",
+    "questions": [
+     "Do you usually prefer to work alone or with other people? Why?",
+     "Tell me about a group project or team activity you took part in. What was your role, and how did it go?",
+     "Some people believe that working in a team produces better results than working alone, even though it often takes more time. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
