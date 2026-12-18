@@ -1,0 +1,1055 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "version": 1,
+ "createdAt": "2026-12-18T09:54:20Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-18T09:55:48Z",
+  "mismatches": 2,
+  "fixed": [
+   "All MCQ, choose and ctw keys matched the blind solve (W0 5.5 i2 differed only by a comma)",
+   "W0 4.5 i1: will/would both fit; distractor changed to 'was', then answer reworded to 'Did she mention whether...' to remove alternate 'When did she say...' order",
+   "L0 4.5 i0: lost-ID prompt overlapped L1 topic; replaced with laptop-battery item (rechecked)",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "surface",
+    "pos": "n.",
+    "ko": "표면",
+    "ex": "Lichens can grow on the bare surface of a rock."
+   },
+   {
+    "w": "protect",
+    "pos": "v.",
+    "ko": "보호하다",
+    "ex": "Mangrove forests help protect coastal towns from storm waves."
+   },
+   {
+    "w": "replace",
+    "pos": "v.",
+    "ko": "교체하다, 대신하다",
+    "ex": "The office can replace a lost ID card in about ten minutes."
+   },
+   {
+    "w": "material",
+    "pos": "n.",
+    "ko": "재료, 물질",
+    "ex": "Medieval artists used colored glass as their main material."
+   },
+   {
+    "w": "damage",
+    "pos": "n.",
+    "ko": "피해, 손상",
+    "ex": "Strong storms can cause serious damage to the shoreline."
+   },
+   {
+    "w": "ancient",
+    "pos": "adj.",
+    "ko": "고대의, 아주 오래된",
+    "ex": "Ancient stone walls are often covered with lichens."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "mutual",
+    "pos": "adj.",
+    "ko": "상호의, 서로의",
+    "ex": "The fungus and the alga in a lichen receive a mutual benefit."
+   },
+   {
+    "w": "erosion",
+    "pos": "n.",
+    "ko": "침식",
+    "ex": "Mangrove roots reduce erosion by holding the soil in place."
+   },
+   {
+    "w": "illuminate",
+    "pos": "v.",
+    "ko": "(빛을) 비추다, 밝히다",
+    "ex": "Sunlight passing through stained glass illuminated the church interior."
+   },
+   {
+    "w": "buffer",
+    "pos": "n.",
+    "ko": "완충물, 완충 지대",
+    "ex": "A wide belt of mangroves acts as a buffer against storm waves."
+   },
+   {
+    "w": "durable",
+    "pos": "adj.",
+    "ko": "내구성 있는, 오래가는",
+    "ex": "Lead strips held the glass pieces together in a durable frame."
+   },
+   {
+    "w": "deactivate",
+    "pos": "v.",
+    "ko": "비활성화하다, 작동을 멈추게 하다",
+    "ex": "The office will deactivate a lost card so that no one else can use it."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "symbiotic",
+    "pos": "adj.",
+    "ko": "공생의",
+    "ex": "A lichen depends on a symbiotic relationship between two organisms."
+   },
+   {
+    "w": "dormant",
+    "pos": "adj.",
+    "ko": "휴면 상태의, 활동을 멈춘",
+    "ex": "Dry lichens can remain dormant for months until rain returns."
+   },
+   {
+    "w": "mitigate",
+    "pos": "v.",
+    "ko": "완화하다, 줄이다",
+    "ex": "Coastal forests can mitigate the impact of storm surges."
+   },
+   {
+    "w": "attenuate",
+    "pos": "v.",
+    "ko": "약화시키다, 감쇠시키다",
+    "ex": "Dense roots attenuate wave energy before it reaches the shore."
+   },
+   {
+    "w": "ornate",
+    "pos": "adj.",
+    "ko": "화려하게 장식된",
+    "ex": "Gothic cathedrals are known for their ornate stained-glass windows."
+   },
+   {
+    "w": "sediment",
+    "pos": "n.",
+    "ko": "퇴적물, 침전물",
+    "ex": "Mangrove roots trap sediment that would otherwise wash out to sea."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How lichens survive on bare rock"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Lichens are small living things that grow on rocks, trees, and walls. A lichen is really two {orga|nisms} that {li|ve} together. One part is a {fun|gus}, and the other is usually an {al|ga}. The alga uses {sunl|ight} to make food, and the fungus {gi|ves} it a safe home that holds {wa|ter}. Because they {he|lp} each other, lichens can {sur|vive} in very cold or dry {pla|ces} where few other living things can grow."
+    },
+    "4.5": {
+     "paragraph": "Lichens are among the first living things to appear on bare rock. Each lichen is a {partn|ership} between a fungus and an alga or a type of {bact|eria}. The {par|tner} that can photosynthesize {prod|uces} sugars, while the fungus {prov|ides} shelter and {abs|orbs} moisture from rain and fog. Over many years, acids {rele|ased} by lichens slowly break down the rock {sur|face}. This {pro|cess} helps form thin soil, which {all|ows} mosses and small plants to take root."
+    },
+    "5.5": {
+     "paragraph": "Lichens are composite organisms that often serve as pioneer species on newly exposed rock. Their {resil|ience} stems from a {symb|iotic} relationship in which a fungus {hou|ses} a {photosy|nthetic} partner, typically a green alga or a {cyanoba|cterium}. Many lichens can lose nearly all their water and enter a {dor|mant} state, {resu|ming} metabolism within minutes of being {rehyd|rated}. By {secr|eting} weak acids and by expanding and contracting as they wet and dry, lichens {grad|ually} weather stone, initiating the slow formation of soil."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Instructions",
+    "text": "WashGo Laundry App: How to Use It\nHillside Residence Hall\n\nStarting Monday, January 4, all washers and dryers in Hillside Hall will be paid through the WashGo app instead of laundry cards.\n\n1. Download WashGo and sign in with your student email.\n2. Add money to your account (minimum $5). You can use a credit card or your dining dollars.\n3. Scan the code on the machine and choose a cycle. Washers cost $1.75; dryers cost $1.50.\n4. The app will send you a message 5 minutes before your cycle ends.\n\nPlease remove your clothes within 15 minutes after a cycle ends. After that, other residents may move them to the folding table.\n\nUnused laundry cards can be returned to the front desk for a refund until January 31."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the instructions?",
+       "options": [
+        "To ask residents to help choose new machines",
+        "To announce that the laundry room will close",
+        "To explain a new way to pay for laundry",
+        "To describe new rules for the dining hall"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How much does it cost to use a dryer?",
+       "options": [
+        "$5.00",
+        "$1.25",
+        "$1.75",
+        "$1.50"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will the app do before a cycle ends?",
+       "options": [
+        "Unlock the machine door",
+        "Add money to the account",
+        "Start a drying cycle",
+        "Send the user a message"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is true about adding money to a WashGo account?",
+       "options": [
+        "Residents must add at least $5 at a time.",
+        "Money can be added at the front desk.",
+        "Only credit cards are accepted.",
+        "Residents get a discount if they pay with dining dollars."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What may happen if a resident leaves clothes in a dryer for 30 minutes after it finishes?",
+       "options": [
+        "The resident will be charged for another cycle.",
+        "Another resident may move the clothes to the folding table.",
+        "The app will close the resident's account.",
+        "The clothes will be taken to the front desk."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about laundry cards?",
+       "options": [
+        "They will work in the machines until January 31.",
+        "They must be returned before January 4.",
+        "They will no longer work in the machines after January 4.",
+        "They can be used to add money to the app."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A resident starts a wash at 8:00 p.m., and the cycle lasts 30 minutes. When will the app most likely send a message?",
+       "options": [
+        "At 8:30 p.m.",
+        "At 8:45 p.m.",
+        "At 8:15 p.m.",
+        "At 8:25 p.m."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "A resident has dining dollars but no credit card. What can be inferred?",
+       "options": [
+        "The resident must ask another resident to pay.",
+        "The resident cannot do laundry until January 31.",
+        "The resident can still pay for laundry through the app.",
+        "The resident must buy a laundry card at the front desk."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which resident is most likely to receive a refund?",
+       "options": [
+        "A resident who returns an unused laundry card to the front desk on February 5",
+        "A resident whose clothes were moved to the folding table",
+        "A resident who chose the wrong cycle on a washer",
+        "A resident who returns an unused laundry card to the front desk on January 20"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Stained Glass and the Gothic Cathedral",
+    "text": "In the twelfth century, builders in northern France began to construct churches in a new style later called Gothic. Earlier churches had thick walls that supported heavy stone roofs, so their windows had to be small. Gothic builders used pointed arches, ribbed ceilings, and external supports called flying buttresses to carry the weight of the roof. Because the walls no longer had to bear so much weight, they could be opened up with enormous windows.\n\nThese windows were filled with stained glass. Glassmakers colored the glass by adding metal compounds to the molten mixture: copper could produce green or red, and cobalt produced a deep blue. Artists cut the colored glass into small pieces, painted details such as faces onto them, and joined the pieces with strips of lead. The finished windows often told stories from the Bible, and because few people could read, they served as a kind of picture book for worshippers.\n\nThe windows also changed how the interior felt. Sunlight passing through the glass filled the dim stone space with shifting patches of color. For medieval thinkers, this glowing light was not merely decorative; it suggested the presence of the divine. In this way, an engineering solution became inseparable from the spiritual purpose of the building."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why earlier churches had heavy stone roofs",
+        "How Gothic building methods made large stained-glass windows possible and what the windows meant",
+        "Why most medieval people could not read",
+        "How copper and cobalt were mined in France"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, why were the windows in earlier churches small?",
+       "options": [
+        "Builders wanted the inside to be dark.",
+        "Their thick walls had to support heavy roofs.",
+        "Glass was too expensive to buy.",
+        "Lead strips had not yet been invented."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what did glassmakers use to make deep blue glass?",
+       "options": [
+        "Lead",
+        "Cobalt",
+        "Paint",
+        "Copper"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"enormous\" in the passage is closest in meaning to",
+       "options": [
+        "very narrow",
+        "very large",
+        "very colorful",
+        "very old"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, how were the small pieces of glass joined?",
+       "options": [
+        "With pointed arches",
+        "With strips of lead",
+        "With layers of paint",
+        "With copper wire"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention flying buttresses in paragraph 1?",
+       "options": [
+        "To give an example of decoration inside Gothic churches",
+        "To show that Gothic churches were weaker than earlier churches",
+        "To explain how Gothic builders supported roofs without relying only on the walls",
+        "To describe how stained glass was colored"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what did artists do after cutting the colored glass into pieces?",
+       "options": [
+        "They added cobalt to make the pieces blue.",
+        "They sold the pieces to worshippers.",
+        "They melted the pieces again to make larger sheets.",
+        "They painted details such as faces onto the pieces."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"compounds\" in the passage is closest in meaning to",
+       "options": [
+        "substances",
+        "windows",
+        "tools",
+        "buildings"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about worshippers who could not read?",
+       "options": [
+        "They were not allowed to enter Gothic churches.",
+        "They preferred the small windows of earlier churches.",
+        "They helped glassmakers color the glass.",
+        "They could learn Bible stories by looking at the windows."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, how did the windows affect the inside of the church?",
+       "options": [
+        "They made the stone walls look thicker.",
+        "They made the inside as bright as the outdoors.",
+        "They filled a dim space with shifting patches of colored light.",
+        "They kept the church warm in winter."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the function of paragraph 3 in the passage?",
+       "options": [
+        "To argue that the windows were mainly decorative",
+        "To show that the windows had a spiritual meaning in addition to their structural origin",
+        "To describe a technical problem that Gothic builders failed to solve",
+        "To compare Gothic windows with the windows of earlier churches"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from the passage? \"Because the walls no longer had to bear so much weight, they could be opened up with enormous windows.\"",
+       "options": [
+        "Builders removed weight from the roofs so that the walls could be decorated.",
+        "The enormous windows made the walls lighter, so they carried less weight.",
+        "Since the walls carried less load, very large windows could be placed in them.",
+        "Walls that carried heavy weight needed enormous windows to stay stable."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"inseparable\" in the passage is closest in meaning to",
+       "options": [
+        "fully replaced",
+        "carefully hidden",
+        "slightly different",
+        "closely linked"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about how medieval thinkers viewed light?",
+       "options": [
+        "They believed it damaged stained glass over time.",
+        "They preferred dark interiors for prayer.",
+        "They thought colored light was less spiritual than plain light.",
+        "They saw it as a sign of something sacred."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following can be inferred about the relationship between Gothic engineering and stained glass?",
+       "options": [
+        "Stained glass made walls strong enough to support stone roofs.",
+        "Builders invented stained glass to replace flying buttresses.",
+        "Stained glass was used mainly in churches with thick walls.",
+        "New engineering methods made very large stained-glass windows structurally possible."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "The library has a lot of books.",
+        "Yes, I closed the book last night.",
+        "I think it's open until midnight.",
+        "I'll close the window for you."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Could you help me carry these boxes?",
+       "options": [
+        "Sure, where do you want them?",
+        "The boxes are made of paper.",
+        "I'm not carrying a phone.",
+        "Yes, I carried them yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your chemistry exam?",
+       "options": [
+        "It's in the chemistry building.",
+        "Better than I expected, actually.",
+        "I'll study for it tomorrow.",
+        "I'm going to the exam now."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "No, go ahead.",
+        "I'm taking three classes.",
+        "Yes, I took the bus.",
+        "The seat is blue."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why weren't you at the meeting this morning?",
+       "options": [
+        "I'll meet you at noon.",
+        "The meeting was in Room 204.",
+        "Yes, the meeting is in the morning.",
+        "I had a doctor's appointment."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "My laptop battery is almost dead.",
+       "options": [
+        "Yes, my laptop is almost new.",
+        "I'm almost done with my essay.",
+        "There's an outlet right behind you.",
+        "The battery was invented a long time ago."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you mind if I borrowed your notes from Tuesday?",
+       "options": [
+        "Not at all. I'll send you a copy.",
+        "Yes, I borrowed them on Tuesday.",
+        "My notebook is new.",
+        "I don't mind Tuesdays."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "The printer in the lab is out of paper again.",
+       "options": [
+        "Yes, I'm out of the lab.",
+        "I printed it again last week.",
+        "I'll let the front desk know.",
+        "The lab is open again."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Are you going to Professor Kim's review session?",
+       "options": [
+        "I wish I could, but I work until six.",
+        "Professor Kim teaches biology.",
+        "Yes, I went there yesterday.",
+        "I reviewed it with Professor Kim."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Should we start the project this weekend or wait until Monday?",
+       "options": [
+        "I started on Monday last week.",
+        "Let's get started on Saturday.",
+        "Yes, we should.",
+        "The weekend was fun."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm not sure the bookstore has the lab manual in stock.",
+       "options": [
+        "Then maybe we should call before we walk over.",
+        "I'm sure the lab is open.",
+        "Yes, the bookstore is sure.",
+        "I stocked up on books last year."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "My phone charges quickly.",
+        "Yes, I happened to charge it.",
+        "Sorry, I left mine at home.",
+        "It's not a spare room."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I could use a hand with this spreadsheet if you're free.",
+       "options": [
+        "My hands are free, thanks.",
+        "I spread the sheets on the bed.",
+        "Sure, what seems to be the problem?",
+        "I was free yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Didn't the professor say the essay was due Friday?",
+       "options": [
+        "The essay is about the professor.",
+        "She moved it to Monday, remember?",
+        "I'll be free on Friday.",
+        "Yes, the professor said it was an essay."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Let's not get ahead of ourselves. We haven't even heard back from the committee.",
+       "options": [
+        "The committee heard us last week.",
+        "I'll get the head of the committee a gift.",
+        "You're right. We should wait for their decision.",
+        "Yes, I'm ahead of you in line."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Replacing a lost student ID card",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi, welcome to the ID Card Office. How can I help you?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hi. I think I lost my student ID card. I last saw it on Tuesday at the gym, and I already checked the lost and found there."
+     },
+     {
+      "speaker": "Man",
+      "text": "Sorry to hear that. First, we should deactivate the old card so nobody else can use it. I can do that right now if you show me another photo ID."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Sure, here's my driver's license. Will I lose the money on my card? I had about forty dollars in dining dollars."
+     },
+     {
+      "speaker": "Man",
+      "text": "No, your balance is linked to your account, not to the card itself. It'll move to your new card automatically."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh, that's a relief. How much does a replacement cost?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Twenty dollars. We can charge it to your student account, or you can pay by card here."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'll put it on my student account. Do I need to take a new photo?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Not unless you want to. We can reuse the photo from your first card, and the new one will be ready in about ten minutes."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Great. And if I find the old card later, can I start using it again?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Unfortunately, no. Once it's deactivated, it won't open building doors or work in the dining hall. Just bring it here, and we'll destroy it for you."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the office?",
+       "options": [
+        "She lost her student ID card.",
+        "She found someone else's card.",
+        "She needs to add dining dollars.",
+        "She wants to change the photo on her card."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man ask the woman to show him?",
+       "options": [
+        "A receipt for her dining dollars",
+        "Another photo ID",
+        "Her gym membership card",
+        "Her old student ID card"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How much does a new card cost?",
+       "options": [
+        "Nothing",
+        "Forty dollars",
+        "Twenty dollars",
+        "Ten dollars"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the man say about the woman's dining dollars?",
+       "options": [
+        "They will be lost with the old card.",
+        "He can give them back to her in cash.",
+        "She must spend them before she gets a new card.",
+        "They will move to her new card."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How will the woman pay for the new card?",
+       "options": [
+        "She will use her dining dollars.",
+        "She does not have to pay for it.",
+        "She will charge it to her student account.",
+        "She will pay by card at the office."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man mention the photo from the woman's first card?",
+       "options": [
+        "To ask her to choose a better photo",
+        "To explain that a new photo costs extra",
+        "To explain why the new card will take a week",
+        "To tell her that she does not need a new photo"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man want to deactivate the old card first?",
+       "options": [
+        "To lower the cost of the replacement",
+        "To prevent anyone else from using it",
+        "To move the woman's photo to the new card",
+        "To help the gym find the card"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the old card if the woman finds it?",
+       "options": [
+        "She must pay a fee to return it.",
+        "She can keep it as a backup card.",
+        "It will be turned back on automatically.",
+        "It will no longer work."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the woman say \"that's a relief\"?",
+       "options": [
+        "She had been worried about losing the money on her card.",
+        "She did not want to take a new photo.",
+        "She thought the new card would take a week to make.",
+        "She was glad the office was still open."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "How Mangrove Forests Protect Coastlines",
+    "gender": "woman",
+    "text": "Today I want to talk about mangroves, trees that grow along tropical and subtropical coastlines, right where the land meets the sea. Most trees would die if their roots sat in salt water, but mangroves have adapted to it. Some species filter salt out at their roots, while others take it in and get rid of it through their leaves.\n\nWhat I really want you to notice, though, is the roots themselves. Many mangroves have prop roots that arch out from the trunk and down into the mud, like the legs of a table. Others send up pencil-shaped roots from the mud that let them take in air, since the mud itself has very little oxygen. Together, these roots form a dense tangle.\n\nAnd that tangle matters a great deal for people. When waves move into a mangrove forest, they have to push through thousands of roots and trunks, and they lose energy as they do. Even a few hundred meters of mangroves can greatly reduce the height of waves. The roots also trap sediment, so over time the forest can actually build up the shoreline instead of letting it wash away.\n\nUnfortunately, many mangrove forests have been cleared, often for shrimp farms or coastal development. When that happens, communities lose this natural barrier and are more exposed to storms. That's why a number of countries are now replanting mangroves. It's often cheaper than building a concrete seawall, and unlike a seawall, a mangrove forest also provides a nursery for young fish. Next time, we'll look at how successful these replanting projects have been."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "Why trees need fresh water",
+        "How to build a concrete seawall",
+        "How mangrove forests protect coastlines",
+        "How shrimp farms are run"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what do prop roots look like?",
+       "options": [
+        "A wall",
+        "Leaves",
+        "Pencils",
+        "The legs of a table"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What happens to waves when they move through a mangrove forest?",
+       "options": [
+        "They become saltier.",
+        "They move faster.",
+        "They become higher.",
+        "They lose energy."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why have many mangrove forests been cleared?",
+       "options": [
+        "For shrimp farms and coastal development",
+        "Because the trees were sick",
+        "To get wood for seawalls",
+        "Because the trees attracted storms"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the professor, why do some mangroves have pencil-shaped roots?",
+       "options": [
+        "To catch small fish",
+        "To filter salt out of the water",
+        "To hold the trees up in strong winds",
+        "To take in air, since the mud has little oxygen"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How can mangrove roots help build up the shoreline?",
+       "options": [
+        "By growing new trees on the beach",
+        "By trapping sediment",
+        "By turning salt into soil",
+        "By pushing waves back out to sea"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the professor say about mangroves and salt?",
+       "options": [
+        "All species store salt in their trunks.",
+        "Some species get rid of salt through their leaves.",
+        "They release salt to stop other plants from growing.",
+        "They need fresh water to survive."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will the class discuss next time?",
+       "options": [
+        "How concrete seawalls are built",
+        "How successful mangrove replanting projects have been",
+        "How young fish grow in coral reefs",
+        "The history of shrimp farming"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor compare mangroves to a concrete seawall?",
+       "options": [
+        "To argue that seawalls always work better",
+        "To explain how mangrove roots form",
+        "To show that both are often destroyed by storms",
+        "To point out that mangroves can offer extra benefits at a lower cost"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor say, \"What I really want you to notice, though, is the roots themselves\"?",
+       "options": [
+        "To correct a mistake she made earlier in the lecture",
+        "To introduce a topic the class will cover next time",
+        "To suggest that the information about salt is not reliable",
+        "To move attention to the feature that matters most for her main point"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about a coastal community whose mangroves have been removed?",
+       "options": [
+        "It is likely to suffer more damage from storm waves.",
+        "It will have more young fish nearby.",
+        "It will need less protection from storms.",
+        "It will gain new land more quickly."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is the professor's attitude toward replanting mangroves?",
+       "options": [
+        "She sees it as a practical and worthwhile approach.",
+        "She believes it is no longer necessary.",
+        "She doubts that it is cheaper than building seawalls.",
+        "She worries that it will harm young fish."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "I heard the cafeteria has a new menu.",
+       "answer": "Have you tried any of the new dishes yet",
+       "distractor": "trying"
+      },
+      {
+       "context": "I missed the bus this morning.",
+       "answer": "That's why you were late for our study group",
+       "distractor": "lately"
+      },
+      {
+       "context": "Why do you look so worried?",
+       "answer": "My advisor wants to talk about my class schedule",
+       "distractor": "wanting"
+      },
+      {
+       "context": "Can you help me with the math homework tonight?",
+       "answer": "I would be happy to help you with it",
+       "distractor": "happily"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "The registration office moved to a new building.",
+       "answer": "Do you know where the new office is located",
+       "distractor": "does"
+      },
+      {
+       "context": "Professor Lee canceled tomorrow's lab.",
+       "answer": "Did she mention whether the lab would be rescheduled",
+       "distractor": "was"
+      },
+      {
+       "context": "Why did you decide to join the debate club?",
+       "answer": "I wanted to get better at speaking in public",
+       "distractor": "speak"
+      },
+      {
+       "context": "How was the guest lecture yesterday?",
+       "answer": "It was much more interesting than I had expected",
+       "distractor": "most"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "I'm thinking about changing my major to economics.",
+       "answer": "Have you talked to an advisor about how long it would take",
+       "distractor": "taking"
+      },
+      {
+       "context": "The study abroad application is due next week.",
+       "answer": "I wonder whether they still accept letters of recommendation by email",
+       "distractor": "accepting"
+      },
+      {
+       "context": "Did you finish the reading for the seminar?",
+       "answer": "Not yet but I have been meaning to start it all week",
+       "distractor": "meant"
+      },
+      {
+       "context": "Why is the lab closed today?",
+       "answer": "The equipment they ordered last month has not arrived",
+       "distractor": "arriving"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "Your student club ordered 30 custom T-shirts from a local print shop for a charity run the club is organizing. When the shirts arrived, the date of the event was printed as March 14 instead of March 21.",
+    "recipient": "Mr. Patel, the manager of the print shop",
+    "points": [
+     "Explain the problem with the shirts",
+     "Tell him when the event takes place and why the correct date matters",
+     "Ask what the shop can do to fix the problem before the event"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are training to work at the front desk of a science museum. Listen to your manager and repeat what she says.",
+    "sentences": [
+     "Welcome to the City Science Museum.",
+     "Tickets for the planetarium show are sold here.",
+     "The dinosaur exhibit is on the second floor, past the elevators.",
+     "Visitors may leave large bags and coats in the lockers near the entrance.",
+     "Please remember that food and drinks are not allowed in any of the exhibit halls.",
+     "If you would like a guided tour, the next one starts at this desk in about twenty minutes."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Learning new skills",
+    "questions": [
+     "Tell me about a skill you learned recently. How did you learn it?",
+     "Do you prefer to learn new things on your own or with a teacher? Why?",
+     "Some people think schools should teach more practical skills, such as cooking or managing money, instead of some traditional academic subjects. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
