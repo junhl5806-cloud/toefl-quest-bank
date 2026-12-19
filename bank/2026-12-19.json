@@ -1,0 +1,1038 @@
+{
+ "id": "2026-12-19",
+ "date": "2026-12-19",
+ "version": 1,
+ "createdAt": "2026-12-19T09:55:29Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-19T09:55:29Z",
+  "mismatches": 4,
+  "fixed": [
+   "All MCQ, choose and ctw keys matched the blind solve",
+   "W0 5.5 i3: clauses reversible (equipment ordered/installed); replaced with broken-water-pipe item",
+   "W0 3.5 i3: adverb 'usually' movable; replaced with ride-my-bike item (distractor 'rode' after recheck)",
+   "W0 4.5 i1: distractor 'says' also fit; changed to 'told'",
+   "R1 5.5 q0: weakened distractor about refusing books replaced",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "drought",
+    "pos": "n.",
+    "ko": "가뭄",
+    "ex": "A long drought in the 1930s caused crops to fail across the Great Plains."
+   },
+   {
+    "w": "crop",
+    "pos": "n.",
+    "ko": "농작물",
+    "ex": "Farmers grew wheat as their main crop."
+   },
+   {
+    "w": "store",
+    "pos": "v.",
+    "ko": "저장하다",
+    "ex": "A camel stores fat, not water, in its hump."
+   },
+   {
+    "w": "borrow",
+    "pos": "v.",
+    "ko": "빌리다",
+    "ex": "Students can borrow laptops from the library for a few hours."
+   },
+   {
+    "w": "survive",
+    "pos": "v.",
+    "ko": "살아남다, 생존하다",
+    "ex": "Camels can survive for days without drinking water."
+   },
+   {
+    "w": "loss",
+    "pos": "n.",
+    "ko": "손실, 상실",
+    "ex": "The loss of topsoil made the land difficult to farm."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "conserve",
+    "pos": "v.",
+    "ko": "보존하다, 아끼다",
+    "ex": "Desert animals must conserve water to stay alive."
+   },
+   {
+    "w": "adapt",
+    "pos": "v.",
+    "ko": "적응하다",
+    "ex": "Over time, camels adapted to hot and dry environments."
+   },
+   {
+    "w": "efficient",
+    "pos": "adj.",
+    "ko": "효율적인",
+    "ex": "Camel kidneys are very efficient at saving water."
+   },
+   {
+    "w": "cultivate",
+    "pos": "v.",
+    "ko": "경작하다, 재배하다",
+    "ex": "Settlers began to cultivate land that had been grassland for centuries."
+   },
+   {
+    "w": "duration",
+    "pos": "n.",
+    "ko": "기간, 지속 시간",
+    "ex": "The duration of each laptop loan is limited to four hours."
+   },
+   {
+    "w": "density",
+    "pos": "n.",
+    "ko": "밀도",
+    "ex": "Building apartments near train stations increases the density of a neighborhood."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "exacerbate",
+    "pos": "v.",
+    "ko": "악화시키다",
+    "ex": "Plowing up native grasses exacerbated the effects of the drought."
+   },
+   {
+    "w": "arid",
+    "pos": "adj.",
+    "ko": "건조한, 메마른",
+    "ex": "Few large mammals are as well suited to arid regions as the camel."
+   },
+   {
+    "w": "precipitation",
+    "pos": "n.",
+    "ko": "강수(량)",
+    "ex": "Low precipitation over several years left the fields dry and bare."
+   },
+   {
+    "w": "insulate",
+    "pos": "v.",
+    "ko": "단열하다, 차단하다",
+    "ex": "A camel's thick coat insulates it from the heat of the sun."
+   },
+   {
+    "w": "unprecedented",
+    "pos": "adj.",
+    "ko": "전례 없는",
+    "ex": "The dust storms of the 1930s were unprecedented in American history."
+   },
+   {
+    "w": "deplete",
+    "pos": "v.",
+    "ko": "고갈시키다, 소모하다",
+    "ex": "Repeated planting of the same crop can deplete nutrients in the soil."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How camels survive in the desert"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Camels are well known for living in hot, dry deserts. Many people think a camel keeps water in its hump, but the hump is {actu|ally} full of fat. When {fo|od} is hard to find, the camel's {bo|dy} can use this fat for {ene|rgy}. Camels can also go for many {da|ys} without {drin|king}. When they finally find water, they can {dr|ink} a huge amount very {qui|ckly}. Their thick fur {prot|ects} them from the hot sun during the day and keeps them {wa|rm} at night."
+    },
+    "4.5": {
+     "paragraph": "Camels have several adaptations that allow them to survive in harsh desert environments. Contrary to popular belief, their humps do not {st|ore} water; {ins|tead}, they hold fat that can be {conv|erted} into energy when food is {sca|rce}. Camels also {lo|se} very little water. Their {kid|neys} produce highly concentrated urine, and their body {tempe|rature} can rise by several degrees during the day before they {be|gin} to sweat. In {addi|tion}, long eyelashes and nostrils that can {cl|ose} protect them from blowing sand."
+    },
+    "5.5": {
+     "paragraph": "The dromedary camel is well equipped to tolerate the extremes of desert life. Rather than maintaining a constant body temperature, it {all|ows} its temperature to {fluc|tuate} by as much as six degrees Celsius over a {sin|gle} day, which {substa|ntially} reduces the water it would {othe|rwise} lose through sweating. Its red blood cells are oval {rat|her} than round, enabling them to keep {circu|lating} even when the animal is {seve|rely} dehydrated. {Conseq|uently}, a camel can lose about a {qua|rter} of its body weight in water and still recover quickly once it drinks."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Notice",
+    "text": "CAMPUS BOOKSTORE\nEnd-of-Semester Textbook Buyback\n\nSell your used textbooks for cash!\n\nWhen: Monday through Friday of finals week, 10 a.m. to 4 p.m.\nWhere: Bookstore lower level, next to the café\n\nHow it works:\n- Bring your books and your student ID.\n- Books must have all of their pages and no water damage. Highlighting is fine.\n- We pay up to 50% of the new price for books that will be used in classes next semester. Other books may be bought at a lower price for an outside book company.\n- We cannot accept access codes or lab manuals that have been written in.\n\nGet paid in cash, or choose store credit and receive an extra 10%.\n\nQuestions? Email the bookstore at books@campusstore.edu."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the notice?",
+       "options": [
+        "To explain how students can sell their used textbooks",
+        "To advertise new textbooks for next semester",
+        "To tell students about a sale at the café",
+        "To announce that the bookstore is moving"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What must students bring with their books?",
+       "options": [
+        "Their final exam schedule",
+        "Their student ID",
+        "A list of their classes",
+        "A receipt from the bookstore"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Where does the buyback take place?",
+       "options": [
+        "On the lower level of the bookstore, next to the café",
+        "At the student center",
+        "Outside the bookstore entrance",
+        "In the library"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Which book would the bookstore NOT accept?",
+       "options": [
+        "A book with several pages missing",
+        "A book that will not be used next semester",
+        "A book that was bought at another store",
+        "A book with highlighting in it"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is true about books with highlighting?",
+       "options": [
+        "They are sent to an outside company.",
+        "They receive 10% less money.",
+        "They are bought only for store credit.",
+        "They can still be sold."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What happens if a student chooses store credit instead of cash?",
+       "options": [
+        "The student pays no tax on new books.",
+        "The student receives 10% more value.",
+        "The student must use it before finals week.",
+        "The student can sell more than one book."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student sells a book that no professor will use next semester. What will most likely happen?",
+       "options": [
+        "The student will receive less than half of the book's new price.",
+        "The student will receive exactly 50% of the new price.",
+        "The bookstore will keep the book until next semester.",
+        "The student will be paid only in store credit."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "A student plans to buy supplies at the bookstore next semester anyway. Which choice would most likely give her the most value for her books?",
+       "options": [
+        "Taking cash",
+        "Taking store credit",
+        "Removing the highlighting first",
+        "Selling the books after finals week"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the notice most likely mention an outside book company?",
+       "options": [
+        "To suggest a better place to sell lab manuals",
+        "To explain why some books are bought at a lower price",
+        "To show that the bookstore will close early",
+        "To warn students about selling books online"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Dust Bowl",
+    "text": "In the early twentieth century, farmers poured into the southern Great Plains of the United States. Encouraged by high wheat prices and several unusually wet years, they used new tractors to plow millions of acres of native grassland. The deep roots of these prairie grasses had held the soil in place for thousands of years, even during dry periods. Once the grass was removed, little protected the exposed soil.\n\nWhen a severe drought struck in the early 1930s, crops failed and the bare fields dried out. Strong winds then lifted the loose topsoil into enormous clouds of dust. The worst storm, on April 14, 1935, became known as Black Sunday. Some storms carried dust hundreds of miles east, darkening the sky over cities along the Atlantic coast. Thousands of families abandoned their farms, and many moved west to California in search of work.\n\nThe disaster led to lasting changes in how Americans managed land. In 1935, Congress created the Soil Conservation Service, which taught farmers to plow along the natural curves of hills, rotate crops, and plant rows of trees to slow the wind. These methods did not end droughts, but they made later dry periods far less destructive."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "The history of wheat farming in California",
+        "How tractors were invented in the twentieth century",
+        "The causes and effects of the Dust Bowl and how people responded to it",
+        "Why cities on the Atlantic coast grew quickly in the 1930s"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, why did farmers plow the grassland?",
+       "options": [
+        "The native grasses were killing their animals.",
+        "They wanted to stop the soil from blowing away.",
+        "The government ordered them to grow more food.",
+        "Wheat prices were high and several years had been wet."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what happened on April 14, 1935?",
+       "options": [
+        "The worst dust storm took place.",
+        "The drought finally ended.",
+        "Farmers began moving to the Great Plains.",
+        "Congress created a new government agency."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"severe\" in the passage is closest in meaning to",
+       "options": [
+        "very short",
+        "very serious",
+        "expected",
+        "sudden"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what did many families who left their farms do?",
+       "options": [
+        "They returned to farming after one year.",
+        "They moved to cities on the Atlantic coast.",
+        "They moved west to California to find work.",
+        "They started working for the Soil Conservation Service."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention the deep roots of the prairie grasses?",
+       "options": [
+        "To explain why removing the grass left the soil unprotected",
+        "To show that the grasses were difficult for tractors to plow",
+        "To describe the kind of food that cattle ate on the plains",
+        "To suggest that farmers should have grown grass instead of wheat"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 1 about dry periods before the grassland was plowed?",
+       "options": [
+        "They happened more often than in the 1930s.",
+        "They forced earlier farmers to leave the region.",
+        "They did not cause soil to blow away on a large scale.",
+        "They were the main reason wheat prices were high."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, the Soil Conservation Service taught farmers all of the following EXCEPT",
+       "options": [
+        "plowing along the curves of hills",
+        "rotating their crops",
+        "planting rows of trees to slow the wind",
+        "building canals to bring water to their fields"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"abandoned\" in the passage is closest in meaning to",
+       "options": [
+        "sold",
+        "divided",
+        "repaired",
+        "left behind"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the author mention cities along the Atlantic coast?",
+       "options": [
+        "To compare the weather in the East and the West",
+        "To show where wheat from the plains was sold",
+        "To explain where most farm families moved",
+        "To show how far the dust from some storms traveled"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of paragraph 1?",
+       "options": [
+        "To show that the Great Plains had always been too dry for farming",
+        "To describe the daily lives of farmers in the early twentieth century",
+        "To argue that tractors should not have been used on the plains",
+        "To explain how human activity made the land vulnerable before the drought arrived"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from the passage? \"These methods did not end droughts, but they made later dry periods far less destructive.\"",
+       "options": [
+        "Later droughts were more destructive because farmers stopped using the methods.",
+        "The methods ended droughts and made dry periods less common.",
+        "Although the methods could not prevent droughts, they reduced the damage that later droughts caused.",
+        "The methods were designed to end droughts, but they failed completely."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best describes the author's view of the causes of the Dust Bowl?",
+       "options": [
+        "Both natural conditions and farming practices contributed to it.",
+        "Its causes are still unknown to historians.",
+        "It was caused mainly by the government's policies.",
+        "It was caused entirely by an unusual drought."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"exposed\" in the passage is closest in meaning to",
+       "options": [
+        "distant",
+        "fertile",
+        "uncovered",
+        "damp"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the farmers who plowed the grassland in the 1910s and 1920s?",
+       "options": [
+        "They did not expect drier conditions to return.",
+        "They knew how to plow along the curves of hills.",
+        "They planned to move to California eventually.",
+        "They had already experienced several dust storms."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I took it yesterday.",
+        "Yes, I'll take two.",
+        "The seat is blue.",
+        "No, go ahead and sit down."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "What time does the library close tonight?",
+       "options": [
+        "It's a big library.",
+        "I closed the book.",
+        "Last night was fun.",
+        "At ten, I think."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Did you finish the reading for today?",
+       "options": [
+        "Almost. I have two pages left.",
+        "I will finish it last week.",
+        "The reading room is upstairs.",
+        "Today is Tuesday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Would you like some coffee?",
+       "options": [
+        "Yes, please. Just a little milk.",
+        "I'd like a coffee table.",
+        "I made it last night.",
+        "Coffee grows in warm places."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your trip home?",
+       "options": [
+        "Home is where I live.",
+        "I tripped on the stairs.",
+        "Great, but the flight was really long.",
+        "I'm going home next month."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my calculator anywhere.",
+       "options": [
+        "Did you check your backpack?",
+        "I found it calculating.",
+        "Anywhere is fine with me.",
+        "Calculators are expensive."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why don't we study together for the quiz?",
+       "options": [
+        "I studied together yesterday.",
+        "Good idea. How about after lunch?",
+        "Quizzes are usually short.",
+        "Because the quiz is together."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Has the bus already left?",
+       "options": [
+        "Yes, about five minutes ago.",
+        "It leaves me alone.",
+        "The bus is very big.",
+        "I'll leave the bus at home."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "The professor moved the exam to Thursday.",
+       "options": [
+        "She is moving to a new office.",
+        "Professors give a lot of exams.",
+        "I'll move to Thursday.",
+        "Great, that gives us two more days to study."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Do you mind if I open the window?",
+       "options": [
+        "I'll open my mind.",
+        "I don't mind the door.",
+        "The window is made of glass.",
+        "Not at all. It's warm in here."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm totally swamped with work this week.",
+       "options": [
+        "The swamp is near the lake.",
+        "Do you want to push our meeting to next week, then?",
+        "Work is where I go.",
+        "I'll be swamped next year."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "You might want to double-check those numbers.",
+       "options": [
+        "I want more numbers.",
+        "I checked two numbers.",
+        "Why? Did I make a mistake?",
+        "Doubles are my favorite."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Count me in for the hike on Sunday.",
+       "options": [
+        "Sunday comes after Saturday.",
+        "Great! We're meeting at eight.",
+        "The hike was long last Sunday.",
+        "I counted to Sunday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I wouldn't say no to a short break.",
+       "options": [
+        "Short breaks are in the morning.",
+        "I didn't say anything.",
+        "Me neither. Let's take ten minutes.",
+        "The break was broken."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "That presentation went right over my head.",
+       "options": [
+        "Was it on the ceiling?",
+        "I'll present it over there.",
+        "Me too. The graphs were really confusing.",
+        "My head hurts every morning."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Making an appointment at the writing center",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi, welcome to the Writing Center. How can I help you?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hi. I'd like to make an appointment with a tutor. I have a history paper due next Friday, and I'm not sure my argument is clear."
+     },
+     {
+      "speaker": "Man",
+      "text": "Sure. Have you used the center before?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "No, this is my first time. Do I need to bring anything?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Bring a printed copy of your draft and the assignment instructions from your professor. Sessions last forty-five minutes, so tutors usually focus on one or two main issues."
+     },
+     {
+      "speaker": "Woman",
+      "text": "OK. Can the tutor also fix my grammar? English is my second language, and I make a lot of small mistakes."
+     },
+     {
+      "speaker": "Man",
+      "text": "Tutors won't edit the paper for you, but they'll point out patterns in your mistakes so you can correct them yourself."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That actually sounds more useful. When is the earliest opening?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Let me check. There's a slot tomorrow at two, or Wednesday at eleven."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Tomorrow I have a lab until three. Wednesday works, but my draft won't be finished by then."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's fine. Tutors can help at any stage, even if you only have an outline. Just bring whatever you have."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Great. Then Wednesday at eleven, please."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the Writing Center?",
+       "options": [
+        "To make an appointment to get help with a paper",
+        "To ask about a history class",
+        "To apply for a job as a tutor",
+        "To return a book she borrowed"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man tell the woman to bring?",
+       "options": [
+        "A letter from her professor",
+        "A list of her grammar mistakes",
+        "A copy of her draft and the assignment instructions",
+        "Her student ID and a notebook"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When will the woman's appointment be?",
+       "options": [
+        "Wednesday at eleven",
+        "Next Friday",
+        "Tomorrow at three",
+        "Tomorrow at two"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why can't the woman come to the appointment tomorrow?",
+       "options": [
+        "The center is closed tomorrow.",
+        "Her paper is due tomorrow.",
+        "She has a history exam.",
+        "She has a lab at that time."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man say about grammar?",
+       "options": [
+        "Grammar help is only for students who speak English as a first language.",
+        "Tutors help students notice patterns in their mistakes rather than editing.",
+        "Tutors do not discuss grammar at all.",
+        "Tutors correct every grammar mistake in a paper."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the woman worried about when she chooses Wednesday?",
+       "options": [
+        "Her draft will not be finished by then.",
+        "The tutor will not know about history.",
+        "She will be late for her lab.",
+        "The session will be too short."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man mention that sessions last forty-five minutes?",
+       "options": [
+        "To explain why the earliest opening is on Wednesday",
+        "To suggest that the woman book two sessions",
+        "To warn her that she must arrive early",
+        "To explain why tutors usually focus on only a few main issues"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the woman's attitude toward the way tutors handle grammar?",
+       "options": [
+        "She is disappointed that tutors will not fix her mistakes.",
+        "She doubts that it will improve her writing.",
+        "She thinks it is suitable only for longer papers.",
+        "She thinks it will be more helpful than having her paper edited."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man imply about an unfinished draft?",
+       "options": [
+        "It will make the session shorter.",
+        "It is not a reason to wait before getting help.",
+        "Tutors will only look at the outline.",
+        "It should be finished before a student books a session."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "New laptop lending service",
+    "speaker": "Library staff member",
+    "gender": "woman",
+    "text": "Good afternoon, everyone. This is an announcement from the main library. Starting next Monday, students will be able to borrow laptops from the service desk on the first floor. Laptops can be checked out for up to four hours at a time, and you'll need to show your student ID. Each laptop has the same software as the computers in the campus labs, including statistics and design programs. Please note that laptops must stay inside the library building. If you take one outside, an alarm will sound at the exit. Laptops returned late will result in a fine of five dollars per hour, and anyone who returns a laptop late three times will lose borrowing privileges for the rest of the semester. To see how many laptops are available, visit the library website, which updates every fifteen minutes. Thank you."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A change in the library's hours",
+        "A new service for borrowing laptops",
+        "New computers in the campus labs",
+        "A sale on laptops at the bookstore"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What do students need to show to borrow a laptop?",
+       "options": [
+        "A letter from a professor",
+        "A receipt",
+        "Their student ID",
+        "Their class schedule"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Where can students use the laptops?",
+       "options": [
+        "Only inside the library building",
+        "Anywhere on campus",
+        "Only in the campus labs",
+        "At home for one night"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "How long can a student keep a laptop at one time?",
+       "options": [
+        "Until the end of the day",
+        "For three days",
+        "Up to four hours",
+        "Up to fifteen minutes"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will happen if a student carries a laptop out of the library?",
+       "options": [
+        "An alarm will sound at the exit.",
+        "The website will show the student's name.",
+        "The student will have to pay for a new laptop.",
+        "The laptop will stop working."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the speaker mention the library website?",
+       "options": [
+        "So students can check how many laptops are available",
+        "So students can download design software",
+        "So students can pay their fines online",
+        "So students can reserve a laptop a week ahead"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student returns a laptop two hours after it was due. What will happen?",
+       "options": [
+        "The student will pay a five-dollar fine.",
+        "The student will pay a ten-dollar fine.",
+        "Nothing will happen because it is the first time.",
+        "The student will lose borrowing privileges for the semester."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the speaker mention the software on the laptops?",
+       "options": [
+        "To show that students can do the same work on them as on lab computers",
+        "To explain why the laptops are only lent for four hours",
+        "To warn students that some programs are not available",
+        "To explain why the laptops cannot leave the library"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about a student who has returned laptops late on three occasions?",
+       "options": [
+        "The student must ask a librarian for special permission each time.",
+        "The student must pay double fines in the future.",
+        "The student can borrow laptops only for one hour.",
+        "The student cannot borrow a laptop again until the next semester."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it at the coffee shop",
+       "distractor": "leave"
+      },
+      {
+       "context": "Are you coming to the party tonight?",
+       "answer": "I can't because I have to work late",
+       "distractor": "working"
+      },
+      {
+       "context": "What did you do last weekend?",
+       "answer": "I visited my grandparents and helped them clean their garden",
+       "distractor": "visit"
+      },
+      {
+       "context": "How do you get to class every day?",
+       "answer": "I ride my bike because it is faster than walking",
+       "distractor": "rode"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why were you late for the meeting?",
+       "answer": "The train I was on stopped for twenty minutes",
+       "distractor": "stopping"
+      },
+      {
+       "context": "What did your advisor tell you?",
+       "answer": "She said I should take statistics before my third year",
+       "distractor": "told"
+      },
+      {
+       "context": "Have you decided where to live next year?",
+       "answer": "I'm thinking about sharing an apartment with two friends",
+       "distractor": "share"
+      },
+      {
+       "context": "How was the new restaurant downtown?",
+       "answer": "It was much better than I had expected it to be",
+       "distractor": "expecting"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why did you drop the chemistry course?",
+       "answer": "I realized it would take more time than I could give",
+       "distractor": "realizing"
+      },
+      {
+       "context": "What surprised you most about the documentary?",
+       "answer": "I never knew how much water it takes to grow cotton",
+       "distractor": "knowing"
+      },
+      {
+       "context": "Did the committee approve your proposal?",
+       "answer": "They asked me to revise the budget before they make a decision",
+       "distractor": "revision"
+      },
+      {
+       "context": "Why is the lab closed today?",
+       "answer": "They need a few hours to fix a broken water pipe",
+       "distractor": "fixing"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Alvarez",
+    "course": "Urban Studies",
+    "question": "As cities grow, some planners argue that the best way to provide more housing is to allow taller apartment buildings near train and bus stations, even in neighborhoods that now have mostly single-family homes. Others believe this changes the character of those neighborhoods too much. What is your view, and why?",
+    "posts": [
+     {
+      "name": "Jordan",
+      "text": "I support building taller apartments near transit. Housing costs keep rising because there simply aren't enough homes. If more people live within walking distance of a train station, fewer of them need cars, which means less traffic and pollution. Neighborhoods have always changed over time, and adding new neighbors is not a bad thing."
+     },
+     {
+      "name": "Priya",
+      "text": "I understand the need for housing, but I think it should be added more gradually. Long-time residents chose their neighborhoods for a reason, and a ten-story building next to small houses can block sunlight and create parking problems. Cities could build on empty lots and old shopping centers instead, where new construction would bother fewer people."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Returning an item at a clothing store",
+    "sentences": [
+     "I'd like to return this sweater.",
+     "Do you have your receipt with you?",
+     "You can get a refund or exchange it for something else.",
+     "We have the same sweater in a larger size if you'd like.",
+     "Refunds go back to your original card and usually take three to five business days.",
+     "Items bought on sale can only be exchanged, so please check the sign before you buy next time."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Exercise and staying active",
+    "questions": [
+     "What kinds of physical activity do you enjoy, and how often do you do them?",
+     "Tell me about a time when you started a new sport or exercise routine. How did it go?",
+     "Some people think schools and workplaces should give people time during the day to exercise. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
