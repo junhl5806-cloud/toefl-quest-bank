@@ -1,0 +1,1058 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "version": 1,
+ "createdAt": "2026-12-20T09:53:56Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-20T09:55:26Z",
+  "mismatches": 0,
+  "fixed": [
+   "All MCQ, choose, ctw and build keys matched the blind solve (0 key mismatches)",
+   "R1 5.5 q1: options used 'She' for supervisor of unstated gender; changed to 'The supervisor'",
+   "W0 3.5 i0: first/second chapter reversible; replaced with ten-pages-left item",
+   "W0 3.5 i2: alternate order possible; replaced with not-sure-so-check item",
+   "W0 5.5 i3: distractor 'expecting' also fit; changed to 'expectation'",
+   "L0 4.5 i1: shift-switching overlapped R1 memo; replaced with holding-the-door item",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "reflect",
+    "pos": "v.",
+    "ko": "반사하다; 반영하다",
+    "ex": "Raindrops reflect sunlight back toward the viewer."
+   },
+   {
+    "w": "customer",
+    "pos": "n.",
+    "ko": "고객, 손님",
+    "ex": "Each customer could walk through the store without buying anything."
+   },
+   {
+    "w": "display",
+    "pos": "n.",
+    "ko": "진열, 전시",
+    "ex": "The store arranged its newest coats in a large window display."
+   },
+   {
+    "w": "familiar",
+    "pos": "adj.",
+    "ko": "익숙한, 친숙한",
+    "ex": "People often prefer songs that sound familiar."
+   },
+   {
+    "w": "shift",
+    "pos": "n.",
+    "ko": "교대 근무 (시간)",
+    "ex": "She works a four-hour shift at the library desk every Monday."
+   },
+   {
+    "w": "request",
+    "pos": "v.",
+    "ko": "요청하다",
+    "ex": "Students must request a schedule change at least two days in advance."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "exposure",
+    "pos": "n.",
+    "ko": "노출",
+    "ex": "Repeated exposure to a brand can make people trust it more."
+   },
+   {
+    "w": "preference",
+    "pos": "n.",
+    "ko": "선호, 더 좋아함",
+    "ex": "Participants showed a clear preference for the words they had seen before."
+   },
+   {
+    "w": "retail",
+    "pos": "n.",
+    "ko": "소매(업)",
+    "ex": "Department stores transformed the retail industry in the nineteenth century."
+   },
+   {
+    "w": "fixed",
+    "pos": "adj.",
+    "ko": "고정된, 정해진",
+    "ex": "Fixed prices meant that customers no longer had to bargain."
+   },
+   {
+    "w": "refraction",
+    "pos": "n.",
+    "ko": "굴절",
+    "ex": "Refraction causes light to bend as it passes from air into water."
+   },
+   {
+    "w": "revise",
+    "pos": "v.",
+    "ko": "수정하다, 고치다",
+    "ex": "The supervisor revised the procedure for swapping shifts."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "disperse",
+    "pos": "v.",
+    "ko": "분산시키다, (빛을) 분광하다",
+    "ex": "A glass prism can disperse white light into a band of colors."
+   },
+   {
+    "w": "merchandise",
+    "pos": "n.",
+    "ko": "상품, 물품",
+    "ex": "The store displayed its merchandise in separate departments."
+   },
+   {
+    "w": "haggle",
+    "pos": "v.",
+    "ko": "(값을) 흥정하다",
+    "ex": "In many traditional markets, buyers still haggle over prices."
+   },
+   {
+    "w": "affinity",
+    "pos": "n.",
+    "ko": "친밀감, 호감",
+    "ex": "Repeated contact can create an affinity for something that once seemed strange."
+   },
+   {
+    "w": "ostensibly",
+    "pos": "adv.",
+    "ko": "표면상으로, 겉보기에는",
+    "ex": "The ad was ostensibly informative, but its real goal was to build familiarity."
+   },
+   {
+    "w": "inconspicuous",
+    "pos": "adj.",
+    "ko": "눈에 띄지 않는",
+    "ex": "The images were flashed so briefly that they remained inconspicuous to viewers."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How rainbows form"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "A rainbow is a curve of colors that we sometimes see in the sky. It usually {app|ears} when the sun is {shi|ning} behind you and rain is {fal|ling} in front of you. Sunlight looks white, but it is {rea|lly} a mix of many {col|ors}. When light {ent|ers} a drop of rain, it {be|nds}. Each color bends a {lit|tle} differently, so the colors {spr|ead} apart. The light then bounces off the back of the drop and comes {ba|ck} to your eyes."
+    },
+    "4.5": {
+     "paragraph": "Rainbows form when sunlight interacts with raindrops in the air. Although sunlight appears white, it {actu|ally} contains a full range of {col|ors}. As light {pas|ses} from air into a {rain|drop}, it slows down and {be|nds}, a process called refraction. Because each color bends by a {slig|htly} different amount, the colors {sepa|rate}. The light then {refl|ects} off the back of the drop and bends again as it {lea|ves}. This is why rainbows are only {vis|ible} when the sun is behind the observer."
+    },
+    "5.5": {
+     "paragraph": "A rainbow is an optical phenomenon produced by the interaction of sunlight with countless suspended water droplets. When white light {ent|ers} a droplet, it is {refr|acted}, and because the degree of bending {dep|ends} on wavelength, the light {disp|erses} into its {comp|onent} colors. The light is then {refl|ected} internally before {exi|ting} the droplet at an angle of {rou|ghly} forty-two degrees for red light. Consequently, a rainbow can only be {obse|rved} when the sun lies {dire|ctly} behind the viewer."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Memo",
+    "text": "To: All Student Employees, Hartwell Library Circulation Desk\nFrom: Dana Ruiz, Circulation Supervisor\nDate: January 5\nSubject: New shift-swap procedure\n\nStarting January 12, all shift swaps must be requested through the online scheduling system instead of the paper binder at the desk. To swap a shift, post it in the system at least 48 hours before it begins. Another employee can then accept it, but the swap is not final until I approve it. You will receive an email once it has been approved.\n\nIf you need to give up a shift with less than 48 hours' notice because of illness or an emergency, call the desk directly at extension 4410. Please do not text other employees to cover for you.\n\nRemember that you are still responsible for any shift you posted until the swap is approved."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the memo?",
+       "options": [
+        "To announce new library opening hours",
+        "To remind employees about a staff meeting",
+        "To explain a new way to swap work shifts",
+        "To ask students to apply for library jobs"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Starting January 12, how should employees request a shift swap?",
+       "options": [
+        "By writing in the paper binder at the desk",
+        "By sending text messages to other employees",
+        "By visiting the supervisor's office",
+        "Through the online scheduling system"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will employees receive after a swap is approved?",
+       "options": [
+        "An email",
+        "A phone call from the desk",
+        "A text message from a coworker",
+        "A new paper schedule"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the memo, when must a shift be posted for a regular swap?",
+       "options": [
+        "At least one week before the shift begins",
+        "At least 48 hours before the shift begins",
+        "On the same day as the shift",
+        "Any time before the end of the month"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What should an employee who suddenly becomes sick a few hours before a shift do?",
+       "options": [
+        "Write a note in the paper binder",
+        "Post the shift in the online system",
+        "Text a coworker to cover the shift",
+        "Call the circulation desk directly"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the paper binder at the desk?",
+       "options": [
+        "It will be moved to the supervisor's office.",
+        "It is where approved swaps are recorded.",
+        "It lists the phone numbers of all employees.",
+        "It will no longer be used to request swaps after January 12."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "An employee posts a shift on Monday, and a coworker accepts it on Tuesday. The supervisor has not approved the swap when the shift begins. According to the memo, who is responsible for working the shift?",
+       "options": [
+        "The coworker who accepted the shift",
+        "The circulation supervisor",
+        "No one, because the swap was accepted",
+        "The employee who posted the shift"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the supervisor most likely ask employees not to text one another for last-minute coverage?",
+       "options": [
+        "The supervisor does not know the employees' phone numbers.",
+        "The supervisor believes texting is too expensive for students.",
+        "The supervisor wants all schedule changes to go through official channels.",
+        "The supervisor wants employees to work as many shifts as possible."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which situation should be handled by calling extension 4410?",
+       "options": [
+        "An employee wants to accept a shift posted by a coworker.",
+        "An employee wants to give away a shift that starts in five days.",
+        "An employee wants to find out how the online system works.",
+        "An employee wakes up with a fever two hours before her shift."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "How Department Stores Changed Shopping",
+    "text": "Before the middle of the nineteenth century, shopping in most cities was a slow and personal activity. Customers visited small shops that each specialized in a single type of product, such as cloth, hats, or gloves. Prices were rarely marked, so buyers were expected to haggle with the shopkeeper, and anyone who entered a shop was generally expected to make a purchase.\n\nThe department store changed these habits. Large stores that opened in Paris, London, and New York gathered many kinds of merchandise under one roof and organized them into separate departments. Most importantly, they introduced fixed prices clearly printed on tags. Because no bargaining was needed, the stores could hire large numbers of clerks without special sales skills, and they could earn profits by selling great quantities of goods at modest prices rather than a few items at high prices.\n\nDepartment stores also encouraged people simply to look. Goods were arranged in attractive displays, and customers were invited to browse without any obligation to buy. Some stores even allowed customers to return items they no longer wanted. In this way, the department store turned shopping from a necessary errand into a leisure activity, a change that still shapes how stores operate today."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How clerks were trained in the nineteenth century",
+        "Why small shops sold only one kind of product",
+        "Why prices rose quickly in large cities",
+        "How department stores changed the way people shopped"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, what did buyers usually do in small shops?",
+       "options": [
+        "Read the prices printed on tags",
+        "Return items they no longer wanted",
+        "Bargain with the shopkeeper over the price",
+        "Look around without buying anything"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what did department stores introduce?",
+       "options": [
+        "Higher prices for most goods",
+        "Fixed prices printed on tags",
+        "Shops that sold only one product",
+        "Special sales training for clerks"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"modest\" in the passage is closest in meaning to",
+       "options": [
+        "reasonable",
+        "changing",
+        "famous",
+        "shy"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, what were customers invited to do?",
+       "options": [
+        "Bargain with the clerks",
+        "Make their own displays",
+        "Look at goods without having to buy them",
+        "Shop in only one department"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention cloth, hats, and gloves in paragraph 1?",
+       "options": [
+        "To show which goods were the most expensive",
+        "To give examples of products sold by specialized shops",
+        "To explain what department stores refused to sell",
+        "To describe items that customers often returned"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why could department stores hire many clerks without special sales skills?",
+       "options": [
+        "Customers chose and wrapped goods themselves.",
+        "The clerks did not have to bargain over prices.",
+        "The clerks were trained by small shopkeepers.",
+        "The stores sold only a few simple products."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"obligation\" in the passage is closest in meaning to",
+       "options": [
+        "reward",
+        "chance",
+        "desire",
+        "requirement"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred from paragraph 1 about small shops before the department store?",
+       "options": [
+        "They employed large numbers of clerks.",
+        "Customers rarely went inside just to look around.",
+        "They allowed customers to return items freely.",
+        "They usually sold goods at very low prices."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, how did department stores earn profits?",
+       "options": [
+        "By charging customers to enter the store",
+        "By selling large quantities of goods at modest prices",
+        "By selling a few expensive items to wealthy buyers",
+        "By raising prices during busy seasons"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the function of paragraph 1 in the passage as a whole?",
+       "options": [
+        "It compares shopping in Paris, London, and New York.",
+        "It describes the situation that department stores later changed.",
+        "It explains why department stores eventually failed.",
+        "It argues that small shops offered better service."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2: \"Because no bargaining was needed, the stores could hire large numbers of clerks without special sales skills, and they could earn profits by selling great quantities of goods at modest prices rather than a few items at high prices.\"",
+       "options": [
+        "Stores earned more by selling expensive items than by hiring many skilled clerks.",
+        "Clerks without sales skills forced stores to lower their prices and sell more goods.",
+        "Fixed prices let stores use ordinary clerks and profit from selling many goods cheaply.",
+        "Because clerks could not bargain, stores sold fewer goods but at higher prices."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"leisure\" in the passage is closest in meaning to",
+       "options": [
+        "public duty",
+        "careful planning",
+        "hard work",
+        "free-time enjoyment"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The author's use of the word \"even\" in paragraph 3 suggests that allowing returns was",
+       "options": [
+        "unpopular with customers",
+        "common in small shops",
+        "required by law",
+        "unusual at the time"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the author end the passage with the phrase \"a change that still shapes how stores operate today\"?",
+       "options": [
+        "To suggest that the department store's influence has lasted to the present",
+        "To criticize stores for encouraging people to shop too much",
+        "To argue that modern stores should return to older methods",
+        "To introduce a new topic about online shopping"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "I went to a library yesterday.",
+        "Tonight is a nice night.",
+        "Yes, I closed the book."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you help me carry these boxes to my car?",
+       "options": [
+        "I bought a new car last year.",
+        "Sure, which ones should I take?",
+        "My car is blue.",
+        "These boxes were carried yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your chemistry exam this morning?",
+       "options": [
+        "The morning is very cold.",
+        "Chemistry is a kind of science.",
+        "Better than I expected, actually.",
+        "I will study chemistry tomorrow morning."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is anyone sitting in this seat?",
+       "options": [
+        "This seat is a chair.",
+        "I sat there last week.",
+        "Yes, I'm sitting tomorrow.",
+        "No, go ahead and take it."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where can I buy a parking permit?",
+       "options": [
+        "At the transportation office in the student center.",
+        "Yes, I can buy it.",
+        "I parked my car over there.",
+        "Permits are buying a lot."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "My student ID has my photo on it.",
+        "I found my ID card last year.",
+        "Anywhere is fine with me.",
+        "Did you check your jacket pocket?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you mind holding the door for me?",
+       "options": [
+        "Yes, I minded the door.",
+        "The door is made of wood.",
+        "Not at all. Here you go.",
+        "I held the door yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "The printer in the computer lab is out of paper again.",
+       "options": [
+        "I'll let the front desk know.",
+        "Paper is made from trees.",
+        "The lab has many computers.",
+        "I printed my paper last night."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Have you decided which classes to take next semester?",
+       "options": [
+        "Not yet. I'm still comparing a few options.",
+        "Yes, the classroom is next door.",
+        "I'm deciding to take the bus.",
+        "The classes were decided by the semester."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why don't we study together before the quiz?",
+       "options": [
+        "Because the quiz was easy.",
+        "We don't study why.",
+        "The quiz has ten questions.",
+        "Good idea. How about tomorrow afternoon?"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm totally swamped with work this week.",
+       "options": [
+        "The swamp was full of water.",
+        "Then let's push our meeting to next week.",
+        "I like swimming, too.",
+        "Work is a good place to be."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "The charger happened yesterday.",
+        "I'm glad you have a charger.",
+        "Sorry, I left mine at home.",
+        "Spare time is important."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I could've sworn the seminar was in Room 210.",
+       "options": [
+        "The seminar is very interesting.",
+        "It was, but they moved it this week.",
+        "Please don't swear in class.",
+        "I will be in Room 210 last week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Mind if I pick your brain about the internship application?",
+       "options": [
+        "Sure, what do you want to know?",
+        "My brain is tired today.",
+        "Internships are mostly unpaid.",
+        "I picked up the apples yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "That lecture went right over my head.",
+       "options": [
+        "Yes, the ceiling is very high.",
+        "The lecture will be over at noon.",
+        "Same here. Want to go over the notes together?",
+        "I'll go over your head next time."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Rescheduling a final presentation",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi, Professor Lin. Do you have a minute? I wanted to ask about my final presentation."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Of course, Marcus. You're scheduled for next Thursday, right?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, and that's the problem. I just found out I have a regional debate tournament that day, and I'm one of only two people representing our team."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I see. Well, I'd rather not move you to a later date, because I need to submit final grades the following Monday."
+     },
+     {
+      "speaker": "Man",
+      "text": "Actually, I was hoping to go earlier. Is there any chance I could present this Tuesday instead?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Tuesday already has four presentations, so the class would run over time. But Angela told me she'd be willing to trade with someone. She's presenting on Wednesday."
+     },
+     {
+      "speaker": "Man",
+      "text": "Wednesday would work fine. Should I talk to her directly?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, please do. If she agrees, send me an email with both of your names so I can update the schedule."
+     },
+     {
+      "speaker": "Man",
+      "text": "I will. Will my grade be affected, since I'll have one less day to prepare?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Not at all. But make sure your slides are uploaded by Tuesday night, the same as everyone else."
+     },
+     {
+      "speaker": "Man",
+      "text": "Got it. Thanks so much for being flexible."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to see the woman?",
+       "options": [
+        "To ask for help with his slides",
+        "To ask about his final grade",
+        "To change the date of his presentation",
+        "To invite her to a debate tournament"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why can't the man present on Thursday?",
+       "options": [
+        "He has not finished his slides.",
+        "He will be visiting his family.",
+        "He has a debate tournament that day.",
+        "He has another exam that day."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the woman ask the man to do if Angela agrees to trade?",
+       "options": [
+        "Send her an email with both of their names",
+        "Present on Thursday as planned",
+        "Talk to the other debate team member",
+        "Upload his slides on Monday"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why doesn't the woman want to move the man's presentation to a later date?",
+       "options": [
+        "She will be away at a conference.",
+        "No classroom is available after Thursday.",
+        "Other students have already asked for later dates.",
+        "She has to submit final grades the following Monday."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why can't the man present on Tuesday?",
+       "options": [
+        "The woman will not be on campus that day.",
+        "Angela has already taken that day.",
+        "Too many presentations are already scheduled that day.",
+        "The man has a debate practice on Tuesday."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the woman say about the man's grade?",
+       "options": [
+        "It will depend on Angela's decision.",
+        "It will be lowered slightly.",
+        "It will not be affected by the change.",
+        "It will be given after the tournament."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about Angela?",
+       "options": [
+        "She is a student in the woman's class.",
+        "She has already finished her presentation.",
+        "She is a member of the man's debate team.",
+        "She is the woman's teaching assistant."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man mention that he is one of only two people representing his team?",
+       "options": [
+        "To suggest that Angela could take his place",
+        "To ask the woman to watch the tournament",
+        "To show that he is a strong public speaker",
+        "To explain why he cannot skip the tournament"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the woman imply when she says \"the same as everyone else\"?",
+       "options": [
+        "The man should prepare a shorter presentation.",
+        "All students must present on the same day.",
+        "The man will not get extra time to upload his slides.",
+        "Everyone in the class will receive the same grade."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "The Mere Exposure Effect",
+    "gender": "woman",
+    "text": "Today I want to talk about something called the mere exposure effect. It's a simple idea: people tend to develop a preference for things just because they are familiar with them. In the late 1960s, the psychologist Robert Zajonc ran a series of studies that showed this clearly. In one study, he showed people made-up words that looked like they might come from a foreign language. Some words were shown only once, and others were shown many times. Afterward, participants were asked to guess whether each word had a good or bad meaning. Words they had seen more often were rated as more positive, even though none of the words actually meant anything.\n\nLater research found something even more surprising. The effect can happen even when people don't consciously remember seeing something. In some experiments, images were flashed so quickly that participants couldn't say they had seen them. Yet when they were later asked which images they liked, they still tended to choose the ones that had been flashed.\n\nNow, why does this matter outside the lab? Think about advertising. A company may repeat the same short ad again and again, not to give you new information, but simply to make its brand feel familiar. The same thing happens with music. A song you didn't care for the first time can grow on you after you hear it a dozen times.\n\nThere is a limit, though. If the exposure goes on too long, people can get bored, and their liking may actually decrease. So familiarity helps, but only up to a point."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "How memory gets worse over time",
+        "How to learn words in a foreign language",
+        "Why some advertisements are too long",
+        "Why people tend to like things that are familiar"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "In Zajonc's study, how did people rate the words they had seen many times?",
+       "options": [
+        "As harder to pronounce",
+        "As coming from a real language",
+        "As having more positive meanings",
+        "As having more negative meanings"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the professor mention hearing a song many times?",
+       "options": [
+        "To explain how songs are written",
+        "To show that people dislike popular music",
+        "To describe a famous experiment",
+        "To give an everyday example of the effect"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, what can happen if exposure goes on too long?",
+       "options": [
+        "People may like the thing even more.",
+        "People may want to buy the thing.",
+        "People may begin to like the thing less.",
+        "People may forget the thing completely."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What was special about the words used in Zajonc's study?",
+       "options": [
+        "They were made up and had no real meaning.",
+        "They were taken from a real foreign language.",
+        "They were shown only once to each person.",
+        "They were all names of products."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What surprising finding does the professor describe?",
+       "options": [
+        "People remember flashed images better than words.",
+        "People prefer images that they see only once.",
+        "The effect can occur even when people do not remember seeing something.",
+        "The effect works only with words, not images."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, why might a company repeat the same short ad?",
+       "options": [
+        "To reduce the cost of advertising",
+        "To give customers new information each time",
+        "To make people bored with other brands",
+        "To make its brand feel familiar"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor mean when she says, \"familiarity helps, but only up to a point\"?",
+       "options": [
+        "Familiarity matters more for music than for advertising.",
+        "Familiar things are always liked more than new things.",
+        "Repeated exposure increases liking only until people become bored.",
+        "People need to see something at least a dozen times to like it."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor describe the experiment with flashed images?",
+       "options": [
+        "To show that the effect does not depend on conscious awareness",
+        "To question the results of Zajonc's earlier studies",
+        "To show that people quickly forget what they see",
+        "To explain why images work better than words in advertising"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from the lecture about repetitive advertising?",
+       "options": [
+        "It works only for products people already like.",
+        "It mostly fails because people become bored at once.",
+        "It may be effective even if it provides little new information.",
+        "It is effective only when the ads are very long."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the professor say, \"Now, why does this matter outside the lab?\"",
+       "options": [
+        "To move from research findings to real-world applications",
+        "To introduce a criticism of Zajonc's methods",
+        "To ask students to design their own experiment",
+        "To suggest that the research findings are not useful"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which situation best illustrates the limit of the effect that the professor describes?",
+       "options": [
+        "A person rates a made-up word as positive after seeing it often.",
+        "A person dislikes a song the first time but likes it after hearing it several times.",
+        "A person chooses a familiar brand of cereal over a new one.",
+        "A person who liked a new song grows tired of it after hearing it constantly for weeks."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you finish the reading for tomorrow's class?",
+       "answer": "I still have about ten pages left to read",
+       "distractor": "leave"
+      },
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it at the coffee shop",
+       "distractor": "leave"
+      },
+      {
+       "context": "What time does the museum open on weekends?",
+       "answer": "I'm not sure so let me check the website",
+       "distractor": "checking"
+      },
+      {
+       "context": "Why were you late for class this morning?",
+       "answer": "The bus that I usually take didn't come",
+       "distractor": "takes"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "How did your meeting with your advisor go?",
+       "answer": "She told me which courses I need to graduate",
+       "distractor": "said"
+      },
+      {
+       "context": "Are you coming to the study group tonight?",
+       "answer": "I can't because I have to work until nine",
+       "distractor": "working"
+      },
+      {
+       "context": "Is the new café on campus any good?",
+       "answer": "I haven't had a chance to try it yet",
+       "distractor": "tried"
+      },
+      {
+       "context": "What did the professor say about the essay?",
+       "answer": "She wants us to include at least three sources",
+       "distractor": "including"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why did the company postpone the product launch?",
+       "answer": "They wanted to fix a few problems that testers had reported",
+       "distractor": "reporting"
+      },
+      {
+       "context": "Do you know whether the deadline has been extended?",
+       "answer": "I was told that it had been moved to Friday",
+       "distractor": "telling"
+      },
+      {
+       "context": "What made you decide to change your major?",
+       "answer": "My advisor suggested that I would be happier in economics",
+       "distractor": "suggestion"
+      },
+      {
+       "context": "Has the committee reached a decision about the new policy?",
+       "answer": "Not yet but they're expected to announce it next week",
+       "distractor": "expectation"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You ordered a used textbook from an online seller for one of your courses. The listing said it was the current edition, but when the book arrived, you discovered that it is an older edition. Your professor requires the current edition because the homework problems are different.",
+    "recipient": "The online bookseller",
+    "points": [
+     "Explain what you ordered and what you received",
+     "Describe why the older edition is a problem for you",
+     "Ask the seller to solve the problem in a specific way"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are volunteering at a community garden. Listen to the coordinator and repeat what she says.",
+    "sentences": [
+     "Thank you for helping us today.",
+     "Gloves and small tools are in the green shed.",
+     "Please water the tomato plants before the sun gets too hot.",
+     "If you see any weeds near the beans, pull them out by the roots.",
+     "Vegetables that are ready to pick should go into the baskets by the front gate.",
+     "Before you leave, please return the tools to the shed and write your hours on the sign-in sheet."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Neighbors and community",
+    "questions": [
+     "Tell me about a neighbor or someone in your community you know well. How did you get to know this person?",
+     "Describe a time when people in your neighborhood or community worked together on something. What happened?",
+     "Some people say that neighbors are less connected today than they were in the past. Do you agree or disagree? Why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
