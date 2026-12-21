@@ -1,0 +1,1037 @@
+{
+ "id": "2026-12-21",
+ "date": "2026-12-21",
+ "version": 1,
+ "createdAt": "2026-12-21T09:55:15Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-21T09:55:15Z",
+  "mismatches": 3,
+  "fixed": [
+   "0 answer-key mismatches; 3 flags, all in W0 build",
+   "W0 3.5 i1: lunch-meeting place/time reversible; replaced with cafeteria-soup item (round 2: 'new' ambiguous -> 'chicken')",
+   "W0 3.5 i2: traffic/twenty-minutes order reversible; replaced with alarm-battery item",
+   "W0 5.5 i0: context asked what committee decided; changed to what members asked",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "melt",
+    "pos": "v.",
+    "ko": "녹다",
+    "ex": "Much of the ice began to melt during the long voyage."
+   },
+   {
+    "w": "register",
+    "pos": "v.",
+    "ko": "등록하다",
+    "ex": "You must register for the class before the first lesson."
+   },
+   {
+    "w": "refund",
+    "pos": "n.",
+    "ko": "환불",
+    "ex": "Students who cancel early will receive a full refund."
+   },
+   {
+    "w": "deliver",
+    "pos": "v.",
+    "ko": "배달하다",
+    "ex": "The mailroom will deliver a code to your email when a package arrives."
+   },
+   {
+    "w": "tiny",
+    "pos": "adj.",
+    "ko": "아주 작은",
+    "ex": "Coral reefs are built by tiny animals called polyps."
+   },
+   {
+    "w": "layer",
+    "pos": "n.",
+    "ko": "층",
+    "ex": "Each new layer of coral grows on top of the old one."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "absorb",
+    "pos": "v.",
+    "ko": "흡수하다",
+    "ex": "Coral polyps absorb minerals from the surrounding seawater."
+   },
+   {
+    "w": "cargo",
+    "pos": "n.",
+    "ko": "화물",
+    "ex": "The ship carried a cargo of ice across the ocean."
+   },
+   {
+    "w": "compatible",
+    "pos": "adj.",
+    "ko": "(서로) 잘 맞는",
+    "ex": "The housing office tries to place compatible roommates together."
+   },
+   {
+    "w": "venture",
+    "pos": "n.",
+    "ko": "(위험이 따르는) 사업, 모험",
+    "ex": "Tudor's ice business began as a risky venture."
+   },
+   {
+    "w": "persist",
+    "pos": "v.",
+    "ko": "끈질기게 계속하다",
+    "ex": "Even after losing money, Tudor continued to persist with his plan."
+   },
+   {
+    "w": "nutrient",
+    "pos": "n.",
+    "ko": "영양소",
+    "ex": "Coral reefs thrive in waters that contain few nutrients."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "secrete",
+    "pos": "v.",
+    "ko": "분비하다",
+    "ex": "Coral polyps secrete calcium carbonate to build their skeletons."
+   },
+   {
+    "w": "expel",
+    "pos": "v.",
+    "ko": "내보내다, 배출하다",
+    "ex": "Stressed corals expel the algae that live in their tissue."
+   },
+   {
+    "w": "lucrative",
+    "pos": "adj.",
+    "ko": "수익성이 좋은",
+    "ex": "Shipping ice to hot climates eventually became a lucrative trade."
+   },
+   {
+    "w": "obsolete",
+    "pos": "adj.",
+    "ko": "더 이상 쓰이지 않는, 구식의",
+    "ex": "Mechanical refrigeration made the natural ice trade obsolete."
+   },
+   {
+    "w": "perishable",
+    "pos": "adj.",
+    "ko": "상하기 쉬운",
+    "ex": "Ice allowed merchants to transport perishable foods over long distances."
+   },
+   {
+    "w": "resilient",
+    "pos": "adj.",
+    "ko": "회복력 있는",
+    "ex": "Some coral species are more resilient to rising water temperatures than others."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How corals build reefs"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Coral reefs are some of the most colorful places in the ocean. A reef is {bu|ilt} by tiny animals called polyps. Each polyp is {ab|out} the size of a pea. It takes {mine|rals} from seawater and {ma|kes} a hard cup around its soft {bo|dy}. When a polyp dies, its cup {st|ays} behind. New polyps grow on top of the old {on|es}. Over {ma|ny} years, millions of these cups form a large {stru|cture}. Some reefs are so big that they can be {se|en} from space."
+    },
+    "4.5": {
+     "paragraph": "Coral reefs are built by colonies of small animals called polyps. Each polyp {abs|orbs} calcium and carbonate from seawater and uses them to {pro|duce} a hard skeleton of limestone. Inside the polyp's {tis|sue} live tiny algae that {sup|ply} it with food through photosynthesis. In {ret|urn}, the coral provides the algae with {she|lter}. This partnership allows reefs to grow in warm, {sha|llow} waters that are {othe|rwise} poor in nutrients. Over {thou|sands} of years, layer upon layer of skeletons can form {mas|sive} reefs."
+    },
+    "5.5": {
+     "paragraph": "Coral reefs, among the most biologically diverse ecosystems on Earth, are constructed by colonial organisms known as polyps. Each polyp {secr|etes} a skeleton of calcium carbonate, {grad|ually} accumulating a rigid framework over {succe|ssive} generations. This process {dep|ends} on a symbiotic {relati|onship} with microscopic algae housed within the coral's tissue, which {pro|vide} most of its energy. When water temperatures rise {signif|icantly}, however, the stressed coral {exp|els} these algae and turns white, a phenomenon termed bleaching. If {condi|tions} do not improve, the colony may {event|ually} starve."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Riverside Community Center Aquatics\nTo: Maria Chen\nSubject: Your registration for Adult Beginner Swimming\n\nHi Maria,\n\nThank you for registering for Adult Beginner Swimming. Classes meet on Tuesdays and Thursdays from 6:30 to 7:30 p.m. for six weeks, starting February 3.\n\nPlease note that the class is held in the small teaching pool, not the main lap pool. Bring your own towel and goggles; the center does not provide them.\n\nYour payment of $72 has been received. If you cancel before the first class, you will receive a full refund. After the first class, refunds are given only for medical reasons.\n\nIf you miss a class, you may attend the Saturday practice session at 9:00 a.m. at no extra cost.\n\nSee you in the water!\nAquatics Staff"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why did Maria receive this email?",
+       "options": [
+        "She applied for a job at the pool.",
+        "She signed up for a swimming class.",
+        "She lost something in the changing room.",
+        "She asked to cancel her membership."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the email tell students to bring?",
+       "options": [
+        "A copy of their receipt",
+        "A towel and goggles",
+        "A swim cap and a lock",
+        "A note from a doctor"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How often does the class meet?",
+       "options": [
+        "Every weekday",
+        "Only on Saturdays",
+        "Twice a week",
+        "Once a week"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Where will the class take place?",
+       "options": [
+        "In a classroom next to the pool",
+        "In the main lap pool",
+        "In an outdoor pool",
+        "In the small teaching pool"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about towels at the center?",
+       "options": [
+        "They must be returned after each class.",
+        "Students cannot get one from the center.",
+        "They can be rented at the front desk.",
+        "They are included in the $72 fee."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can a student who misses a Tuesday class do?",
+       "options": [
+        "Join a different class on Wednesday",
+        "Receive a partial refund for that class",
+        "Take a private lesson for a small fee",
+        "Attend a Saturday session without paying more"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Suppose Maria attends the first class and then cancels because her work schedule changes. What will most likely happen?",
+       "options": [
+        "She will receive half of her payment back.",
+        "She will be moved to the Saturday session.",
+        "She will receive a full refund.",
+        "She will not receive a refund."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the email most likely mention the main lap pool?",
+       "options": [
+        "To explain that it is too deep for beginners",
+        "To suggest a place for extra practice",
+        "To warn that it is closed in February",
+        "To prevent students from going to the wrong pool"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which person would benefit most from the Saturday session?",
+       "options": [
+        "A student who wants to cancel and get a refund",
+        "A student who forgot to pay the class fee",
+        "A student who wants to swim laps in the main pool",
+        "A student who missed a Thursday class because of a late meeting"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Nineteenth-Century Ice Trade",
+    "text": "Before electric refrigerators existed, keeping food cold in warm weather was a serious challenge. In 1806, a Boston businessman named Frederic Tudor attempted something that many people considered foolish: he shipped a cargo of ice from New England to the Caribbean island of Martinique. Much of the ice melted during the voyage, and Tudor lost money. Yet he persisted, experimenting with better ways to keep his product frozen.\n\nTudor's eventual success depended on two innovations. First, he found that sawdust, a cheap waste product from lumber mills, was an excellent insulator when packed around blocks of ice. Second, his associate Nathaniel Wyeth invented a horse-drawn cutter that sliced the surface of frozen ponds into blocks of the same size. Because the blocks were identical in size, they could be stacked tightly in ships' holds, which reduced melting. By the 1830s, Tudor was sending ice as far as India.\n\nThe ice trade reshaped daily life. Households in American cities bought ice for wooden iceboxes, and businesses such as breweries and meatpackers could operate year-round. The industry declined only in the early twentieth century, when mechanical refrigeration made natural ice unnecessary."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How electric refrigerators were invented",
+        "The history of lumber mills in New England",
+        "Why Caribbean islands needed to import food",
+        "How a business that shipped natural ice developed and changed daily life"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What happened to Tudor's first shipment of ice?",
+       "options": [
+        "Much of it melted, and he lost money.",
+        "It was sold for a large profit.",
+        "It was stopped by government officials.",
+        "It was sent to India by mistake."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what material helped keep the ice from melting?",
+       "options": [
+        "Wool",
+        "Straw",
+        "Salt",
+        "Sawdust"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"challenge\" in the passage is closest in meaning to",
+       "options": [
+        "difficulty",
+        "invitation",
+        "contest",
+        "question"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, why did the ice trade decline?",
+       "options": [
+        "People stopped using iceboxes because they were dangerous.",
+        "Mechanical refrigeration made natural ice unnecessary.",
+        "Ships became too expensive to operate.",
+        "Ponds stopped freezing in winter."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that many people considered Tudor's plan foolish?",
+       "options": [
+        "To show that his idea seemed unlikely to succeed at the time",
+        "To explain why the Caribbean refused to buy ice",
+        "To suggest that Tudor did not understand business",
+        "To criticize people who did not invest in ice"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"persisted\" in the passage is closest in meaning to",
+       "options": [
+        "borrowed",
+        "kept trying",
+        "gave up",
+        "complained"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why was it useful that the ice blocks were the same size?",
+       "options": [
+        "They could be packed tightly, so less ice melted.",
+        "They were easier to sell by weight.",
+        "They fit inside household iceboxes.",
+        "They could be cut without horses."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about sawdust from paragraph 2?",
+       "options": [
+        "It was produced mainly in the Caribbean.",
+        "It was expensive to transport.",
+        "It was easy and inexpensive to obtain.",
+        "It was invented by Nathaniel Wyeth."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, how did ice affect businesses such as meatpackers?",
+       "options": [
+        "It forced them to move to colder cities.",
+        "It replaced the need for workers.",
+        "It made their products more expensive to sell.",
+        "It allowed them to work throughout the year."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the function of paragraph 2 in the passage?",
+       "options": [
+        "It explains the developments that turned a failing venture into a successful one.",
+        "It argues that Wyeth deserves more credit than Tudor.",
+        "It describes the dangers of shipping ice across oceans.",
+        "It compares natural ice with mechanical refrigeration."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"eventual\" in the passage is closest in meaning to",
+       "options": [
+        "temporary",
+        "immediate",
+        "ultimate",
+        "accidental"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from the passage? \"Because the blocks were identical in size, they could be stacked tightly in ships' holds, which reduced melting.\"",
+       "options": [
+        "Blocks of equal size could be packed closely, so less ice melted during shipping.",
+        "Ice melted less when blocks were cut smaller than usual.",
+        "Ships' holds were redesigned so that blocks of any size could be stored.",
+        "Stacking ice was difficult because the blocks were different sizes."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the ice trade by the 1830s?",
+       "options": [
+        "It no longer needed any insulation.",
+        "It was limited to islands in the Caribbean.",
+        "It had already begun to decline.",
+        "It could operate successfully over very long distances."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the author mention mechanical refrigeration in the final sentence?",
+       "options": [
+        "To give an example of an early icebox",
+        "To argue that natural ice was healthier",
+        "To explain why the natural ice industry came to an end",
+        "To show how Tudor improved his business"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know what time the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "I'll have the chicken, please.",
+        "Yes, I closed it yesterday.",
+        "The books are on the second shelf."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you help me carry these boxes upstairs?",
+       "options": [
+        "I don't really like boxing.",
+        "Upstairs is the second floor.",
+        "Sure. Which one should I take first?",
+        "The boxes were carried last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "It's on the weekend.",
+        "Pretty relaxing, thanks. I mostly stayed home.",
+        "At about two o'clock.",
+        "I'll go next weekend."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "No, go ahead and sit down.",
+        "The seat is blue.",
+        "Yes, I'll take two.",
+        "I took it last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I can't find my phone anywhere.",
+       "options": [
+        "Yes, I can find it.",
+        "Did you check your jacket pocket?",
+        "I found it anywhere.",
+        "Phones are very expensive."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Would you mind if I borrowed your notes from Monday's lecture?",
+       "options": [
+        "Yes, I borrowed them on Monday.",
+        "I don't mind the lecture hall.",
+        "Not at all. I'll send you a copy tonight.",
+        "The lecture will be on Monday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Weren't you supposed to meet with your advisor today?",
+       "options": [
+        "She canceled, so we moved it to Friday.",
+        "Yes, I'm supposed to be an advisor.",
+        "I met him at the store tomorrow.",
+        "Today is a nice day for a meeting."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "The printer in the computer lab is out of paper again.",
+       "options": [
+        "I printed it out of the computer.",
+        "I like the lab better than the library.",
+        "Yes, the paper was printed again.",
+        "I'll let the front desk know."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Do you want to grab lunch after class, or are you busy?",
+       "options": [
+        "Lunch is my favorite subject.",
+        "I grabbed it after class yesterday.",
+        "The class is very busy.",
+        "I've got a meeting, but how about tomorrow?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "How long have you been waiting for the bus?",
+       "options": [
+        "Only about five minutes.",
+        "The bus is very long.",
+        "I'll wait for you tomorrow.",
+        "By bus, usually."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm totally swamped with my thesis this week.",
+       "options": [
+        "I didn't know you could swim.",
+        "Yes, the weather has been very wet.",
+        "Then let's push our study session to next week.",
+        "Your thesis was swamped last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "Spare time is hard to find.",
+        "I'll happen to be there at six.",
+        "No, I didn't happen to charge it.",
+        "Actually, I do. Here you go."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "That presentation went way better than I expected.",
+       "options": [
+        "I expected to present it yesterday.",
+        "See? All that practice paid off.",
+        "Which way did it go?",
+        "The presentation room is down the hall."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'm on the fence about taking the advanced seminar.",
+       "options": [
+        "The seminar was taken last semester.",
+        "Be careful not to fall off the fence.",
+        "I'll sit on the bench, then.",
+        "What's making you hesitate?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Mind keeping an eye on my bag while I grab a coffee?",
+       "options": [
+        "I grabbed a bag yesterday.",
+        "My eye has been fine lately.",
+        "I don't mind coffee without sugar.",
+        "Sure, take your time."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Requesting a room change",
+    "lines": [
+     {
+      "speaker": "Man",
+      "text": "Hi there. How can I help you today?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hi. I'd like to ask about moving to a different room. My roommate and I have really different schedules."
+     },
+     {
+      "speaker": "Man",
+      "text": "I see. Have you two filled out a roommate agreement? We usually ask students to try that first."
+     },
+     {
+      "speaker": "Woman",
+      "text": "We did, back in September. But she works night shifts and gets in around two in the morning. I have an eight a.m. lab, so I'm exhausted."
+     },
+     {
+      "speaker": "Man",
+      "text": "That does sound hard. Well, room change requests open on January fifteenth, right after the break. You submit a request online, and we match people based on the spaces available."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Is there any chance I could get a single room?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Singles are limited, and they cost about four hundred dollars more per semester. Most students end up in another double."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hmm. A double is fine, as long as my new roommate keeps a normal schedule."
+     },
+     {
+      "speaker": "Man",
+      "text": "There's a question on the form where you list your usual sleep hours. Be honest about that, because it really helps us match people."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay. And should I tell my roommate before I apply?"
+     },
+     {
+      "speaker": "Man",
+      "text": "I'd recommend it. It's usually less awkward if she hears it from you instead of finding out on moving day."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That makes sense. I'll talk to her tonight. Thanks for your help."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To apply for a night job on campus",
+        "To complain about the cost of her lab class",
+        "To pay for a single room",
+        "To ask about moving to a different room"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why is the woman tired?",
+       "options": [
+        "She studies in the lab until two in the morning.",
+        "Her roommate comes home very late, and she has an early class.",
+        "She works night shifts at a restaurant.",
+        "Her room is too noisy because of construction."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When can students start requesting room changes?",
+       "options": [
+        "At the end of the semester",
+        "Any day before the break",
+        "Right after the break, on January fifteenth",
+        "In September"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the man, what are students usually asked to do before requesting a room change?",
+       "options": [
+        "Meet with a counselor",
+        "Pay a small fee",
+        "Find a new roommate themselves",
+        "Fill out a roommate agreement"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the man mention that singles cost more?",
+       "options": [
+        "To encourage the woman to request a single room",
+        "To explain why the housing office needs more money",
+        "To show that the woman's request has already been approved",
+        "To point out a disadvantage of asking for a single room"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will the woman probably do tonight?",
+       "options": [
+        "Submit her request online",
+        "Talk to her roommate about her plan",
+        "Move into a single room",
+        "Fill out a new roommate agreement"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man stress being honest about sleep hours on the form?",
+       "options": [
+        "Honest answers guarantee a single room.",
+        "Students who give false answers must pay a fine.",
+        "The office uses the answers to set quiet hours.",
+        "Accurate answers help the office find a compatible roommate."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the woman's priorities?",
+       "options": [
+        "She would rather keep her current roommate than move.",
+        "She wants a single room no matter what it costs.",
+        "Her new roommate's schedule matters more to her than having a room alone.",
+        "She cares mainly about moving before the break."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man recommend that the woman tell her roommate before applying?",
+       "options": [
+        "Her roommate must sign the request form.",
+        "The office will not accept requests without the roommate's approval.",
+        "It may prevent an uncomfortable situation later.",
+        "Her roommate might want to move out instead."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "New package lockers in the mailroom",
+    "speaker": "Campus mail services manager",
+    "gender": "woman",
+    "text": "Good morning, everyone. This is an update from Campus Mail Services. Starting Monday, packages for students living in the residence halls will no longer be held at the mailroom counter. Instead, they'll be placed in new self-service lockers just inside the mailroom entrance. When your package arrives, you'll receive an email with a six-digit code. Simply enter the code on the touch screen, and the correct locker door will open. The lockers are available twenty-four hours a day, so you won't need to wait for the counter to open. Please note that packages must be picked up within five days. After that, they'll be moved back to the counter, where you'll need to show your student ID. Items too large for a locker will still be held at the counter. Thank you."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A job opening in the mailroom",
+        "A change in the price of mailing letters",
+        "A new way for students to pick up packages",
+        "New hours for the campus bookstore"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will students receive when a package arrives?",
+       "options": [
+        "An email with a code",
+        "A phone call from the mailroom",
+        "A new student ID card",
+        "A paper note under their door"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Where will items that are too large for a locker be kept?",
+       "options": [
+        "At the mailroom counter",
+        "At the campus police office",
+        "Outside the student center",
+        "In the residence hall lobby"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What advantage of the lockers does the speaker mention?",
+       "options": [
+        "Students can send packages from them.",
+        "The lockers hold more mail than the counter.",
+        "The lockers are free for faculty to use.",
+        "Students can pick up packages at any hour."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What happens if a package stays in a locker for more than five days?",
+       "options": [
+        "The code is sent again by email.",
+        "The student must pay a late fee.",
+        "It is returned to the sender.",
+        "It is moved to the counter, and the student must show ID."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must a student do to open a locker?",
+       "options": [
+        "Ask a staff member for a key",
+        "Sign a form at the counter",
+        "Scan a student ID card",
+        "Enter a code on a touch screen"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the way packages were handled before?",
+       "options": [
+        "Students had to pick up packages off campus.",
+        "Only faculty could collect packages.",
+        "Students sometimes had to wait for the counter to open.",
+        "Packages were often lost or damaged."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "A student orders a bookshelf that is too large for a locker. What will most likely happen?",
+       "options": [
+        "The bookshelf will be returned to the store.",
+        "The bookshelf will be delivered to the student's room.",
+        "The student will receive two locker codes.",
+        "The student will collect it at the counter."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the speaker mention the student ID?",
+       "options": [
+        "To announce that ID cards will be replaced",
+        "To explain what is required for packages left past the pickup period",
+        "To remind students to carry ID when opening lockers",
+        "To explain how to receive a locker code"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What did you do after class yesterday?",
+       "answer": "I went to the library to study for my test",
+       "distractor": "studied"
+      },
+      {
+       "context": "What are you having for lunch today?",
+       "answer": "I'm going to try the chicken soup at the cafeteria",
+       "distractor": "trying"
+      },
+      {
+       "context": "Why were you late this morning?",
+       "answer": "My alarm did not ring because the battery was dead",
+       "distractor": "ringing"
+      },
+      {
+       "context": "Did you finish the reading for tomorrow?",
+       "answer": "Not yet but I plan to finish it tonight",
+       "distractor": "planned"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Do you know when the career fair starts?",
+       "answer": "I heard that it starts right after the morning lecture",
+       "distractor": "start"
+      },
+      {
+       "context": "Why did you switch your major?",
+       "answer": "I realized that my real interest was in environmental science",
+       "distractor": "interesting"
+      },
+      {
+       "context": "Can you tell me where the professor's office is?",
+       "answer": "Her office is on the third floor of this building",
+       "distractor": "she"
+      },
+      {
+       "context": "Have you decided which apartment to rent?",
+       "answer": "I'm still comparing the prices of two different places",
+       "distractor": "compare"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "What did the committee members ask about the proposal?",
+       "answer": "They wanted to know whether the budget could be reduced",
+       "distractor": "that"
+      },
+      {
+       "context": "Why hasn't the lab report been submitted yet?",
+       "answer": "The data we collected last week turned out to be unreliable",
+       "distractor": "turning"
+      },
+      {
+       "context": "Could you explain why the event was postponed?",
+       "answer": "The organizers had not expected so many people to register",
+       "distractor": "expecting"
+      },
+      {
+       "context": "Is the new library schedule an improvement?",
+       "answer": "It depends on how often you study in the evenings",
+       "distractor": "frequent"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Alvarez",
+    "course": "Arts and Society",
+    "question": "Many museums charge an admission fee to help cover their costs, while others are free to all visitors. Some people argue that public museums should never charge for entry because art and history belong to everyone. Others believe fees are necessary to keep museums well maintained. Which view do you agree with, and why?",
+    "posts": [
+     {
+      "name": "Kenji",
+      "text": "I think museums should be free. When I was growing up, my family couldn't afford many outings, but our city's art museum had no entrance fee, so we went almost every month. Those visits got me interested in history. If people have to pay, many families will simply stay home and miss out."
+     },
+     {
+      "name": "Laura",
+      "text": "I understand the argument for free entry, but I think modest fees make sense. Running a museum is expensive, from protecting fragile objects to paying trained staff. Fees can also help visitors value the experience more. Museums can still offer free days or student discounts, so cost doesn't have to keep anyone away."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "Picking up a rental car",
+    "sentences": [
+     "Welcome, do you have a reservation?",
+     "Your car is parked in space twelve outside.",
+     "The gas tank is full, so please return it full.",
+     "If you return the car after noon, there is an extra charge.",
+     "Please walk around the car and tell us about any scratches before you drive away.",
+     "If you have any problems on the road, please call the number on the key tag for help."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Weather and seasons",
+    "questions": [
+     "What is the weather usually like in winter where you live?",
+     "Tell me about a time when the weather changed your plans. What happened?",
+     "Some people say the weather has a strong effect on people's moods. Do you agree? Why or why not?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
