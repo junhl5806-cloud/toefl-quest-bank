@@ -1,0 +1,1058 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "version": 1,
+ "createdAt": "2026-12-22T09:54:00Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-22T09:54:53Z",
+  "mismatches": 0,
+  "fixed": [
+   "W0 5.5 #4: rewrote sentence (two valid word orders)",
+   "W0 3.5 #1: clearer distractor",
+   "R2 4.5 q5: reworded question about the term Japonisme"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "echo",
+    "pos": "n.",
+    "ko": "메아리, 반향",
+    "ex": "Bats listen to the echo of their calls to find insects in the dark."
+   },
+   {
+    "w": "repair",
+    "pos": "v.",
+    "ko": "수리하다",
+    "ex": "The maintenance team will repair the broken valve on Thursday."
+   },
+   {
+    "w": "collect",
+    "pos": "v.",
+    "ko": "모으다, 수집하다",
+    "ex": "Van Gogh began to collect Japanese prints while he lived in Paris."
+   },
+   {
+    "w": "temperature",
+    "pos": "n.",
+    "ko": "온도, 기온",
+    "ex": "The temperature in a city center can stay high long after sunset."
+   },
+   {
+    "w": "interrupt",
+    "pos": "v.",
+    "ko": "중단시키다, 방해하다",
+    "ex": "The repair work will interrupt the water supply for six hours."
+   },
+   {
+    "w": "signal",
+    "pos": "n.",
+    "ko": "신호",
+    "ex": "A bat sends out a sound signal and waits for it to return."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "inconvenience",
+    "pos": "n.",
+    "ko": "불편",
+    "ex": "The building manager apologized for the inconvenience of the water shut-off."
+   },
+   {
+    "w": "pavement",
+    "pos": "n.",
+    "ko": "포장도로, 노면",
+    "ex": "Dark pavement absorbs heat during the day and releases it at night."
+   },
+   {
+    "w": "emit",
+    "pos": "v.",
+    "ko": "내뿜다, 방출하다",
+    "ex": "Cars and factories emit waste heat into the surrounding air."
+   },
+   {
+    "w": "frequency",
+    "pos": "n.",
+    "ko": "주파수; 빈도",
+    "ex": "Some bats use calls at a frequency too high for humans to hear."
+   },
+   {
+    "w": "influence",
+    "pos": "n.",
+    "ko": "영향",
+    "ex": "The influence of Japanese prints can be seen in many European paintings."
+   },
+   {
+    "w": "vegetation",
+    "pos": "n.",
+    "ko": "초목, 식물",
+    "ex": "Areas with more vegetation tend to stay cooler on hot summer days."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "emulate",
+    "pos": "v.",
+    "ko": "모방하다, 본뜨다",
+    "ex": "Several European painters tried to emulate the bold colors of Japanese prints."
+   },
+   {
+    "w": "asymmetrical",
+    "pos": "adj.",
+    "ko": "비대칭의",
+    "ex": "The artist preferred asymmetrical compositions with the main figure placed off center."
+   },
+   {
+    "w": "discern",
+    "pos": "v.",
+    "ko": "식별하다, 알아차리다",
+    "ex": "Using echoes alone, a bat can discern the size and shape of an object."
+   },
+   {
+    "w": "aesthetic",
+    "pos": "adj.",
+    "ko": "미적인, 미학의",
+    "ex": "The prints offered an aesthetic alternative to the rules of the academies."
+   },
+   {
+    "w": "ubiquitous",
+    "pos": "adj.",
+    "ko": "어디에나 있는, 아주 흔한",
+    "ex": "Asphalt and concrete are ubiquitous in modern cities."
+   },
+   {
+    "w": "ameliorate",
+    "pos": "v.",
+    "ko": "개선하다, 완화하다",
+    "ex": "Planting street trees is one way to ameliorate extreme urban heat."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How bats use echolocation"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Many bats hunt at night, when it is too dark to see well. To find {fo|od}, they {ma|ke} high {sou|nds} and {lis|ten} for the {ech|oes}. When a sound {hi|ts} an insect, {pa|rt} of it {co|mes} back to the bat. The bat can tell how {f|ar} away the insect is by how long the echo {ta|kes} to return. This skill is called echolocation. It helps bats fly safely and catch food in complete darkness."
+    },
+    "4.5": {
+     "paragraph": "Most bats rely on a technique called echolocation to hunt in the dark. They {pro|duce} high-pitched {ca|lls} and then {lis|ten} for the echoes that {bou|nce} back from nearby objects. By {meas|uring} how long each echo takes to return, a bat can {ju|dge} the {dist|ance} to its prey. Changes in the echo also {rev|eal} whether the insect is {mov|ing} toward or away from the bat. Some species can {det|ect} objects as fine as a thread, allowing them to fly through crowded forests at speed."
+    },
+    "5.5": {
+     "paragraph": "Many bat species navigate and forage by means of echolocation, a form of biological sonar. They {em|it} rapid, high-frequency {ca|lls} and {inte|rpret} the returning echoes to {cons|truct} a detailed {acou|stic} picture of their {surrou|ndings}. The time {de|lay} between call and echo {indi|cates} distance, while {sub|tle} shifts in pitch {rev|eal} whether prey is approaching or retreating. As a bat closes in on an insect, it accelerates its calls into a rapid sequence known as a feeding buzz, sharpening its estimate of the target's position just before capture."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Building notice",
+    "text": "NOTICE TO ALL RESIDENTS\nMaple Court Apartments\n\nWater Shut-Off: Thursday, January 14, 9:00 a.m. to 3:00 p.m.\n\nOur maintenance team will replace an old valve on the main water line. During this time, there will be no running water in any unit. Toilets will not refill, so please plan ahead.\n\nTo help, we will place bottled water in the lobby starting Wednesday evening. The fitness room showers will also be closed.\n\nAfter the water returns, it may look cloudy for a few minutes. Run your cold-water tap until it is clear before drinking.\n\nIf the work finishes early, we will send a text message to all residents. Questions? Call the management office at extension 210 or stop by between 8:00 a.m. and 5:00 p.m., Monday through Friday."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why will the water be shut off?",
+       "options": [
+        "To repair the toilets in every unit",
+        "To clean the showers in the fitness room",
+        "To replace an old part of the main water line",
+        "To test a new text message system"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Where can residents get bottled water?",
+       "options": [
+        "In the fitness room",
+        "At each apartment door",
+        "In the lobby",
+        "At the management office"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What should residents do if the water looks cloudy?",
+       "options": [
+        "Run the cold-water tap until the water is clear",
+        "Use the hot-water tap first",
+        "Drink only bottled water for a day",
+        "Call the office at extension 210"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the notice?",
+       "options": [
+        "To explain how residents can save water",
+        "To announce new hours for the fitness room",
+        "To introduce a new maintenance team",
+        "To tell residents about a planned water interruption"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the bottled water?",
+       "options": [
+        "Only residents who call will receive it",
+        "It will be available before the shut-off begins",
+        "It will be delivered on Thursday afternoon",
+        "Residents must order it from the office"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How will residents learn if the water returns before 3:00 p.m.?",
+       "options": [
+        "They must call the management office",
+        "A sign will be posted in the lobby",
+        "The fitness room will reopen",
+        "They will receive a text message"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A resident plans to shower in the building's fitness room at noon on Thursday. What problem will she have?",
+       "options": [
+        "The fitness room showers will be closed during the work",
+        "The fitness room opens only after 5:00 p.m.",
+        "She must bring bottled water from the lobby to the showers",
+        "The showers are open only to maintenance staff"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the notice mention that toilets will not refill?",
+       "options": [
+        "To respond to complaints residents have made",
+        "To ask residents to repair their own toilets",
+        "To explain why the valve must be replaced",
+        "To encourage residents to prepare for the lack of water"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Based on the notice, which statement is most likely true?",
+       "options": [
+        "The water may come back on before 3:00 p.m.",
+        "Residents can still use water in the fitness room",
+        "The management office is open on weekends",
+        "The water will stay cloudy all afternoon"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Japanese Prints and European Painting",
+    "text": "For more than two centuries, Japan limited its contact with the outside world, and very little Japanese art reached Europe. This changed in the 1850s, when Japan began to open its ports to Western trade. Soon, Japanese goods such as fans, ceramics, and colorful woodblock prints were appearing in shops in Paris and London. The prints, known as ukiyo-e, had been inexpensive and popular in Japan, where they showed actors, landscapes, and scenes of everyday city life.\n\nEuropean artists were struck by how different these images looked. Instead of using shading to create the illusion of depth, ukiyo-e artists relied on flat areas of bold color and strong outlines. Their compositions were often asymmetrical, with figures cut off at the edge of the frame or viewed from unusual angles, such as from high above. To painters who were growing tired of the strict rules taught in art academies, these features suggested new possibilities.\n\nThe influence soon became visible. Edgar Degas began cropping his dancers and horses abruptly, as if the scene continued beyond the canvas. Vincent van Gogh collected hundreds of prints and even painted careful copies of works by the Japanese artist Hiroshige. The enthusiasm for Japanese design became so widespread that critics gave it a name: Japonisme."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How woodblock prints are made",
+        "The life of the artist Hiroshige",
+        "Why Japan closed its ports to other countries",
+        "How Japanese prints influenced European artists"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, when did Japanese prints begin appearing in European shops?",
+       "options": [
+        "After Japan opened its ports in the 1850s",
+        "After Van Gogh traveled to Japan",
+        "Before Japan limited its contact with the world",
+        "When the first art academies opened in Paris"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, how were ukiyo-e different from European paintings?",
+       "options": [
+        "They were painted on large canvases",
+        "They used mostly dark colors",
+        "They used flat colors and strong outlines instead of shading",
+        "They showed only portraits of famous actors"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"struck\" in the passage is closest in meaning to",
+       "options": [
+        "angered",
+        "hit",
+        "impressed",
+        "confused"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, what did Van Gogh do?",
+       "options": [
+        "He created the name Japonisme",
+        "He painted copies of prints by Hiroshige",
+        "He painted dancers and horses cut off at the edge",
+        "He traveled to Japan to study printmaking"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that ukiyo-e \"had been inexpensive and popular in Japan\"?",
+       "options": [
+        "To compare their price with that of European paintings",
+        "To show that the prints were ordinary objects in their home country",
+        "To argue that the prints were of low quality",
+        "To explain why European artists could not afford them"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, all of the following are features of ukiyo-e EXCEPT",
+       "options": [
+        "strong outlines",
+        "careful shading to show depth",
+        "areas of bold, flat color",
+        "figures cut off at the edge of the frame"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 2 about European art academies at the time?",
+       "options": [
+        "They taught rules that some painters wanted to move away from",
+        "They were closed during the 1850s",
+        "They encouraged students to study Japanese art",
+        "They sold ukiyo-e to their students"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"abruptly\" in the passage is closest in meaning to",
+       "options": [
+        "carefully",
+        "suddenly",
+        "partly",
+        "gently"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, why did critics create the term \"Japonisme\"?",
+       "options": [
+        "Interest in Japanese design had become very widespread",
+        "They wanted to criticize Van Gogh's copies",
+        "They were describing a new style of ceramics",
+        "They needed a word for Japanese painters living in Paris"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention figures \"viewed from unusual angles, such as from high above\"?",
+       "options": [
+        "To explain the technique used to carve woodblocks",
+        "To give an example of the unusual viewpoints found in ukiyo-e",
+        "To contrast the work of Degas with that of Hiroshige",
+        "To show that Japanese artists had studied European methods"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from the passage? \"Instead of using shading to create the illusion of depth, ukiyo-e artists relied on flat areas of bold color and strong outlines.\"",
+       "options": [
+        "Ukiyo-e artists combined shading with bold color to make their images look deep.",
+        "Because they could not show depth, ukiyo-e artists avoided using color.",
+        "Strong outlines made ukiyo-e appear deeper than European paintings.",
+        "Ukiyo-e artists used flat, bold color and outlines rather than shading that suggests depth."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the passage imply about Degas's cropped compositions?",
+       "options": [
+        "They were exact copies of works by Hiroshige",
+        "They reflected an idea he had found in Japanese prints",
+        "They were criticized by Japanese artists",
+        "They were among the first paintings he ever made"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"illusion\" in the passage is closest in meaning to",
+       "options": [
+        "memory",
+        "decoration",
+        "false impression",
+        "explanation"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the function of paragraph 3 in the passage as a whole?",
+       "options": [
+        "It provides evidence that the influence described earlier actually took place",
+        "It explains why Japan decided to open its ports",
+        "It introduces a view that contradicts paragraph 2",
+        "It describes how ukiyo-e were produced and sold"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "It was very quiet yesterday.",
+        "Yes, I closed the book.",
+        "I like reading at night."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you help me carry these boxes to my car?",
+       "options": [
+        "The boxes are made of paper.",
+        "My car is blue.",
+        "I helped him last week.",
+        "Sure, which ones should I take first?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "About forty dollars.",
+        "Yes, it's a backpack.",
+        "I'll buy one tomorrow.",
+        "At the campus bookstore."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "No, go ahead.",
+        "I took the bus today.",
+        "Yes, I'm taking a math class.",
+        "It was taken last year."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "Pretty relaxing, thanks.",
+        "Two days.",
+        "I'll go on the weekend.",
+        "It's on Saturday."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my notes from Monday's lecture.",
+       "options": [
+        "The lecture is on Monday.",
+        "You can borrow mine if you like.",
+        "I found my keys this morning.",
+        "I'll note that for next time."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Would you mind turning the music down a little?",
+       "options": [
+        "The music was written in 1920.",
+        "Oh, sorry. I didn't realize it was so loud.",
+        "I'll turn left at the corner.",
+        "Yes, I minded it yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Have you signed up for spring classes yet?",
+       "options": [
+        "Classes will be signed tomorrow.",
+        "Spring is my favorite season.",
+        "I signed the form last spring.",
+        "Not yet. I'm still working on my schedule."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "The printer in the lab is out of paper again.",
+       "options": [
+        "I printed it again.",
+        "Paper is made from trees.",
+        "I'll ask the front desk for more.",
+        "The lab is on the second floor."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Are you going to the career fair this afternoon?",
+       "options": [
+        "I'm planning to, after my last class.",
+        "I'm going to be a fair.",
+        "It's a fair price.",
+        "My career is in the afternoon."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm completely swamped with work this week.",
+       "options": [
+        "Want me to cover one of your shifts?",
+        "I was working in the swamp.",
+        "The swamp is near the river.",
+        "This week is the seventh week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Don't you think the professor went a bit overboard with the reading list?",
+       "options": [
+        "I already read the list on the board.",
+        "He went on a boat trip last summer.",
+        "The board is over there.",
+        "Yeah, I'm not sure how we'll get through it all."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I wouldn't count on the shuttle being on time today.",
+       "options": [
+        "Then maybe I should leave a little earlier.",
+        "Time is counted in minutes.",
+        "I counted twenty people on the shuttle.",
+        "I'll count to ten."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Mind if I pick your brain about the internship?",
+       "options": [
+        "I picked the internship last year.",
+        "I don't mind the weather.",
+        "The internship picked three students.",
+        "Not at all. What would you like to know?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Something tells me the meeting is going to run long.",
+       "options": [
+        "The meeting ran yesterday.",
+        "Then I'll let my roommate know I'll be late.",
+        "Something is on the table.",
+        "I like to run in the mornings."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Requesting a book through interlibrary loan",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I'm looking for a book for my history paper, but the catalog says the library doesn't own it."
+     },
+     {
+      "speaker": "Man",
+      "text": "Okay. What's the title?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "It's a study of trade routes in the Indian Ocean. My professor said it's the best source on the topic."
+     },
+     {
+      "speaker": "Man",
+      "text": "Let me check. You're right, we don't have it. But we can request it through interlibrary loan. Another library lends it to us, and you pick it up here."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That sounds perfect. How long does that usually take?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Usually about a week, though it can take up to two weeks during busy periods."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hmm. My paper is due in ten days, so that's cutting it close."
+     },
+     {
+      "speaker": "Man",
+      "text": "In that case, think about whether you need the whole book. If you only need one or two chapters, we can request scanned copies instead. Those often arrive by email in two or three days."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh, really? I think I mostly need chapter four."
+     },
+     {
+      "speaker": "Man",
+      "text": "Then I'd request a scan of that chapter now. If you decide later that you need more, you can still order the full book."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Great. Is there a fee?"
+     },
+     {
+      "speaker": "Man",
+      "text": "No, it's free for students. Just fill out this online form with your student ID number."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the library?",
+       "options": [
+        "She wants to return a late book",
+        "She needs a book that the library does not own",
+        "She needs help printing her paper",
+        "She wants to apply for a library job"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the man, how long does it usually take to get a book through interlibrary loan?",
+       "options": [
+        "About a month",
+        "Ten days",
+        "Two or three days",
+        "About one week"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How much does the service cost students?",
+       "options": [
+        "A small fee for each book",
+        "Nothing",
+        "The full price of the book",
+        "A fee only for scanned chapters"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why is the woman worried about the usual waiting time?",
+       "options": [
+        "She is leaving campus next week",
+        "Her professor needs the book tomorrow",
+        "Her paper is due soon",
+        "The library will close for the holidays"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man ask whether she needs the whole book?",
+       "options": [
+        "He wants to save the library money",
+        "The book is too heavy to ship",
+        "A scan of part of the book could arrive faster",
+        "Students are not allowed to borrow whole books"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the man say the woman can do if she later needs more of the book?",
+       "options": [
+        "Order the full book at that time",
+        "Borrow her professor's copy",
+        "Come back after her paper is due",
+        "Buy the book online"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the woman mean when she says, \"that's cutting it close\"?",
+       "options": [
+        "She thinks the library's rules are too strict",
+        "She has already finished most of her paper",
+        "She plans to cut part of her paper",
+        "The book might arrive just barely in time, or too late"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about chapter four of the book?",
+       "options": [
+        "Her professor wrote it",
+        "It has most of the information the woman needs",
+        "It cannot be sent by email",
+        "It is the only chapter the library can scan"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will the woman most likely do next?",
+       "options": [
+        "Ask her professor for more time",
+        "Choose a different topic for her paper",
+        "Fill out a form to request a scan of one chapter",
+        "Wait two weeks for the full book"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "Urban Heat Islands",
+    "gender": "woman",
+    "text": "Today I want to talk about something many of you have probably felt without knowing its name: the urban heat island. On a summer evening, the center of a large city can be several degrees warmer than the countryside just outside it. Why does this happen? The main reason is the materials we build with. Asphalt roads, concrete sidewalks, and dark rooftops absorb a great deal of sunlight during the day. Then, after the sun goes down, they slowly release that stored heat back into the air. That's why the difference between city and countryside is often greatest at night, not in the afternoon. A second reason is that cities have fewer trees and less vegetation. Plants cool the air by releasing water through their leaves, a process called evapotranspiration. Replace a field with a parking lot, and you lose that natural cooling. Finally, cars, air conditioners, and factories all give off waste heat of their own. Now, this isn't just a matter of comfort. Higher temperatures increase demand for air conditioning, which raises energy use, and extreme heat can be dangerous for older people and anyone without a cool place to stay. So what can cities do? One approach is to plant more trees along streets, which provides shade and cooling. Another is to install so-called cool roofs, which are painted white or made of reflective materials so they absorb less sunlight. Some cities are even testing lighter-colored pavement. None of these solutions is perfect, but together they can lower temperatures noticeably."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "How air conditioners work",
+        "Why summers are getting longer",
+        "Why cities are often warmer than nearby rural areas",
+        "How parking lots are built"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what do asphalt and concrete do during the day?",
+       "options": [
+        "They block cool winds",
+        "They absorb and store heat from the sun",
+        "They reflect almost all sunlight",
+        "They release water into the air"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, how do plants help cool the air?",
+       "options": [
+        "By slowing down traffic",
+        "By reflecting sunlight with their flowers",
+        "By releasing water through their leaves",
+        "By storing heat in their roots"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is a cool roof?",
+       "options": [
+        "A roof with air conditioners on top",
+        "A roof covered with trees and grass",
+        "A roof that is white or reflective so it absorbs less sunlight",
+        "A roof made of dark asphalt"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the professor, when is the temperature difference between a city and the countryside often greatest?",
+       "options": [
+        "In the early afternoon",
+        "During rainstorms",
+        "At night",
+        "In the morning"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the professor mention a field being replaced by a parking lot?",
+       "options": [
+        "To explain how waste heat is produced",
+        "To show that parking lots are cold in winter",
+        "To argue that cities need more parking",
+        "To show how losing plants removes natural cooling"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, why is the urban heat island more than a matter of comfort?",
+       "options": [
+        "It damages roads and sidewalks",
+        "It makes trees grow too quickly",
+        "It causes more rain in cities",
+        "It raises energy use and can endanger vulnerable people"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the professor's attitude toward the solutions she describes?",
+       "options": [
+        "She thinks they are too expensive to try",
+        "She thinks they are useful even though none is perfect alone",
+        "She doubts that they can lower temperatures",
+        "She believes only cool roofs actually work"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor say the difference is \"often greatest at night, not in the afternoon\"?",
+       "options": [
+        "To correct an error in the course textbook",
+        "To show that cities cool down faster than the countryside",
+        "To suggest that nighttime measurements are unreliable",
+        "To point out a result of building materials releasing stored heat"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following is NOT mentioned as a cause of urban heat islands?",
+       "options": [
+        "Dark surfaces that absorb sunlight",
+        "A lack of trees and other plants",
+        "Humid air rising from nearby rivers",
+        "Waste heat from cars and machines"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about lighter-colored pavement?",
+       "options": [
+        "It is already used in most large cities",
+        "It probably works in a similar way to cool roofs",
+        "It cools cities more than planting trees",
+        "It increases the amount of waste heat"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How does the professor organize the lecture?",
+       "options": [
+        "She describes the history of cities in time order",
+        "She presents a debate between two scientists",
+        "She compares two cities in different climates",
+        "She explains causes, then effects, then possible solutions"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you finish the reading for class?",
+       "answer": "I read most of it but not the last chapter",
+       "distractor": "chapters"
+      },
+      {
+       "context": "Where are you going after lunch?",
+       "answer": "I'm going to the library to study for my test",
+       "distractor": "went"
+      },
+      {
+       "context": "What did the manager say about the meeting?",
+       "answer": "She said the meeting would start at ten o'clock",
+       "distractor": "will"
+      },
+      {
+       "context": "Do you want to get coffee later?",
+       "answer": "I would love to but I have to work tonight",
+       "distractor": "working"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you at the study group yesterday?",
+       "answer": "I had to stay late at work to help my manager",
+       "distractor": "staying"
+      },
+      {
+       "context": "Did the professor say when the essays will be returned?",
+       "answer": "She told us they would be returned next Tuesday",
+       "distractor": "will"
+      },
+      {
+       "context": "What did you think of the new coffee shop?",
+       "answer": "The coffee was great but the line was too long",
+       "distractor": "were"
+      },
+      {
+       "context": "Can you tell me where the lab is?",
+       "answer": "I'm not sure which floor the chemistry lab is on",
+       "distractor": "does"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Have you decided which internship to accept?",
+       "answer": "I haven't decided whether to accept the offer from the museum",
+       "distractor": "deciding"
+      },
+      {
+       "context": "Why did the experiment take so long?",
+       "answer": "The equipment we ordered was not delivered until last Friday",
+       "distractor": "were"
+      },
+      {
+       "context": "What did the advisor want to know?",
+       "answer": "She asked how many credits I had already completed",
+       "distractor": "did"
+      },
+      {
+       "context": "Is the group presentation ready?",
+       "answer": "Almost but we still need to add a conclusion slide",
+       "distractor": "adding"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You signed up and paid for a two-day weekend photography workshop at a community arts center. You just learned that a family event will keep you from attending the second day.",
+    "recipient": "Ms. Alvarez, the workshop coordinator",
+    "points": [
+     "Explain your situation and which day you can attend",
+     "Ask whether you can make up the second day in a future session",
+     "Ask what will happen to the fee for the day you will miss"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are training to work at the information desk of a science museum. Listen to your supervisor and repeat what she says.",
+    "sentences": [
+     "Strollers are allowed in every gallery.",
+     "The planetarium show begins every hour on the hour.",
+     "Visitors with a membership card do not need to wait in line.",
+     "If a child gets separated from a parent, call security right away on the radio.",
+     "Please remind guests that food and drinks are allowed only in the cafe on the first floor.",
+     "At closing time, walk through each gallery and politely let visitors know the museum closes in fifteen minutes."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Technology and keeping in touch",
+    "questions": [
+     "Tell me about a time you used technology to stay in touch with someone who lives far away.",
+     "Do you prefer sending text messages or talking on the phone? Why?",
+     "Some people say smartphones have made people less social when they are together in person. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
