@@ -1,0 +1,1035 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "version": 1,
+ "createdAt": "2026-12-23T09:55:13Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-23T09:55:35Z",
+  "mismatches": 5,
+  "fixed": [
+   "0 answer-key mismatches; 5 flags (4 in W0 build, 1 in R0 ctw)",
+   "W0 3.5 i2: heater item had two word orders; rewritten ('I think the heater is broken again')",
+   "W0 4.5 i2: movable 'next semester'; replaced with biology-class item",
+   "W0 5.5 i0: distractor 'if' also valid; changed to 'weather'",
+   "W0 5.5 i1: vans/drivers reversible; replaced with bus-reservation item",
+   "R0 5.5: 'tran_____' allowed transform/transmute; blank moved to 'vegetation'",
+   "Round 2 clean; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "soil",
+    "pos": "n.",
+    "ko": "흙, 토양",
+    "ex": "Earthworms help keep the soil healthy for plants."
+   },
+   {
+    "w": "donate",
+    "pos": "v.",
+    "ko": "기부하다",
+    "ex": "Students can donate warm coats to local families."
+   },
+   {
+    "w": "coast",
+    "pos": "n.",
+    "ko": "해안",
+    "ex": "Lighthouses warn ships that they are close to the coast."
+   },
+   {
+    "w": "mirror",
+    "pos": "n.",
+    "ko": "거울",
+    "ex": "Early lighthouses used curved mirrors to reflect light."
+   },
+   {
+    "w": "narrow",
+    "pos": "v.",
+    "ko": "좁히다",
+    "ex": "The professor told her to narrow her research topic."
+   },
+   {
+    "w": "tunnel",
+    "pos": "n.",
+    "ko": "굴, 터널",
+    "ex": "Earthworms dig tunnels as they move through the ground."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "decompose",
+    "pos": "v.",
+    "ko": "분해되다, 썩다",
+    "ex": "Fallen leaves slowly decompose and enrich the soil."
+   },
+   {
+    "w": "fertile",
+    "pos": "adj.",
+    "ko": "비옥한",
+    "ex": "Farmers prefer fertile land for growing crops."
+   },
+   {
+    "w": "visible",
+    "pos": "adj.",
+    "ko": "눈에 보이는",
+    "ex": "The beam was visible from more than twenty miles away."
+   },
+   {
+    "w": "beam",
+    "pos": "n.",
+    "ko": "광선, 빛줄기",
+    "ex": "The lighthouse sent a strong beam of light across the water."
+   },
+   {
+    "w": "proposal",
+    "pos": "n.",
+    "ko": "제안(서)",
+    "ex": "Please send me a one-paragraph proposal by Friday."
+   },
+   {
+    "w": "productivity",
+    "pos": "n.",
+    "ko": "생산성",
+    "ex": "Some managers believe a shorter workweek can increase productivity."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "aerate",
+    "pos": "v.",
+    "ko": "(흙 등에) 공기를 통하게 하다",
+    "ex": "Earthworm burrows aerate compacted soil."
+   },
+   {
+    "w": "porous",
+    "pos": "adj.",
+    "ko": "구멍이 많은, 다공성의",
+    "ex": "Porous soil allows rainwater to drain quickly."
+   },
+   {
+    "w": "ingest",
+    "pos": "v.",
+    "ko": "섭취하다, 삼키다",
+    "ex": "Earthworms ingest soil along with decaying leaves."
+   },
+   {
+    "w": "incremental",
+    "pos": "adj.",
+    "ko": "점진적인",
+    "ex": "The company made incremental improvements to its design over many years."
+   },
+   {
+    "w": "hazardous",
+    "pos": "adj.",
+    "ko": "위험한",
+    "ex": "Rocky coastlines were hazardous for ships at night."
+   },
+   {
+    "w": "advocate",
+    "pos": "v.",
+    "ko": "옹호하다, 지지하다",
+    "ex": "Some economists advocate a shorter workweek for office employees."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How earthworms improve soil"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Earthworms are small animals, but they do important work in the soil. They {d|ig} long {tun|nels} as they {mo|ve} through the {gro|und}. These tunnels let {a|ir} and rainwater reach plant {ro|ots} deep below. Earthworms also {e|at} dead leaves, grass, and other plant matter. Their {wa|ste} is full of nutrients that help plants {gr|ow}. For this reason, farmers and gardeners are usually {ha|ppy} to find many worms in their gardens and fields."
+    },
+    "4.5": {
+     "paragraph": "Earthworms play a surprisingly large role in keeping soil healthy. As they {bur|row}, they create {chan|nels} that allow air and water to {pene|trate} deeper into the ground. They also {con|sume} fallen leaves and other {org|anic} material, breaking it down into smaller {pie|ces}. The castings they leave {beh|ind} are rich in nitrogen and other nutrients that plants {ne|ed}. In addition, by mixing the upper and lower {lay|ers} of soil, earthworms help {distr|ibute} these nutrients more evenly."
+    },
+    "5.5": {
+     "paragraph": "Charles Darwin devoted his final book to earthworms, arguing that these modest creatures had shaped the landscape more profoundly than most people {imag|ined}. By ingesting soil and {deca|ying} {veget|ation}, earthworms transform organic matter into nutrient-rich {cast|ings} that enhance soil {fert|ility}. Their {exte|nsive} burrow systems improve {drai|nage} and aeration, {allo|wing} roots to penetrate compacted ground. Moreover, their constant {acti|vity} gradually buries objects lying on the surface, a process Darwin {docum|ented} by measuring how quickly stones sank in his fields."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Flyer",
+    "text": "WINTER COAT DRIVE\n\nHelp keep our neighbors warm this season!\n\nThe Student Volunteer Center is collecting gently used coats, hats, gloves, and scarves for local families. All sizes are welcome, but children's coats are especially needed.\n\nDrop-off dates: January 5–16\nWhere: Collection bins in the lobby of the Student Union and at the front desk of each residence hall\n\nPlease make sure all items are clean and have working zippers or buttons. We cannot accept items with large holes or stains.\n\nWant to do more? Volunteers are needed to sort donations on Saturday, January 17, from 10 a.m. to 2 p.m. Sign up at the Volunteer Center office in Room 112 of the Student Union. Each volunteer will receive a free lunch.\n\nQuestions? Email volunteer@campus.edu"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the flyer?",
+       "options": [
+        "To advertise a sale on winter coats",
+        "To invite students to a holiday party",
+        "To announce a new store in the Student Union",
+        "To ask people to donate warm clothing"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Where can people drop off items?",
+       "options": [
+        "Only at the homes of local families",
+        "At a clothing store near campus",
+        "In a classroom on the first floor of the library",
+        "In bins at the Student Union and the residence halls"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What kind of item is especially needed?",
+       "options": [
+        "Scarves",
+        "Children's coats",
+        "Winter boots",
+        "Adult gloves"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the flyer, which item would NOT be accepted?",
+       "options": [
+        "An adult coat in a large size",
+        "A clean child's hat",
+        "A coat with a large stain",
+        "A used pair of gloves with no holes"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will people who help sort donations receive?",
+       "options": [
+        "Payment for each hour they work",
+        "A new winter coat",
+        "A gift card from the Student Union",
+        "A free lunch"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the donated items?",
+       "options": [
+        "They will be collected for a full month.",
+        "They will be sold to raise money for the center.",
+        "They must be dropped off at Room 112.",
+        "They will be given to people outside the university."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the flyer mention working zippers and buttons?",
+       "options": [
+        "To explain how volunteers will sort the coats",
+        "To suggest that only new coats are wanted",
+        "To show that donated items should be ready to wear",
+        "To ask volunteers to repair damaged coats"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "A student plans to bring two clean coats on January 20. Based on the flyer, what problem will the student have?",
+       "options": [
+        "The collection period will already be over.",
+        "The coats will be too large to accept.",
+        "The bins will only accept children's clothing.",
+        "The student will first need to sign up in Room 112."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which statement would the organizers most likely agree with?",
+       "options": [
+        "Only brand-new clothing is truly helpful to families.",
+        "Donations should be in good enough condition for others to use.",
+        "Volunteers should be paid for the time they spend sorting.",
+        "Adult clothing is needed more than children's clothing."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Fresnel Lens and the Modern Lighthouse",
+    "text": "For centuries, lighthouses struggled with a basic problem: their lamps were bright up close, but much of the light was wasted. Early lighthouses used fires or oil lamps placed in front of curved metal mirrors, which reflected only part of the light toward the sea. Ships often could not see the warning until they were dangerously near the rocks.\n\nIn 1822, the French engineer Augustin Fresnel proposed a solution. A traditional glass lens strong enough to focus a lighthouse beam would have been enormously thick and heavy, and it would have absorbed much of the light passing through it. Fresnel realized that only the curved surface of a lens actually bends light. He therefore divided the lens into a series of thin, concentric rings of glass, each angled to redirect light in the same direction. The result was a lens that was far lighter than a solid one yet focused light just as effectively.\n\nThe impact was dramatic. A lighthouse equipped with a Fresnel lens could cast a beam visible more than twenty miles away. By the late nineteenth century, these lenses had been installed along coastlines around the world, and the same basic design is still used today in some car headlights, projectors, and traffic signals."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "The childhood of a famous French engineer",
+        "Why ships stopped using lighthouses in the 1800s",
+        "How oil lamps were made safer for sailors",
+        "How a new lens design made lighthouses more effective"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, what did early lighthouses use to direct their light?",
+       "options": [
+        "Colored glass windows",
+        "Thin rings of glass",
+        "Electric lights",
+        "Curved metal mirrors"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the passage, why was a traditional lens a poor choice for a lighthouse?",
+       "options": [
+        "It made the lamp too hot to use.",
+        "It could not be made from glass.",
+        "It was too small to be seen from ships.",
+        "It would have been very thick and heavy."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"enormously\" in the passage is closest in meaning to",
+       "options": [
+        "extremely",
+        "usually",
+        "strangely",
+        "slightly"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, where is the Fresnel lens design used today?",
+       "options": [
+        "In some car headlights",
+        "In metal mirrors",
+        "In ships' engines",
+        "In reading glasses"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that much of the light from early lighthouses was wasted?",
+       "options": [
+        "To explain why fires were replaced by oil lamps",
+        "To show that ships rarely needed lighthouses",
+        "To argue that early lighthouses were built in the wrong places",
+        "To introduce the problem that Fresnel's invention solved"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what did Fresnel realize?",
+       "options": [
+        "Light travels farther over water at night.",
+        "Metal mirrors reflect more light than glass does.",
+        "Thick lenses focus light better than thin ones.",
+        "Only the curved surface of a lens bends light."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"cast\" in the passage is closest in meaning to",
+       "options": [
+        "block",
+        "absorb",
+        "measure",
+        "project"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about ships before lighthouses used Fresnel lenses?",
+       "options": [
+        "They had a greater risk of hitting rocks near the shore.",
+        "They depended mainly on electric signals.",
+        "They carried their own lenses to see the shore.",
+        "They rarely sailed close to the coast."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the passage, which is true of the rings in a Fresnel lens?",
+       "options": [
+        "Together they were thicker than a traditional lens.",
+        "Each ring was angled to send light in the same direction.",
+        "They were made of polished metal.",
+        "They were arranged in a straight line."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of paragraph 3?",
+       "options": [
+        "To describe the effects and lasting influence of Fresnel's design",
+        "To present criticism of Fresnel's design",
+        "To explain how car headlights were invented",
+        "To describe how Fresnel lenses were manufactured"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from the passage? \"A traditional glass lens strong enough to focus a lighthouse beam would have been enormously thick and heavy, and it would have absorbed much of the light passing through it.\"",
+       "options": [
+        "A conventional lens powerful enough for a lighthouse would have been very heavy and would have blocked much of its own light.",
+        "Because lighthouse beams were so heavy, the lenses that focused them had to be thick and strong.",
+        "A thick lens could focus more light than a thin one, although it was much heavier.",
+        "Traditional lenses were strong but absorbed light, so lighthouses stopped using glass entirely."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"concentric\" in the passage is closest in meaning to",
+       "options": [
+        "overlapping randomly",
+        "sharing the same center",
+        "increasingly thick",
+        "evenly colored"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the parts of a traditional lens other than its curved surface?",
+       "options": [
+        "They were removed from lenses in early lighthouses.",
+        "They added weight without helping to focus the light.",
+        "They bent light in the opposite direction.",
+        "They reflected light back toward the lamp."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Based on the passage, why is Fresnel's design still used in devices such as headlights?",
+       "options": [
+        "The design produces light without needing any lamp or bulb.",
+        "These devices benefit from a lens that is light but still focuses light well.",
+        "These devices need lenses that absorb most of the light passing through them.",
+        "Lighthouses no longer need the lenses, so the old ones are reused."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Excuse me, is the computer lab open on Sundays?",
+       "options": [
+        "The computers are very fast.",
+        "No, I don't have a lab partner.",
+        "I opened it on Sunday.",
+        "Yes, from noon to six."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Do you want to get coffee after class?",
+       "options": [
+        "I got it after class.",
+        "The class starts at nine.",
+        "Coffee is made from beans.",
+        "Sure, I have about an hour free."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Where did you buy that backpack?",
+       "options": [
+        "It holds a lot of books.",
+        "At the bookstore on campus.",
+        "Yes, I'll buy one too.",
+        "I bought it yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Have you finished the math homework?",
+       "options": [
+        "Math is in the room upstairs.",
+        "I finished it next week.",
+        "Almost. I just have two problems left.",
+        "I'll finish math last year."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Sorry I'm late. The bus was really slow.",
+       "options": [
+        "Yes, the bus is sorry.",
+        "That's okay. We just started.",
+        "The bus is red and white.",
+        "I'm late too, tomorrow."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Do you happen to know if the professor posted the grades yet?",
+       "options": [
+        "I checked this morning, and they weren't up.",
+        "The professor happens to be tall.",
+        "I'll post the letter tomorrow.",
+        "Yes, my grade was posted next week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm thinking of taking the eight a.m. section next semester.",
+       "options": [
+        "The section is eight pages long.",
+        "Really? I could never get up that early.",
+        "I took it next semester.",
+        "Thinking is very important."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why don't we split the cost of the pizza?",
+       "options": [
+        "The cost was split last year.",
+        "Because the pizza is hot.",
+        "I split my jeans yesterday.",
+        "Good idea. It's about ten dollars each."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Has anyone told you about the change to the meeting time?",
+       "options": [
+        "The meeting room has a clock.",
+        "No, what's going on?",
+        "I told them about it tomorrow.",
+        "Yes, I'll change it to the meeting."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "You look tired. Late night?",
+       "options": [
+        "I'll look tired tomorrow.",
+        "No, I'm not late.",
+        "Yeah, I was up finishing a paper.",
+        "The night was very dark."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the library's closing early again tonight.",
+       "options": [
+        "You can believe it tomorrow.",
+        "I'll close it for you tonight.",
+        "The library was built long ago.",
+        "Tell me about it. I'll have to study in my room."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Any chance you could cover my shift on Friday?",
+       "options": [
+        "I'll cover the book with paper.",
+        "My shift was covered last Friday.",
+        "I wish I could, but I've got plans that night.",
+        "There's a good chance of rain on Friday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "That lecture went way over my head.",
+       "options": [
+        "Did you hit your head on something?",
+        "It was in the room upstairs.",
+        "Yes, the ceiling is very high.",
+        "Same here. Maybe we should go to office hours."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'm not sure this paper is ready to hand in.",
+       "options": [
+        "The paper is white and clean.",
+        "Why don't you ask a tutor to look it over first?",
+        "I handed it in my hand.",
+        "I wasn't sure it was ready yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Don't you think the new schedule is a bit much?",
+       "options": [
+        "It's a lot, but I think we can manage it.",
+        "Yes, it's scheduled at much.",
+        "I think it's about a bit.",
+        "The schedule is printed on paper."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Narrowing a research paper topic",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, Professor Reed. Do you have a few minutes? I wanted to talk about my research paper."
+     },
+     {
+      "speaker": "Man",
+      "text": "Of course, come on in. You're writing about social media, right?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes. My plan was to look at how social media affects teenagers. But I've found hundreds of articles, and I don't know where to start."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's a common problem. The topic is just too broad for a ten-page paper. Is there one part of it that really interests you?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Well, I noticed that my younger brother and his friends use group chats to plan homework together. They share notes and remind each other about deadlines."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's a great angle. Most research focuses on the negative effects, so a paper on how teens use group chats for schoolwork would feel fresh."
+     },
+     {
+      "speaker": "Woman",
+      "text": "But would I find enough sources on something that specific?"
+     },
+     {
+      "speaker": "Man",
+      "text": "You'll probably find a handful of studies, and that's enough. You could also interview a few students, as long as you get permission from their parents first."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh, I hadn't thought about interviews. That actually sounds fun."
+     },
+     {
+      "speaker": "Man",
+      "text": "Good. Just send me a one-paragraph proposal by Friday so I can approve the new focus."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I will. Thanks so much, Professor Reed."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the professor?",
+       "options": [
+        "She missed a class last week.",
+        "She wants to ask about her grade.",
+        "She wants to drop the course.",
+        "She needs help with her paper topic."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the woman say her younger brother and his friends do?",
+       "options": [
+        "They write research papers together.",
+        "They remind her about her deadlines.",
+        "They use group chats to plan homework.",
+        "They interview other students."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the professor ask the woman to do by Friday?",
+       "options": [
+        "Finish her whole paper",
+        "Find ten more articles",
+        "Send him a short proposal",
+        "Interview her brother"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is the woman's main problem at the beginning of the conversation?",
+       "options": [
+        "Her topic is too broad.",
+        "Her paper is much too long.",
+        "She cannot find any articles.",
+        "She missed the deadline for her paper."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the professor like the woman's new idea?",
+       "options": [
+        "It would let her finish the paper very quickly.",
+        "It would not require any outside sources.",
+        "He has already written about the same subject.",
+        "Most research looks at negative effects, so it would be fresh."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, what must the woman do before interviewing students?",
+       "options": [
+        "Ask her brother's teacher",
+        "Read hundreds of articles",
+        "Submit her final paper",
+        "Get permission from their parents"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman mention her younger brother?",
+       "options": [
+        "To complain that social media distracts him",
+        "To show that teenagers spend too much time online",
+        "To ask whether he can help her write the paper",
+        "To explain where her idea for a narrower topic came from"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor imply about sources for the new topic?",
+       "options": [
+        "Sources on this topic do not exist yet.",
+        "Interviews cannot be used as sources.",
+        "A small number of studies will be sufficient.",
+        "She will still need hundreds of articles."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the woman's attitude toward the idea of interviews?",
+       "options": [
+        "She has already done several.",
+        "She worries it will take too long.",
+        "She is enthusiastic about it.",
+        "She doubts that it is allowed."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Dining services during winter break",
+    "speaker": "Director of campus dining services",
+    "gender": "man",
+    "text": "Good afternoon, students. This is an announcement from Campus Dining Services about meals during winter break. Starting this Saturday, the main dining hall will close for the break. Students who are staying on campus can eat at the small café on the first floor of the library, which will serve breakfast from eight to ten and dinner from five to seven each day. Please note that lunch will not be served. Meal plans will not work at the café during the break. Instead, each student staying on campus will receive a card with one hundred dollars to spend on food. You can pick up your card at the housing office starting Friday. The café will be closed on December twenty-fifth and January first. The main dining hall will reopen with regular hours on January twelfth. Have a restful break."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "Changes to meal service during winter break",
+        "A new menu at the main dining hall",
+        "Holiday events at the housing office",
+        "Job openings in campus dining"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When does the café serve dinner?",
+       "options": [
+        "From twelve to two",
+        "From five to seven",
+        "From eight to ten",
+        "From six to eight"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When will the main dining hall reopen?",
+       "options": [
+        "On December twenty-fifth",
+        "On January twelfth",
+        "On January second",
+        "On January first"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will students who stay on campus receive?",
+       "options": [
+        "A refund for their meal plan",
+        "A card with money to spend on food",
+        "A new meal plan for the spring",
+        "A free holiday dinner"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why will students need the card during the break?",
+       "options": [
+        "The housing office requires it for entry.",
+        "The main dining hall charges extra during the break.",
+        "The café accepts only cash.",
+        "Their meal plans will not work at the café."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "On which of these days will a student NOT be able to eat at the café?",
+       "options": [
+        "December thirty-first",
+        "December twenty-fourth",
+        "December twenty-fifth",
+        "January second"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about students who stay on campus during the break?",
+       "options": [
+        "They must eat all their meals at the housing office.",
+        "They will receive their food cards after the break ends.",
+        "They will need to find their own food in the middle of the day.",
+        "They will be able to use their meal plans at the main dining hall."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the speaker mention the housing office?",
+       "options": [
+        "To encourage students to apply for spring housing",
+        "To explain where to report problems with meal plans",
+        "To tell students where to pick up their food cards",
+        "To announce that it will close for the break"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the speaker mention December twenty-fifth and January first?",
+       "options": [
+        "To list the dates of special holiday meals",
+        "To give the only dates when lunch will be served",
+        "To warn students that the café will be closed on those days",
+        "To say when the food cards can be picked up"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going this afternoon?",
+       "answer": "I am going to the bank to open an account",
+       "distractor": "opened"
+      },
+      {
+       "context": "Did you like the movie last night?",
+       "answer": "I fell asleep before the end of the film",
+       "distractor": "felt"
+      },
+      {
+       "context": "Why is the classroom so cold today?",
+       "answer": "I think the heater is broken again",
+       "distractor": "broke"
+      },
+      {
+       "context": "Can you help me with my essay?",
+       "answer": "I would be happy to read it for you",
+       "distractor": "reading"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why did you move to a new apartment?",
+       "answer": "My old place was too far from campus",
+       "distractor": "farther"
+      },
+      {
+       "context": "Did you get the job at the bookstore?",
+       "answer": "They told me they would call me next week",
+       "distractor": "called"
+      },
+      {
+       "context": "What did the advisor suggest about your schedule?",
+       "answer": "She recommended that I drop my biology class",
+       "distractor": "dropping"
+      },
+      {
+       "context": "Have you seen the new art exhibit?",
+       "answer": "Not yet but I am planning to go this weekend",
+       "distractor": "plan"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "What did the professor want to know about your project?",
+       "answer": "She asked whether we had collected enough data to support our claims",
+       "distractor": "weather"
+      },
+      {
+       "context": "Why was the field trip canceled?",
+       "answer": "The bus company canceled our reservation at the last minute",
+       "distractor": "cancel"
+      },
+      {
+       "context": "What did the manager say about the new policy?",
+       "answer": "He explained that it would not take effect until March",
+       "distractor": "affect"
+      },
+      {
+       "context": "Do you know why the lab results were delayed?",
+       "answer": "Apparently one of the machines needed to be repaired",
+       "distractor": "repairing"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Okafor",
+    "course": "Business Management",
+    "question": "Several companies have experimented with a four-day workweek, in which employees work fewer days for the same pay. Supporters say it improves productivity and well-being, while critics worry about customer service and costs. Should more companies adopt a four-day workweek? Why or why not?",
+    "posts": [
+     {
+      "name": "Priya",
+      "text": "I support the four-day week. My aunt's company switched last year, and she says people waste less time in meetings because they know every hour counts. An extra day off also gives workers time for errands and family, so they come back rested. Happier employees usually stay longer, which saves companies money on hiring."
+     },
+     {
+      "name": "Marcus",
+      "text": "I think it works for some offices but not for most businesses. Restaurants, hospitals, and stores need staff every day, so a four-day schedule would mean hiring more people or leaving customers waiting. Also, longer workdays can be exhausting. I'd rather see companies offer flexible hours than force everyone into one model."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are training to work at a campus coffee shop. Listen to your manager and repeat what he says.",
+    "sentences": [
+     "Please wash your hands before starting.",
+     "The paper cups are stored under the counter.",
+     "Ask every customer which size of cup they would like.",
+     "If someone orders a cold drink, fill the cup with ice first.",
+     "Before closing at night, make sure that all of the coffee machines are turned off.",
+     "When the line gets long, one person should take orders while the other person makes the drinks quickly."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Holidays and celebrations",
+    "questions": [
+     "What is your favorite holiday, and how do you usually celebrate it?",
+     "Tell me about a celebration that was especially memorable for you. What made it special?",
+     "Some people think holidays have become too focused on shopping and gifts. Do you agree? Why or why not?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
