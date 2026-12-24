@@ -1,0 +1,1059 @@
+{
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "version": 1,
+ "createdAt": "2026-12-24T09:55:57Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-24T09:56:19Z",
+  "mismatches": 3,
+  "fixed": [
+   "1 key mismatch + 2 flags, all in W0 4.5; MCQ/ctw keys all matched",
+   "W0 4.5 i1: 'schedule at the bookstore' gave a second order; replaced with 'I couldn't fit it into my work schedule'",
+   "W0 4.5 i2: 'will' -> 'would' (reported speech); solver had miscounted 'the'",
+   "Round 2 clean; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "steam",
+    "pos": "n.",
+    "ko": "증기, 수증기",
+    "ex": "When water boils, it turns into steam."
+   },
+   {
+    "w": "rust",
+    "pos": "n.",
+    "ko": "녹",
+    "ex": "An old iron gate left outside will slowly become covered in rust."
+   },
+   {
+    "w": "load",
+    "pos": "v.",
+    "ko": "(짐을) 싣다",
+    "ex": "Workers used cranes to load the containers onto the ship."
+   },
+   {
+    "w": "scratch",
+    "pos": "n.",
+    "ko": "긁힌 자국",
+    "ex": "The bike has a small scratch on its frame."
+   },
+   {
+    "w": "major",
+    "pos": "n.",
+    "ko": "전공",
+    "ex": "She is still trying to choose a major."
+   },
+   {
+    "w": "sort",
+    "pos": "v.",
+    "ko": "분류하다, 정리하다",
+    "ex": "Volunteers sort the bottles by color."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "pressure",
+    "pos": "n.",
+    "ko": "압력",
+    "ex": "The pressure of the water above keeps the deeper water from boiling."
+   },
+   {
+    "w": "dock",
+    "pos": "n.",
+    "ko": "부두",
+    "ex": "In the past, a cargo ship could stay at the dock for a week."
+   },
+   {
+    "w": "efficiency",
+    "pos": "n.",
+    "ko": "효율(성)",
+    "ex": "Standard containers greatly improved the efficiency of shipping."
+   },
+   {
+    "w": "coating",
+    "pos": "n.",
+    "ko": "얇은 막, 코팅",
+    "ex": "A thin coating of red dust covers the surface of Mars."
+   },
+   {
+    "w": "declare",
+    "pos": "v.",
+    "ko": "(공식적으로) 정하다, 선언하다",
+    "ex": "Most students declare a major by the end of their second year."
+   },
+   {
+    "w": "motivated",
+    "pos": "adj.",
+    "ko": "의욕이 있는, 동기 부여된",
+    "ex": "Students stay motivated when they enjoy what they are learning."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "superheated",
+    "pos": "adj.",
+    "ko": "과열된 (끓는점 이상으로 가열된)",
+    "ex": "Superheated water can stay liquid above its normal boiling point."
+   },
+   {
+    "w": "oxidize",
+    "pos": "v.",
+    "ko": "산화하다",
+    "ex": "Iron oxidizes when it is exposed to oxygen and water."
+   },
+   {
+    "w": "constrict",
+    "pos": "v.",
+    "ko": "좁히다, 수축시키다",
+    "ex": "Narrow rock passages constrict the flow of water underground."
+   },
+   {
+    "w": "periodic",
+    "pos": "adj.",
+    "ko": "주기적인",
+    "ex": "Some geysers are famous for their periodic eruptions."
+   },
+   {
+    "w": "infrastructure",
+    "pos": "n.",
+    "ko": "(사회) 기반 시설",
+    "ex": "Container shipping required new port infrastructure, such as giant cranes."
+   },
+   {
+    "w": "logistics",
+    "pos": "n.",
+    "ko": "물류, 실행 계획",
+    "ex": "Modern logistics depends heavily on standardized shipping containers."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How geysers erupt"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "A geyser is a hot spring that sometimes shoots water high into the air. Deep under the {gro|und}, rainwater collects in {nar|row} spaces between rocks. Hot rock {fr|om} an old volcano heats this {wa|ter} slowly. Because the water is {tra|pped} under heavy layers, it cannot {eas|ily} turn into steam. After some time, the {pres|sure} becomes too strong, and the water {bur|sts} out through a small {ope|ning}. Then the {em|pty} spaces fill with water again, and the cycle starts over."
+    },
+    "4.5": {
+     "paragraph": "Geysers are among the rarest natural features on Earth, with only about a thousand active ones worldwide. They {fo|rm} only where three {condi|tions} exist together: a steady {sup|ply} of groundwater, an intense {sou|rce} of heat, and a system of {nar|row} underground channels. As water {si|nks} toward hot rock, it becomes superheated, {reac|hing} temperatures above its normal boiling point because of the {pres|sure} above it. When some water finally {fla|shes} into steam, it pushes the water column upward, causing a powerful {erup|tion}."
+    },
+    "5.5": {
+     "paragraph": "The periodic behavior of geysers has long fascinated geologists, since few natural phenomena combine such regularity with such violence. A geyser's {plum|bing} typically consists of {const|ricted} conduits that prevent {conve|ction} from distributing heat {eve|nly}. Consequently, water at depth becomes {super|heated} while cooler water above acts as a {l|id}. Once a small {vol|ume} boils, the {resu|lting} drop in pressure triggers a chain reaction, {transf|orming} much of the column into steam almost {inst|antly}."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Classified ad",
+    "text": "FOR SALE: Commuter Bicycle\n\nBlue 21-speed bike, about three years old. I rode it to campus every day, but I'm moving to an apartment downtown next month and won't need it anymore.\n\nCondition: Very good. New tires and brakes were put on in September. There is a small scratch on the frame, but it doesn't affect how the bike rides.\n\nIncludes: front and rear lights, a lock with two keys, and a basket.\n\nPrice: $180 (I paid $450 new). I won't go lower than $150.\n\nSize: fits riders from about 5'4\" to 5'10\".\n\nTest rides are welcome on weekends. Text Dana at 555-0147. Please don't call, since I'm in class most of the day.\n\nCash only. The first person to pay takes it home."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the ad?",
+       "options": [
+        "To advertise a bike repair shop",
+        "To sell a used bicycle",
+        "To ask people to join a cycling club",
+        "To find a roommate for a new apartment"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why is Dana selling the bike?",
+       "options": [
+        "Dana is moving to an apartment downtown.",
+        "The bike is too small for Dana.",
+        "Dana bought a new car.",
+        "The bike needs expensive repairs."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which of these comes with the bike?",
+       "options": [
+        "A lock with two keys",
+        "A helmet",
+        "A bike rack for a car",
+        "A new seat"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the ad, what was replaced in September?",
+       "options": [
+        "The seat and the chain",
+        "The tires and brakes",
+        "The frame and the basket",
+        "The lights and the lock"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How should an interested buyer contact Dana?",
+       "options": [
+        "By sending an email",
+        "By sending a text message",
+        "By visiting Dana's new apartment",
+        "By calling during class hours"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about Dana?",
+       "options": [
+        "Dana is a student.",
+        "Dana has sold several bikes before.",
+        "Dana does not live near campus now.",
+        "Dana works at a bike shop."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A buyer offers Dana $140 in cash. What will Dana most likely do?",
+       "options": [
+        "Refuse, because the offer is below Dana's lowest price",
+        "Accept, but keep the lights and the lock",
+        "Ask the buyer to wait until next month",
+        "Accept, because the buyer is paying in cash"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does Dana mention the scratch on the frame?",
+       "options": [
+        "To explain why the price is lower than $150",
+        "To be honest about a small flaw that does not matter much",
+        "To warn that the bike may not be safe to ride",
+        "To show that the bike was used for racing"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which person would the bike most likely suit best?",
+       "options": [
+        "A 5'7\" student who wants to ride to class after dark",
+        "A child who is learning to ride",
+        "A 6'2\" rider who needs a racing bike",
+        "A student who wants to pay with a credit card"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Shipping Container and Global Trade",
+    "text": "Before the 1950s, loading a cargo ship was slow, costly work. Goods arrived at the docks in sacks, barrels, and crates of every size, and teams of dockworkers carried them onto the ship one piece at a time. A large vessel could spend a week or more in port, and theft and damage were common. In many cases, the cost of moving goods through a port was greater than the cost of carrying them across the ocean.\n\nIn 1956, an American trucking businessman named Malcom McLean tried a different approach. He loaded fifty-eight metal boxes, each about the size of a truck trailer, onto a converted tanker ship that sailed from New Jersey to Texas. The idea was simple: instead of handling each item separately, workers would pack goods into large, standard-sized boxes that could move directly from trucks or trains to ships and back again without ever being opened.\n\nThe results were remarkable. Loading costs fell sharply, and ships that once waited in port for days could be unloaded in hours. However, the change did not happen overnight. Ports had to build enormous cranes, and companies had to agree on common container sizes, a process that took years. Once these standards were in place, shipping became so cheap that manufacturers could produce goods far from where they were sold, helping to create the global economy we know today."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How tanker ships were first built",
+        "Why dockworkers stopped working at ports",
+        "How standard containers changed shipping and trade",
+        "Why New Jersey and Texas became trading partners"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, how were goods loaded onto ships before the 1950s?",
+       "options": [
+        "Large cranes lifted them in metal boxes.",
+        "Machines poured them into the ship's hold.",
+        "Trains drove directly onto the ships.",
+        "Workers carried them on one piece at a time."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What did McLean do in 1956?",
+       "options": [
+        "He invented a new kind of truck trailer for trains.",
+        "He started a company that built barrels and crates.",
+        "He opened the first port with large cranes.",
+        "He shipped metal boxes from New Jersey to Texas on a converted ship."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"remarkable\" in the passage is closest in meaning to",
+       "options": [
+        "impressive",
+        "expected",
+        "temporary",
+        "harmful"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, what had to happen before container shipping could spread?",
+       "options": [
+        "Manufacturers needed to move their factories near ports.",
+        "Ports needed cranes, and companies needed to agree on container sizes.",
+        "Ships needed to become much faster.",
+        "Dockworkers needed to learn how to build containers."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that moving goods through a port could cost more than carrying them across the ocean?",
+       "options": [
+        "To explain why ships carried fewer goods than before",
+        "To argue that ports should charge lower fees",
+        "To emphasize how inefficient the old way of loading was",
+        "To show that ocean travel was becoming more dangerous"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"converted\" in the passage is closest in meaning to",
+       "options": [
+        "damaged",
+        "modified",
+        "enlarged",
+        "purchased"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what was the main advantage of McLean's idea?",
+       "options": [
+        "Each item could be inspected more carefully at the port.",
+        "Goods did not have to be unpacked when moving between trucks, trains, and ships.",
+        "Trucks could carry goods across the ocean.",
+        "Ships could be built more cheaply."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about dockworkers after containers became common?",
+       "options": [
+        "Fewer of them were needed to load and unload ships.",
+        "They spent more days on each ship than before.",
+        "They began working mainly on trucks and trains.",
+        "They had to carry heavier sacks and barrels."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is the purpose of paragraph 3?",
+       "options": [
+        "To argue that the global economy has harmed ports",
+        "To describe the problems of shipping before the 1950s",
+        "To compare McLean's idea with an earlier invention",
+        "To describe the effects of containers and explain why their adoption took time"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author write \"However, the change did not happen overnight\"?",
+       "options": [
+        "To explain why ships took days to unload",
+        "To introduce a criticism of container sizes",
+        "To qualify the previous claim by noting that the shift was gradual",
+        "To suggest that McLean's results had been exaggerated"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which sentence best expresses the essential information in the last sentence of the passage?",
+       "options": [
+        "After standards were set, cheap shipping let factories operate far from their customers, which helped build today's global economy.",
+        "The global economy made shipping cheaper, so factories moved closer to ports.",
+        "Because goods were sold far away, manufacturers had to agree on container standards.",
+        "Manufacturers created common standards so that they could sell goods in their own regions."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"sharply\" in the passage is closest in meaning to",
+       "options": [
+        "dramatically",
+        "unevenly",
+        "slightly",
+        "briefly"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The author would most likely agree with which statement?",
+       "options": [
+        "The container succeeded only because it was supported by new equipment and shared standards.",
+        "Containers mainly benefited dockworkers rather than manufacturers.",
+        "The container was a complicated idea that few people understood at first.",
+        "Containers became common almost immediately after 1956."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which detail best supports the claim that the old system of loading was inefficient?",
+       "options": [
+        "A large vessel could spend a week or more in port.",
+        "The ship sailed from New Jersey to Texas.",
+        "McLean was a trucking businessman.",
+        "Companies agreed on common container sizes."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "No, go ahead and sit down.",
+        "The seats are blue.",
+        "Yes, I'm taking a math class.",
+        "I took the seat yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "What time does the library close tonight?",
+       "options": [
+        "I think it's open until midnight.",
+        "Tonight is very dark.",
+        "I closed it last week.",
+        "The library closed the book."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you help me carry these boxes?",
+       "options": [
+        "The boxes help me.",
+        "Boxes are made of paper.",
+        "Sure, where do they need to go?",
+        "I carried them yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Have you finished the reading for class?",
+       "options": [
+        "Yes, I read the menu at lunch.",
+        "The class is reading the teacher.",
+        "Almost. I have a few pages left.",
+        "I will finish it last night."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Do you want to get lunch after class?",
+       "options": [
+        "I got lunch tomorrow.",
+        "I want a new class.",
+        "Lunch is a meal.",
+        "I'd love to, but I have a meeting."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the bus was late again.",
+       "options": [
+        "I know. That's the third time this week.",
+        "The bus believed me.",
+        "I will be late again yesterday.",
+        "Buses are bigger than cars."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Would you mind if I borrowed your notes from Monday?",
+       "options": [
+        "Not at all. I'll bring them tomorrow.",
+        "I borrow books every week from it.",
+        "Monday was a borrowed day.",
+        "Yes, I minded the notes."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Did you hear they're changing the deadline for the paper?",
+       "options": [
+        "My headphones are new.",
+        "Really? Is it earlier or later now?",
+        "I heard the paper rip.",
+        "They changed it next month."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was the job interview?",
+       "options": [
+        "I will go there yesterday.",
+        "Jobs are hard to spell.",
+        "It went better than I expected.",
+        "The job interviews me tomorrow."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Are you going to the career fair on Thursday?",
+       "options": [
+        "Careers are long.",
+        "I'd like to, but I have a lab that afternoon.",
+        "The fair was very fair.",
+        "I went to it next Thursday."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm completely swamped with work this week.",
+       "options": [
+        "Do you want me to take over one of your tasks?",
+        "Weeks have seven days.",
+        "I'm swamped last week.",
+        "The swamp is near the lake."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "Actually, I do. Here you go.",
+        "No, I would happen.",
+        "Spare tires are in the car.",
+        "I happened to charge it next week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm on the fence about signing up for the advanced seminar.",
+       "options": [
+        "What's making you hesitate?",
+        "My phone battery is low.",
+        "I signed up for it tomorrow.",
+        "The fence needs to be painted."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Let's call it a day and pick this up tomorrow morning.",
+       "options": [
+        "Mornings are usually cold.",
+        "I'll call the day tomorrow.",
+        "Good idea. I'm exhausted anyway.",
+        "We will pick it up yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I don't suppose the lab will be open over the weekend.",
+       "options": [
+        "I suppose the weekend is open.",
+        "Lab coats are white.",
+        "The lab was opened next weekend.",
+        "Unfortunately not. It reopens on Monday."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Choosing between two majors",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, Mr. Torres. I have an appointment at two. I need to declare my major soon, but I'm stuck between two choices."
+     },
+     {
+      "speaker": "Man",
+      "text": "Sure, have a seat. What are you deciding between?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Chemistry and graphic design. I love both, but they're so different."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's not as unusual as you might think. Have you taken classes in both?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I've taken two chemistry courses and one design course. I got better grades in chemistry, but the design class was the one I looked forward to every week."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's an important detail. Grades matter, but so does what keeps you motivated for four years."
+     },
+     {
+      "speaker": "Woman",
+      "text": "My parents think chemistry is the safer choice for finding a job, though."
+     },
+     {
+      "speaker": "Man",
+      "text": "Well, both fields have good opportunities. Actually, some students combine them, for example by creating scientific illustrations or information graphics for research journals."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Really? I didn't know that was a career."
+     },
+     {
+      "speaker": "Man",
+      "text": "It is. Here's my suggestion: next semester, take one more design course and an upper-level chemistry course. You don't have to declare until the end of spring."
+     },
+     {
+      "speaker": "Woman",
+      "text": "So I have a little more time than I thought. That's a relief."
+     },
+     {
+      "speaker": "Man",
+      "text": "Exactly. And stop by the career center. They can put you in touch with a graduate who works in scientific illustration."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To sign up for a design class",
+        "To ask about a grade in a chemistry course",
+        "To get help choosing a major",
+        "To apply for a job at the career center"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which class did the woman look forward to every week?",
+       "options": [
+        "Her chemistry class",
+        "Her math class",
+        "Her writing class",
+        "Her design class"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man suggest the woman do next semester?",
+       "options": [
+        "Declare her major right away",
+        "Stop taking design courses",
+        "Take one more course in each field",
+        "Take only chemistry courses"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the man imply about grades?",
+       "options": [
+        "They are not the only thing to consider.",
+        "They are usually higher in design courses.",
+        "They do not matter to employers at all.",
+        "They are the most important factor in choosing a major."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man mention scientific illustration?",
+       "options": [
+        "To describe his own career",
+        "To suggest that the woman should change her major to art",
+        "To show that the two fields can be combined",
+        "To explain why chemistry jobs are hard to find"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why is the woman relieved?",
+       "options": [
+        "Her parents agree with her choice.",
+        "The man offered her a job.",
+        "She has already finished her chemistry courses.",
+        "She has more time to decide than she thought."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the woman's parents?",
+       "options": [
+        "They think design jobs pay more than chemistry jobs.",
+        "They work in scientific illustration.",
+        "They would prefer that she choose chemistry.",
+        "They want her to stop taking design classes immediately."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the man's attitude toward the woman's situation?",
+       "options": [
+        "He sees it as common and manageable.",
+        "He thinks she has waited too long to decide.",
+        "He is surprised that she likes both subjects.",
+        "He believes she should follow her parents' advice."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the man, how can the career center help the woman?",
+       "options": [
+        "It can let her declare her major after the spring deadline.",
+        "It can change her grades in her design course.",
+        "It can offer her an internship at a research journal.",
+        "It can connect her with a graduate who works in a field that combines her interests."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "Why Mars Is Red",
+    "gender": "woman",
+    "text": "Today I want to answer a question that sounds simple: why is Mars red? When you look at Mars through a telescope, or even with your own eyes on a clear night, it has a distinct reddish-orange color. For a long time, people connected this color with fire or blood, which is partly why the ancient Romans named the planet after their god of war.\n\nThe real explanation is much less dramatic. It's rust. The surface of Mars is covered with fine dust that contains a lot of iron oxide, the same kind of compound that forms when an iron nail is left out in the rain.\n\nScientists aren't completely sure how all this iron became oxidized. One idea is that billions of years ago, Mars had liquid water on its surface, and that water slowly reacted with iron in the rocks. Another possibility is that sunlight broke apart small amounts of water vapor in the atmosphere, releasing oxygen that combined with the iron over an extremely long period of time.\n\nNow, here's something that surprises many students. The red color is only skin deep. When rovers have drilled just a few centimeters into the ground, they've found gray or dark rock underneath, not red. The rust forms a thin coating on the surface. And because Martian winds constantly lift this dust into the air, the sky on Mars often looks pale orange or pinkish during the day. Interestingly, sunsets there tend to look bluish, which is the opposite of what we usually see on Earth."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "How telescopes were invented",
+        "How rovers are sent to Mars",
+        "Why Mars looks red",
+        "Why the Romans studied the planets"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what gives Mars its red color?",
+       "options": [
+        "Fires burning on the planet's surface",
+        "Dust that contains iron oxide, or rust",
+        "Red light coming from the Sun",
+        "Plants that grow in the Martian soil"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What did rovers find when they drilled into the ground?",
+       "options": [
+        "Gray or dark rock under the surface",
+        "Fresh iron nails",
+        "Liquid water just below the dust",
+        "Rock that was even redder than the surface"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, why did the ancient Romans name the planet after their god of war?",
+       "options": [
+        "Its color reminded people of fire or blood.",
+        "It moved faster than the other planets.",
+        "It appeared in the sky during wars.",
+        "It was the brightest planet in the sky."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention an iron nail left out in the rain?",
+       "options": [
+        "To show that Mars once had heavy rain like Earth",
+        "To explain how rovers drill into rock",
+        "To compare the dust on Mars with familiar rust",
+        "To describe a common experiment in her class"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what is one possible explanation for how the iron on Mars became oxidized?",
+       "options": [
+        "Strong winds heated the iron until it melted.",
+        "Liquid water long ago reacted with iron in the rocks.",
+        "Volcanoes covered the surface with red ash.",
+        "Meteorites brought rust from other planets."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the professor mean when she says \"The red color is only skin deep\"?",
+       "options": [
+        "The red color is slowly disappearing.",
+        "The red material is only a thin layer on the surface.",
+        "Scientists do not know what is under the surface.",
+        "The planet looks red only in photographs."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, why does the sky on Mars often look pinkish during the day?",
+       "options": [
+        "Wind lifts red dust into the air.",
+        "The atmosphere is full of liquid water.",
+        "Light reflects off the planet's oceans.",
+        "Sunlight is weaker on Mars than on Earth."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "How does the professor present the explanations for how the iron became oxidized?",
+       "options": [
+        "As possible ideas that scientists have not yet confirmed",
+        "As old beliefs that scientists now reject",
+        "As explanations that apply only to Earth",
+        "As a single theory that has been fully proven"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the professor mention sunsets on Mars?",
+       "options": [
+        "To explain why telescopes cannot see Mars at night",
+        "To argue that Mars once had an atmosphere like Earth's",
+        "To show that the Romans observed Mars at sunset",
+        "To give another surprising effect of the dust, one that contrasts with Earth"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Based on the talk, what would a photo of a fresh drill hole on Mars most likely show?",
+       "options": [
+        "Material darker than the red surface around it",
+        "Pink dust floating out of the hole",
+        "Bright red rock all the way down",
+        "A layer of liquid water at the bottom"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How does the professor organize the talk?",
+       "options": [
+        "She lists several myths about Mars and asks students to vote on them.",
+        "She raises a simple question, sets aside a traditional association, and then explains the scientific cause and its effects.",
+        "She describes the history of Mars exploration from the earliest rover to the latest.",
+        "She compares Mars with every other planet in order of size."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going after class?",
+       "answer": "I am going to the library to study",
+       "distractor": "went"
+      },
+      {
+       "context": "Why were you late this morning?",
+       "answer": "My alarm did not ring at the right time",
+       "distractor": "rang"
+      },
+      {
+       "context": "Can you come to the meeting tomorrow?",
+       "answer": "Yes but I have to leave a little early",
+       "distractor": "lately"
+      },
+      {
+       "context": "What did you think of the movie?",
+       "answer": "It was much longer than I expected it to be",
+       "distractor": "long"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Have you decided which apartment to rent?",
+       "answer": "I'm leaning toward the one closest to my office",
+       "distractor": "close"
+      },
+      {
+       "context": "Why did you drop the history class?",
+       "answer": "I couldn't fit it into my work schedule",
+       "distractor": "fitting"
+      },
+      {
+       "context": "Did the professor say when the exam would be?",
+       "answer": "She said the exam would be on the last day of class",
+       "distractor": "says"
+      },
+      {
+       "context": "Do you know where I can get my laptop fixed?",
+       "answer": "There's a repair shop right next to the post office",
+       "distractor": "repaired"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why didn't you apply for the internship?",
+       "answer": "I wish I had known about it before the deadline",
+       "distractor": "knew"
+      },
+      {
+       "context": "How is the group project going?",
+       "answer": "Better than I expected now that everyone is contributing",
+       "distractor": "expect"
+      },
+      {
+       "context": "Did you talk to the landlord about the heater?",
+       "answer": "He still hasn't responded to any of my emails",
+       "distractor": "response"
+      },
+      {
+       "context": "What did your manager say about the report?",
+       "answer": "She wants me to add more data before sending it out",
+       "distractor": "sent"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You signed up and paid for an eight-week beginner swimming class at your local community recreation center. The class was supposed to meet on Tuesday evenings. Yesterday, you received a short message saying that the class has been moved to Wednesday mornings, starting next week. You cannot attend at the new time.",
+    "recipient": "Mr. Bennett, the program coordinator at the recreation center",
+    "points": [
+     "Explain the problem with the schedule change",
+     "Describe why you cannot attend at the new time",
+     "Ask what options are available to you"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are training as a volunteer at a city recycling center. Listen to your supervisor and repeat what she says.",
+    "sentences": [
+     "Please wear gloves at all times.",
+     "Glass bottles always go in the green bin.",
+     "Remove any caps or lids before you sort the bottles.",
+     "Cardboard boxes should be flattened and stacked neatly by the back door.",
+     "If you're not sure where an item belongs, please ask a staff member for help.",
+     "At the end of the shift, please sweep the floor and write down how many bags you collected."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Homes and living spaces",
+    "questions": [
+     "Describe the place where you live now. What do you like most about it?",
+     "Tell me about a time you moved to a new home or rearranged your room. How did it go?",
+     "Some people prefer a small home in the center of a city, while others prefer a larger home far from the city. Which do you prefer, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
