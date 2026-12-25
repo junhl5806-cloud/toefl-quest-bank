@@ -1,0 +1,1034 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "version": 1,
+ "createdAt": "2026-12-25T09:56:05Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-25T09:56:05Z",
+  "mismatches": 5,
+  "fixed": [
+   "0 MCQ key mismatches; 1 build mismatch + 4 flags",
+   "W0 3.5 i0: a/the swappable, then 'most of' movable; replaced with library item",
+   "R2 4.5 q0: penny-universities answer only weakly supported; rewritten as paragraph-1 detail question",
+   "L0 5.5 i3: distractor gave unstated gender to Professor Diaz; reworded without pronoun",
+   "R0 4.5/5.5: recognize/catalyzes allowed -ise/-yse spellings; blanks moved to partners/oxidation",
+   "Round 2 clean except W0 replacement; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "glow",
+    "pos": "v.",
+    "ko": "빛나다",
+    "ex": "Fireflies glow in the dark on warm summer nights."
+   },
+   {
+    "w": "insect",
+    "pos": "n.",
+    "ko": "곤충",
+    "ex": "An ant is a small insect that lives in large groups."
+   },
+   {
+    "w": "attract",
+    "pos": "v.",
+    "ko": "끌어들이다",
+    "ex": "Bright flowers attract bees and butterflies."
+   },
+   {
+    "w": "gather",
+    "pos": "v.",
+    "ko": "모이다",
+    "ex": "People gathered in coffeehouses to share the latest news."
+   },
+   {
+    "w": "discuss",
+    "pos": "v.",
+    "ko": "논의하다",
+    "ex": "The class will discuss the reading on Monday."
+   },
+   {
+    "w": "recycle",
+    "pos": "v.",
+    "ko": "재활용하다",
+    "ex": "Many students recycle paper and plastic bottles."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "chemical",
+    "pos": "adj.",
+    "ko": "화학의, 화학적인",
+    "ex": "A chemical reaction can release heat or light."
+   },
+   {
+    "w": "emerge",
+    "pos": "v.",
+    "ko": "나타나다, 생겨나다",
+    "ex": "New ideas often emerge from open discussion."
+   },
+   {
+    "w": "forum",
+    "pos": "n.",
+    "ko": "토론의 장",
+    "ex": "The coffeehouse served as a forum for political debate."
+   },
+   {
+    "w": "commute",
+    "pos": "v.",
+    "ko": "통근하다",
+    "ex": "Many workers commute to the city by train."
+   },
+   {
+    "w": "reluctant",
+    "pos": "adj.",
+    "ko": "꺼리는, 마지못한",
+    "ex": "Some drivers are reluctant to give up their cars."
+   },
+   {
+    "w": "organic",
+    "pos": "adj.",
+    "ko": "유기물의, 유기의",
+    "ex": "Food scraps are organic material that can become compost."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "luminous",
+    "pos": "adj.",
+    "ko": "빛을 내는, 빛나는",
+    "ex": "Some deep-sea fish have luminous organs that attract prey."
+   },
+   {
+    "w": "synchronize",
+    "pos": "v.",
+    "ko": "동시에 맞추다, 동기화하다",
+    "ex": "Certain firefly species synchronize their flashes across an entire forest."
+   },
+   {
+    "w": "suppress",
+    "pos": "v.",
+    "ko": "억압하다, 진압하다",
+    "ex": "The king tried to suppress the coffeehouses but quickly failed."
+   },
+   {
+    "w": "subsidize",
+    "pos": "v.",
+    "ko": "보조금을 지급하다",
+    "ex": "Many cities subsidize public transit to keep fares low."
+   },
+   {
+    "w": "egalitarian",
+    "pos": "adj.",
+    "ko": "평등주의의",
+    "ex": "Coffeehouses were praised for their relatively egalitarian atmosphere."
+   },
+   {
+    "w": "convivial",
+    "pos": "adj.",
+    "ko": "유쾌하고 친목적인",
+    "ex": "The café had a convivial atmosphere that encouraged conversation."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How fireflies make light"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Fireflies are small insects that can make their own light. On warm summer {nig|hts}, you can {s|ee} them flashing in {fie|lds} and near {for|ests}. The light {co|mes} from a special part of the {bo|dy} near the end of the tail. Inside this part, {chem|icals} mix with air to {pro|duce} a cold glow. Each kind of firefly has its own {pat|tern} of flashes. Fireflies use these {sig|nals} to find a partner of the same kind."
+    },
+    "4.5": {
+     "paragraph": "Fireflies are among the few land animals that can produce their own light. This {abi|lity}, known as bioluminescence, comes from a {chem|ical} reaction inside a special {or|gan} near the end of the {abd|omen}. When oxygen {ent|ers} the organ, it reacts with a substance called luciferin, and the {ene|rgy} is released almost {enti|rely} as light rather than heat. Each {spe|cies} flashes in its own {rhy|thm}, which helps males and females recognize {part|ners} of the same kind in the dark."
+    },
+    "5.5": {
+     "paragraph": "The cold light of the firefly is one of the most efficient forms of illumination found in nature. Its {lumine|scence} arises when the {enz|yme} luciferase catalyzes the {oxid|ation} of a {comp|ound} called luciferin, a process that releases its energy as visible light while producing {remar|kably} little heat. {Spe|cies} are {distin|guished} by the duration and {freq|uency} of their flashes, enabling potential mates to identify one another. Yet this {sys|tem} is {vulne|rable} to deception: predatory females of certain genera mimic foreign signals to lure unsuspecting males."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Text messages",
+    "text": "Maya (4:12 PM): Hey, did you book a study room for Thursday? Our chemistry exam is Friday morning.\nLeo (4:15 PM): I tried, but the library rooms are full all week. The earliest opening is Saturday.\nMaya (4:16 PM): That's too late! What about the student center?\nLeo (4:20 PM): You can only reserve rooms there for two hours at a time, so I booked Room 204 from 6 to 8 on Thursday.\nMaya (4:21 PM): Two hours isn't much. Can we stay longer?\nLeo (4:24 PM): Another group has it at 8. But my apartment is close by, so we could move there after 8 and keep going.\nMaya (4:25 PM): Perfect. I'll bring the practice problems. Can you ask Sam if he wants to join?\nLeo (4:26 PM): Already did. He'll come at 7, after his shift ends."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does Maya first write to Leo?",
+       "options": [
+        "To ask him for his chemistry notes",
+        "To ask whether he reserved a place to study",
+        "To tell him that the exam has moved",
+        "To invite him to dinner on Saturday"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Where will the students meet at 6 PM on Thursday?",
+       "options": [
+        "At Sam's workplace",
+        "In a room at the library",
+        "In a room at the student center",
+        "At Leo's apartment"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When is the chemistry exam?",
+       "options": [
+        "On Saturday",
+        "On Friday morning",
+        "On Thursday morning",
+        "On Thursday evening"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why didn't Leo reserve a library room?",
+       "options": [
+        "No rooms were available until Saturday.",
+        "The library closes early on Thursdays.",
+        "He prefers to study at the student center.",
+        "Library rooms cost too much to reserve."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is suggested about the study session?",
+       "options": [
+        "It will take place in the library.",
+        "It will be moved to Saturday.",
+        "It will end before Sam arrives.",
+        "It will continue at another place after 8 PM."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will Maya bring to the study session?",
+       "options": [
+        "A list of available rooms",
+        "Snacks for the group",
+        "Practice problems",
+        "Sam's chemistry textbook"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about Leo's apartment?",
+       "options": [
+        "It is next to the library.",
+        "It is near the student center.",
+        "It is where Sam lives.",
+        "It is larger than Room 204."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does Leo mention that another group has the room at 8?",
+       "options": [
+        "To explain why they cannot extend their time in Room 204",
+        "To show that he reserved the room for two groups",
+        "To suggest that they invite the other group to join them",
+        "To complain that the student center is too crowded"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Based on the messages, what is most likely true about Sam?",
+       "options": [
+        "He will reserve a library room for Saturday.",
+        "He has not been told about the session yet.",
+        "He will miss the first part of the session.",
+        "He is not taking the chemistry exam."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Coffeehouses of Seventeenth-Century London",
+    "text": "In the 1650s, a new kind of public space appeared in England: the coffeehouse. The first one opened in Oxford in 1650, and London's first followed two years later. Within a few decades, the city had hundreds of them. Coffee itself was a novelty, but much of the coffeehouse's appeal lay elsewhere. For a penny, a customer could buy a dish of coffee, sit for hours, read the newspapers kept on the tables, and join conversations with strangers. Because patrons from different social ranks often shared the same long tables, some writers called these places \"penny universities.\"\n\nCoffeehouses soon became centers of business as well as talk. Merchants, ship captains, and traders gathered at particular houses to exchange news about prices and voyages. One of them, Edward Lloyd's coffeehouse, became known for reliable shipping information, and the people who met there to insure ships and cargoes eventually formed the famous insurance market Lloyd's of London.\n\nNot everyone welcomed this lively culture. Government officials worried that coffeehouses spread rumors and political criticism. In 1675, King Charles II issued a proclamation ordering them to close. The public reaction was so strong, however, that the order was withdrawn less than two weeks later, before it ever took effect. The episode showed how quickly the coffeehouse had become a fixture of city life."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How coffee was grown and shipped to England",
+        "The history of English universities",
+        "The life and rule of King Charles II",
+        "How coffeehouses became important places in seventeenth-century England"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the passage, what could a customer do for a penny?",
+       "options": [
+        "Buy a share in a shipping company",
+        "Take a class taught by university professors",
+        "Buy coffee, read newspapers, and talk with others",
+        "Send a letter to another city"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, where did England's first coffeehouse open?",
+       "options": [
+        "In Oxford",
+        "In London",
+        "In a university library",
+        "On a merchant ship"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"novelty\" in the passage is closest in meaning to",
+       "options": [
+        "something bad for health",
+        "something liked by everyone",
+        "something new and unusual",
+        "something very expensive"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What happened to the order to close the coffeehouses?",
+       "options": [
+        "It was used only in Oxford.",
+        "It closed most coffeehouses for several years.",
+        "It was enforced by merchants and ship captains.",
+        "It was withdrawn after a strong public reaction."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to paragraph 1, why did some writers call coffeehouses \"penny universities\"?",
+       "options": [
+        "Because coffeehouses were located inside universities",
+        "Because coffee helped students study longer",
+        "Because people from different social ranks often sat at the same tables",
+        "Because students paid their school fees in coffeehouses"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, why did merchants and traders gather at certain coffeehouses?",
+       "options": [
+        "To exchange news about prices and voyages",
+        "To avoid paying taxes on their cargo",
+        "To protest against the government",
+        "To hire workers for their farms"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about Edward Lloyd's coffeehouse?",
+       "options": [
+        "People involved in shipping trusted the information shared there.",
+        "It was closed by the king's proclamation.",
+        "It sold coffee at a lower price than other houses.",
+        "It was the first coffeehouse in London."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"reliable\" in the passage is closest in meaning to",
+       "options": [
+        "recent",
+        "dependable",
+        "surprising",
+        "secret"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, why were government officials worried about coffeehouses?",
+       "options": [
+        "They thought coffeehouses took business from universities.",
+        "They thought merchants were cheating customers there.",
+        "They thought coffeehouses spread rumors and criticism.",
+        "They thought coffee was harmful to health."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author state that \"much of the coffeehouse's appeal lay elsewhere\"?",
+       "options": [
+        "To imply that coffeehouses were mainly visited by foreign travelers",
+        "To explain why coffee was more popular in Oxford than in London",
+        "To suggest that most coffeehouses were located outside London",
+        "To indicate that the drink itself was not the main attraction"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 1? \"Because patrons from different social ranks often shared the same long tables, some writers called these places 'penny universities.'\"",
+       "options": [
+        "Universities copied the long tables used by coffeehouse owners.",
+        "Writers who visited coffeehouses often sat at long tables with university students.",
+        "Some writers used this name because people of various classes sat and talked together there.",
+        "Coffeehouses charged a penny so that people of high rank would not attend."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the king's proclamation?",
+       "options": [
+        "Most coffeehouse owners supported the government's decision.",
+        "The government underestimated how much the public valued coffeehouses.",
+        "Coffeehouses closed briefly but reopened years later.",
+        "The proclamation succeeded in reducing political criticism."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"fixture\" in the passage is closest in meaning to",
+       "options": [
+        "an expensive luxury",
+        "an established, permanent feature",
+        "a legal requirement",
+        "a short-lived fashion"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the function of paragraph 3 in the passage as a whole?",
+       "options": [
+        "It contrasts English coffeehouses with those in other countries.",
+        "It describes opposition that ultimately revealed how important coffeehouses had become.",
+        "It explains why coffeehouses eventually disappeared from London.",
+        "It shows that the government created the first coffeehouses."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I think it's open until midnight.",
+        "Tonight was very cold.",
+        "Yes, the library has many books.",
+        "I closed the book last night."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Can I borrow your pen for a second?",
+       "options": [
+        "Sure, here you go.",
+        "A second is very short.",
+        "I borrowed it last week.",
+        "It's a blue pen."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "It's at the end of the week.",
+        "Every weekend in May.",
+        "I'll go there this weekend.",
+        "Pretty relaxing, thanks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I'd like a window seat.",
+        "The seats are blue.",
+        "No, go ahead and sit down.",
+        "I took it yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "What time does the bus to the airport leave?",
+       "options": [
+        "I left at noon.",
+        "Every hour, on the hour.",
+        "By bus, I think.",
+        "The airport is very big."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "Did you check your jacket pocket?",
+        "Students need IDs to vote.",
+        "I found it anywhere.",
+        "Your ID is a student."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Would you mind closing the window?",
+       "options": [
+        "The window was closed yesterday.",
+        "The window is very wide.",
+        "I don't mind the view.",
+        "Not at all. It's getting chilly in here."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Did you end up taking the history class?",
+       "options": [
+        "No, it didn't fit my schedule.",
+        "Yes, I'm taking the bus.",
+        "I'll end it next week.",
+        "History is about the past."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Have you heard back about the internship?",
+       "options": [
+        "Yes, I'm going back home.",
+        "Not yet, but they said by Friday.",
+        "I heard it from the back row.",
+        "The internship was heard."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why don't we grab lunch after the lecture?",
+       "options": [
+        "I grabbed it before.",
+        "Because the lecture is long.",
+        "Lunch was in the lecture hall.",
+        "Good idea. I'm starving."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped with work this week.",
+       "options": [
+        "Do you want to push our meeting to next week, then?",
+        "It was a wet week.",
+        "I'll swim there after class.",
+        "Work is three blocks away."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You couldn't have picked a better day for the picnic.",
+       "options": [
+        "The picnic was picked by a day.",
+        "I'll pick a better day next time.",
+        "I know. There's not a cloud in the sky.",
+        "Which day did you pick?"
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I wouldn't count on the shuttle being on time.",
+       "options": [
+        "The time is on the shuttle.",
+        "I counted three shuttles.",
+        "Then I'd better leave a little earlier.",
+        "Shuttles have many seats."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Professor Diaz's exams are no walk in the park.",
+       "options": [
+        "Let's walk in the park afterward.",
+        "So I should start studying early.",
+        "The park is closed for exams.",
+        "The exam was given in the park."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Mind if I tag along to the gallery?",
+       "options": [
+        "The tag is on the gallery.",
+        "The more the merrier.",
+        "The gallery opened in May.",
+        "I minded it last time."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Applying to be a resident assistant",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I'm interested in becoming a resident assistant next year. Is this the right office?"
+     },
+     {
+      "speaker": "Man",
+      "text": "It is. Are you living in one of the residence halls now?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, I'm in Carter Hall. My RA has been really helpful, and I think I'd enjoy doing that job."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. The application opens on February first and closes at the end of the month. You'll need a short essay and two references."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Can one of the references be my RA?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, actually, we encourage that. The other should be a professor or an employer."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Okay. I have a part-time job at the campus bookstore. Would I have to quit?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Not necessarily. RAs can work up to ten hours a week somewhere else, but you'd have to tell your supervisor about your RA schedule."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That should be fine. I work about eight hours a week. What about training?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Training takes place during the two weeks before fall classes start, so you'd need to move in early. That part isn't optional."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Hmm, I usually visit my grandparents in August, so I'll have to plan around that. Thanks for explaining everything."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the office?",
+       "options": [
+        "To complain about her resident assistant",
+        "To ask about becoming a resident assistant",
+        "To request a room in Carter Hall",
+        "To apply for a job at the bookstore"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the woman need for the application?",
+       "options": [
+        "A letter from her grandparents",
+        "A copy of her work schedule",
+        "A list of her classes",
+        "A short essay and two references"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Where does the woman work?",
+       "options": [
+        "At the campus bookstore",
+        "At Carter Hall",
+        "At the housing office",
+        "At a professor's office"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the man say about using the woman's current RA as a reference?",
+       "options": [
+        "It can replace the essay.",
+        "It is not allowed.",
+        "It is allowed only for students in Carter Hall.",
+        "The office encourages it."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must the woman do if she keeps her bookstore job?",
+       "options": [
+        "Reduce her hours to five a week",
+        "Get permission from a professor",
+        "Move to a different residence hall",
+        "Tell her supervisor about her RA schedule"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the woman mention her grandparents?",
+       "options": [
+        "They will write one of her references.",
+        "Her usual August visit may conflict with training.",
+        "They worked as resident assistants.",
+        "They want her to quit her job."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the woman's bookstore job?",
+       "options": [
+        "It is the reason she wants to be an RA.",
+        "It will end before the fall semester.",
+        "It requires her to work on weekends.",
+        "Its hours are within the limit for RAs."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man imply when he says, \"That part isn't optional\"?",
+       "options": [
+        "Students may choose when to move in.",
+        "Training is shorter than it used to be.",
+        "Every new RA must attend the training.",
+        "The training schedule has not been decided."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the woman's attitude toward the training requirement?",
+       "options": [
+        "She accepts it but will need to change her summer plans.",
+        "She is worried it will make her lose her job.",
+        "She thinks it is unfair and plans to ask for an exception.",
+        "She is surprised that the training is free."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Compost bins in the residence halls",
+    "speaker": "Coordinator from the campus sustainability office",
+    "gender": "woman",
+    "text": "Hello, everyone. This is Dana Ruiz from the campus sustainability office. Starting next Monday, every residence hall will have green compost bins in its kitchen and next to the main trash area. You can put fruit and vegetable scraps, coffee grounds, and paper napkins in these bins. Please do not put in meat, dairy products, or plastic of any kind, even if a container says it's biodegradable. Our staff will empty the bins twice a week, and the compost will be used in the campus gardens this spring. To help you get started, we'll give a free countertop container to the first two hundred students who stop by our table in the student union this Wednesday. If you have questions, email our office or ask your hall director."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A new recycling rule for the dining hall",
+        "A job opening in the campus gardens",
+        "A change in the trash pickup schedule for apartments",
+        "A new compost program in the residence halls"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the speaker, which item can students put in the compost bins?",
+       "options": [
+        "Coffee grounds",
+        "Plastic forks",
+        "Cheese",
+        "Leftover chicken"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will happen on Wednesday?",
+       "options": [
+        "The residence hall kitchens will close.",
+        "Students will plant the campus gardens.",
+        "The compost bins will be emptied for the first time.",
+        "Free containers will be given out to students."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "How often will the compost bins be emptied?",
+       "options": [
+        "Every Monday and Wednesday only in spring",
+        "Twice a week",
+        "Once a week",
+        "Once a day"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the speaker say about containers labeled \"biodegradable\"?",
+       "options": [
+        "They can be picked up at the student union.",
+        "They should be washed before going in the bins.",
+        "They are the best kind of container to use.",
+        "They should not go in the compost bins."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will the compost be used for?",
+       "options": [
+        "Plants inside the residence halls",
+        "Local farms off campus",
+        "The campus gardens",
+        "A science class experiment"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the speaker mention plastic \"even if a container says it's biodegradable\"?",
+       "options": [
+        "To point out that most plastic can now be composted",
+        "To warn students that a label might mislead them about what is accepted",
+        "To explain why the bins are green",
+        "To encourage students to buy biodegradable containers"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the countertop containers?",
+       "options": [
+        "They will be placed in every residence hall kitchen.",
+        "Students must pay for them after Wednesday.",
+        "They are required for using the compost bins.",
+        "There may not be enough for every student who wants one."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the speaker suggest students do if they have questions about the program?",
+       "options": [
+        "Contact the sustainability office or their hall director",
+        "Attend a meeting next Monday",
+        "Read the signs in the campus gardens",
+        "Ask the staff who empty the bins"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What did you do over the weekend?",
+       "answer": "I went to the library to study for my test",
+       "distractor": "gone"
+      },
+      {
+       "context": "Why are you carrying an umbrella?",
+       "answer": "I heard that it is going to rain",
+       "distractor": "raining"
+      },
+      {
+       "context": "Where should I put these boxes?",
+       "answer": "You can leave them next to the front door",
+       "distractor": "leaving"
+      },
+      {
+       "context": "Is the cafeteria still serving breakfast?",
+       "answer": "I think they stop serving breakfast at ten",
+       "distractor": "served"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you at the meeting yesterday?",
+       "answer": "I had to finish a lab report that was due",
+       "distractor": "finished"
+      },
+      {
+       "context": "Are you going to the concert on Friday?",
+       "answer": "I would go if I could find a ticket",
+       "distractor": "tickets"
+      },
+      {
+       "context": "How did you like the new professor?",
+       "answer": "Her lectures are much more interesting than I expected",
+       "distractor": "interested"
+      },
+      {
+       "context": "Can you tell me where the copy center is?",
+       "answer": "It's on the second floor of the library building",
+       "distractor": "secondly"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why did the committee reject the proposal?",
+       "answer": "They felt it would cost more than the budget allowed",
+       "distractor": "allowing"
+      },
+      {
+       "context": "Have you decided where to apply for graduate school?",
+       "answer": "I'm still waiting to hear back from my advisor",
+       "distractor": "heard"
+      },
+      {
+       "context": "Did the lab results support your hypothesis?",
+       "answer": "Only some of them matched what we had predicted",
+       "distractor": "predicting"
+      },
+      {
+       "context": "What made you change your major?",
+       "answer": "A summer internship showed me what I wanted to study",
+       "distractor": "shown"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Patel",
+    "course": "Urban Planning",
+    "question": "Some cities have made their buses and trains free for everyone, paying for them with taxes instead of fares. Supporters say free transit reduces traffic and helps residents with low incomes, while critics argue the money would be better spent improving service. Should cities make public transportation free? Why or why not?",
+    "posts": [
+     {
+      "name": "Hana",
+      "text": "I think cities should make transit free. When riders don't have to pay, many people who usually drive will try the bus instead, which means less traffic and cleaner air. It also helps families who struggle to pay for daily trips to work and school. City roads are free to use, so why not city buses?"
+     },
+     {
+      "name": "Marcus",
+      "text": "I disagree. In my city, the bigger problem is that buses come only every thirty minutes and often run late. If transit became free, the city would lose fare money it needs to add routes and drivers. Most people would gladly pay a fair price for buses that are fast and reliable. Service quality matters more than price."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are volunteering at an animal shelter. Listen to the shelter manager and repeat what she says.",
+    "sentences": [
+     "Welcome to our animal shelter, everyone.",
+     "Please sign in at the front desk first.",
+     "The dogs are walked twice a day, morning and evening.",
+     "Always wash your hands after you touch one of the cats.",
+     "If a visitor wants to adopt a pet, ask them to fill out this form.",
+     "Before you leave each day, check that every water bowl is full and every cage door is locked."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Reading and books",
+    "questions": [
+     "What kinds of things do you like to read, and when do you usually find time to read?",
+     "Tell me about a book or article that changed the way you think about something.",
+     "Some people say that reading on a screen is just as good as reading a printed book. Do you agree? Why or why not?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
