@@ -1,0 +1,1057 @@
+{
+ "id": "2026-12-26",
+ "date": "2026-12-26",
+ "version": 1,
+ "createdAt": "2026-12-26T09:56:31Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-26T09:56:31Z",
+  "mismatches": 5,
+  "fixed": [
+   "0 MCQ/ctw key mismatches; 5 flags (2 build, 1 fact, 1 choose, 1 option-order note)",
+   "W0 4.5 i3: fragment + 'high' distractor ambiguous; rewritten as full sentence with 'is leading', distractor 'leads'",
+   "W0 4.5 i0: realize/realized and reversible comparison ambiguous; replaced with simpler item (distractor 'most')",
+   "R2: gravel layers drain water away (not slowly); passage and 4.5 q2 rewritten",
+   "L0 5.5 i0: reply assumed unstated job; reworded",
+   "Round 2 clean except W0 replacement; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "branch",
+    "pos": "n.",
+    "ko": "나뭇가지",
+    "ex": "The beaver dragged a long branch into the river."
+   },
+   {
+    "w": "slope",
+    "pos": "n.",
+    "ko": "비탈, 경사면",
+    "ex": "Farmers planted potatoes on the side of a steep slope."
+   },
+   {
+    "w": "schedule",
+    "pos": "n.",
+    "ko": "일정, 일정표",
+    "ex": "Please check the schedule before the orientation begins."
+   },
+   {
+    "w": "credit",
+    "pos": "n.",
+    "ko": "학점",
+    "ex": "Students can earn credit for a summer internship."
+   },
+   {
+    "w": "price",
+    "pos": "n.",
+    "ko": "가격",
+    "ex": "The price of a large coffee is five dollars."
+   },
+   {
+    "w": "broken",
+    "pos": "adj.",
+    "ko": "고장 난",
+    "ex": "The heater in my room has been broken for a week."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "construct",
+    "pos": "v.",
+    "ko": "건설하다, 짓다",
+    "ex": "Beavers construct dams from branches, mud, and stones."
+   },
+   {
+    "w": "terrace",
+    "pos": "n.",
+    "ko": "계단식 밭",
+    "ex": "Each terrace was supported by a strong stone wall."
+   },
+   {
+    "w": "irrigation",
+    "pos": "n.",
+    "ko": "관개, 물 대기",
+    "ex": "Irrigation canals carried water from the mountains to the fields."
+   },
+   {
+    "w": "internship",
+    "pos": "n.",
+    "ko": "인턴십, 실습 근무",
+    "ex": "She completed an internship at an engineering firm."
+   },
+   {
+    "w": "comparison",
+    "pos": "n.",
+    "ko": "비교",
+    "ex": "Shoppers often make a quick comparison between two prices."
+   },
+   {
+    "w": "habitat",
+    "pos": "n.",
+    "ko": "서식지",
+    "ex": "A beaver pond provides a habitat for fish and birds."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "ingenious",
+    "pos": "adj.",
+    "ko": "기발한, 독창적인",
+    "ex": "The Andean terraces were an ingenious solution to farming on steep land."
+   },
+   {
+    "w": "arable",
+    "pos": "adj.",
+    "ko": "경작할 수 있는",
+    "ex": "Terraces turned steep hillsides into arable land."
+   },
+   {
+    "w": "microclimate",
+    "pos": "n.",
+    "ko": "미기후, 국지적 기후",
+    "ex": "The stone walls created a warmer microclimate for the crops."
+   },
+   {
+    "w": "heuristic",
+    "pos": "n.",
+    "ko": "어림짐작, 경험적 판단법",
+    "ex": "Comparing options is a common heuristic for judging value."
+   },
+   {
+    "w": "impound",
+    "pos": "v.",
+    "ko": "(물을) 가두다",
+    "ex": "A dam impounds water and forms a reservoir behind it."
+   },
+   {
+    "w": "leverage",
+    "pos": "v.",
+    "ko": "활용하다, 이용하다",
+    "ex": "Retailers leverage the decoy effect to sell premium products."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How beavers build dams"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Beavers are large rodents that live in rivers and streams. They {bu|ild} dams to {cre|ate} deep, calm ponds. First, they cut down small {tr|ees} with their strong front {te|eth}. Then they drag the {bran|ches} into the water and {st|ack} them across the stream. They fill the gaps with mud and {sto|nes} so that water cannot {pa|ss} easily. Behind the dam, the water rises and forms a pond. Beavers build their homes there because the deep water {ke|eps} them {sa|fe} from wolves and other enemies."
+    },
+    "4.5": {
+     "paragraph": "Beavers are often called ecosystem engineers because few animals change their surroundings so dramatically. Using their {powe|rful} front teeth, they cut through tree {tru|nks} and haul the wood to a chosen {loca|tion} in a stream. They weave branches {toge|ther}, then {se|al} the structure with mud and {sto|nes}. The resulting dam slows the {cur|rent} and floods the area behind it, creating a {wet|land} that supports fish, birds, and insects. The deep pond also {prot|ects} the beavers' lodge from {pred|ators} during the winter."
+    },
+    "5.5": {
+     "paragraph": "Few organisms reshape their environment as profoundly as the beaver, which ecologists classify as a keystone species. By felling trees and {impou|nding} streams, beavers convert fast-flowing channels into {exte|nsive} ponds and marshes. These wetlands {ret|ain} sediment, filter {pollu|tants}, and raise the {surro|unding} water table, which can {sus|tain} vegetation during prolonged dry periods. {Conseq|uently}, the {pres|ence} of a single colony may {incr|ease} local biodiversity. Paradoxically, the same {engin|eering} that benefits many species can flood roads and farmland, bringing beavers into conflict with humans."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Schedule",
+    "text": "Riverside Community Food Bank\nNew Volunteer Orientation - Saturday, January 9\n9:00-9:30  Check-in and welcome (front lobby). Please bring a photo ID.\n9:30-10:15  Safety training: lifting boxes and using the pallet jack\n10:15-10:30  Break (coffee and snacks provided)\n10:30-11:30  Hands-on practice in the warehouse sorting room\n11:30-12:00  Questions and sign-up for regular shifts\nPlease note:\n- Wear closed-toe shoes. Volunteers in sandals cannot enter the warehouse.\n- Volunteers under 16 must attend with a parent or guardian.\n- Parking is limited. Please use the public lot behind the library across the street.\n- If you cannot attend, email Dana Ortiz at volunteer@riversidefoodbank.org by January 6 to choose another date."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the schedule?",
+       "options": [
+        "To announce new parking rules for the neighborhood",
+        "To explain what will happen at an orientation for new volunteers",
+        "To ask people to donate food to the food bank",
+        "To advertise a job opening at the library"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What should volunteers bring to the orientation?",
+       "options": [
+        "A photo ID",
+        "A box of food to donate",
+        "Their own snacks",
+        "A printed copy of an email"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When will volunteers sign up for regular shifts?",
+       "options": [
+        "Before check-in begins",
+        "During the coffee break",
+        "By January 6",
+        "At the end of the orientation"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will volunteers do right after the safety training?",
+       "options": [
+        "Check in at the front lobby",
+        "Take a short break",
+        "Sign up for regular shifts",
+        "Move their cars to another lot"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about parking at the food bank?",
+       "options": [
+        "There are not enough spaces for all volunteers.",
+        "It is located behind the warehouse.",
+        "It is free only for volunteers under 16.",
+        "Volunteers must pay for it at check-in."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the schedule, what should a person do if they cannot attend on January 9?",
+       "options": [
+        "Attend only the safety training on another day",
+        "Ask a parent or guardian to attend instead",
+        "Call the front lobby on the morning of the orientation",
+        "Email Dana Ortiz by January 6"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the food bank most likely require closed-toe shoes?",
+       "options": [
+        "To make sure all volunteers look the same in photos",
+        "Because the orientation takes place outdoors",
+        "Because sandals are not allowed in the library across the street",
+        "To protect volunteers' feet while they handle heavy boxes and equipment"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "A 15-year-old wants to volunteer. Based on the schedule, what must happen?",
+       "options": [
+        "They can attend only the safety training.",
+        "They must bring a letter from their school.",
+        "They must email Dana Ortiz to get special permission.",
+        "A parent or guardian must attend the orientation with them."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "On January 8, a volunteer realizes she cannot attend. What is true of her situation?",
+       "options": [
+        "She should park behind the library and come late.",
+        "She has missed the date given for choosing another orientation by email.",
+        "She must attend the questions session on January 9 instead.",
+        "She can still choose another date as long as she emails before January 9."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Terrace Farming in the Andes",
+    "text": "High in the Andes Mountains of South America, farmers faced a difficult problem: much of the land was too steep for crops. Rain quickly washed soil down the slopes, and frost often damaged young plants. To solve this problem, Andean societies, and later the Inca, built thousands of terraces, flat steps of land cut into the mountainsides and supported by stone walls.\n\nThese terraces were more than simple steps. Builders placed a layer of large stones at the bottom, then gravel, and finally rich topsoil carried up from the valleys. This design allowed extra water to drain away, so the soil stayed moist without becoming waterlogged. The stone walls also absorbed heat from the sun during the day and released it at night, creating a warmer microclimate that protected crops from frost. As a result, farmers could grow potatoes, maize, and quinoa at elevations where farming would otherwise have been nearly impossible.\n\nMany of these terraces are still in use today. In recent decades, some development programs have encouraged local communities to restore abandoned terraces rather than adopt modern methods that require expensive machinery. Supporters point out that the ancient technique conserves soil and water remarkably well, showing that older solutions can sometimes match newer ones."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why potatoes grow better in valleys than on mountains",
+        "How modern machines changed farming in South America",
+        "How Andean farmers used terraces to grow crops on steep mountains",
+        "Why the Inca stopped farming in the mountains"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, what happened to soil on the slopes?",
+       "options": [
+        "Frost turned it into stone.",
+        "Wind carried it to the coast.",
+        "Rain washed it down the slopes.",
+        "Farmers sold it in the valleys."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what did builders place at the bottom of a terrace?",
+       "options": [
+        "Rich topsoil",
+        "Young plants",
+        "Wooden boards",
+        "Large stones"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which crop is mentioned in the passage?",
+       "options": [
+        "Wheat",
+        "Quinoa",
+        "Coffee",
+        "Rice"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"steep\" in the passage is closest in meaning to",
+       "options": [
+        "full of rocks",
+        "extremely cold",
+        "very dry",
+        "sharply sloped"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of paragraph 2?",
+       "options": [
+        "To argue that terraces should replace all modern farms",
+        "To explain how the terraces were built and why their design worked",
+        "To describe the history of the Inca Empire",
+        "To compare Andean terraces with modern farms"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, how did the stone walls protect crops from frost?",
+       "options": [
+        "They blocked cold winds from the valleys.",
+        "They kept rainwater from reaching the plants.",
+        "They stored heat during the day and released it at night.",
+        "They held the plants above the snow line."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what kept the soil in the terraces from becoming waterlogged?",
+       "options": [
+        "Layers of stone and gravel that let extra water drain away",
+        "Stone walls that kept rain from reaching the soil",
+        "Plants that absorbed all the water in the soil",
+        "Topsoil that was carried down from the mountaintops"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the modern methods mentioned?",
+       "options": [
+        "They can be too costly for some local communities.",
+        "They are no longer used anywhere.",
+        "They conserve soil better than terraces do.",
+        "They were invented by the Inca."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"moist\" in the passage is closest in meaning to",
+       "options": [
+        "quite warm",
+        "completely dry",
+        "slightly wet",
+        "very hard"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that farmers could grow potatoes, maize, and quinoa at high elevations?",
+       "options": [
+        "To explain why the Inca preferred potatoes to other crops",
+        "To contrast Andean crops with those grown in valleys",
+        "To argue that these crops need very little water",
+        "To illustrate how terraces expanded the places where crops could be grown"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 2: \"The stone walls also absorbed heat from the sun during the day and released it at night, creating a warmer microclimate that protected crops from frost.\"",
+       "options": [
+        "The sun heated the crops directly, so the walls were needed only at night.",
+        "Because the walls stored daytime heat and released it at night, they kept crops warmer and safer from frost.",
+        "The walls were built to block sunlight so that the crops would not overheat during the day.",
+        "Frost formed on the stone walls at night, which made the area around the crops colder."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following is NOT mentioned as a benefit of the terrace design?",
+       "options": [
+        "It kept the soil moist.",
+        "It reduced frost damage to crops.",
+        "It made it easier for farmers to use machinery on the slopes.",
+        "It prevented the soil from becoming waterlogged."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about Andean terraces?",
+       "options": [
+        "They are no longer able to support crops.",
+        "They can remain useful without expensive modern equipment.",
+        "They were designed mainly for use with machines.",
+        "They waste more water than modern methods."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"abandoned\" in the passage is closest in meaning to",
+       "options": [
+        "newly built",
+        "heavily damaged",
+        "left unused",
+        "privately owned"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "Yes, the book is very long.",
+        "I closed the window already.",
+        "I think it's open until ten.",
+        "I went to the library yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Could you help me carry these boxes?",
+       "options": [
+        "Sure, where do they go?",
+        "I carried them last week.",
+        "The boxes are brown.",
+        "No, I don't have a pencil."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How was your chemistry exam?",
+       "options": [
+        "It was on my desk.",
+        "Better than I expected.",
+        "The exam is a chemistry exam.",
+        "I'll take chemistry next year."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I took it home.",
+        "Yes, I'm sitting tomorrow.",
+        "The seats are blue.",
+        "No, go ahead."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you like to get lunch after class?",
+       "options": [
+        "The lunch was cheap yesterday.",
+        "Sounds good. I'm really hungry.",
+        "My class is very large.",
+        "I had a class after lunch."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't find my student ID anywhere.",
+       "options": [
+        "Did you check your jacket pockets?",
+        "Your ID has a very nice photo.",
+        "I've never found it hard to study.",
+        "Yes, it's a nice student lounge."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Are you going to the career fair on Thursday?",
+       "options": [
+        "I'm planning to stop by after my lab.",
+        "I went on Thursday of last week.",
+        "The career center sells coffee.",
+        "Yes, it was a fair decision."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Professor Lin moved the quiz to Monday.",
+       "options": [
+        "Professor, can I have a moment?",
+        "Great, that gives us the whole weekend to study.",
+        "The quiz was moving very fast.",
+        "I moved to a new apartment on Monday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Do you mind if I open the window?",
+       "options": [
+        "Not at all. It's pretty warm in here.",
+        "I opened my own bank account.",
+        "Yes, the window opened.",
+        "I don't mind the window's color."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Why don't we split the cost of the textbook?",
+       "options": [
+        "I don't know why the book is heavy.",
+        "The textbook split in half.",
+        "Because the cost is the reason.",
+        "That works for me. We can share it."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm totally swamped with deadlines this week.",
+       "options": [
+        "Your deadline was a week ago.",
+        "Want me to help you with one of them?",
+        "The swamp is beautiful this time of year.",
+        "I've never been to that week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "You wouldn't happen to have a charger I could borrow, would you?",
+       "options": [
+        "Sure, what kind of phone do you have?",
+        "The battery was being charged tomorrow.",
+        "I happened to borrow it.",
+        "No, I wouldn't charge you anything."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'd jump at the chance to present at that conference.",
+       "options": [
+        "The conference chance was presented.",
+        "I presented a jump last year.",
+        "Then you should definitely apply before the deadline.",
+        "Be careful not to jump too high."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "That lecture went right over my head.",
+       "options": [
+        "Watch out for things over your head.",
+        "Yes, the ceiling is quite high.",
+        "I'll lecture you about it tomorrow.",
+        "Same here. Want to go over the notes together?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'm on the fence about taking the advanced seminar.",
+       "options": [
+        "What's making it a hard decision?",
+        "The fence around campus is new.",
+        "I took the seminar on the fence.",
+        "You'll be advanced last semester."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Earning credit for a summer internship",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I'm hoping you can help me. I got a summer internship at an engineering firm, and I'd like to earn course credit for it."
+     },
+     {
+      "speaker": "Man",
+      "text": "Congratulations! Yes, we can help with that. Is the internship paid or unpaid?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "It's paid, about twenty hours a week. Does that matter?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Not for credit, no. Paid and unpaid internships both count. What matters is that you have a faculty sponsor in your department."
+     },
+     {
+      "speaker": "Woman",
+      "text": "A faculty sponsor? What does that person do?"
+     },
+     {
+      "speaker": "Man",
+      "text": "The sponsor approves your learning goals and grades a short report you write at the end of the summer. Most students ask a professor they've already taken a class with."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I think Professor Reyes would agree. I took Professor Reyes's design course last spring and did well."
+     },
+     {
+      "speaker": "Man",
+      "text": "Good choice. Once your sponsor signs the learning agreement form, bring it back here. The deadline is May first."
+     },
+     {
+      "speaker": "Woman",
+      "text": "May first? That's only two weeks away."
+     },
+     {
+      "speaker": "Man",
+      "text": "It is, so I'd send Professor Reyes an email today. Also, keep in mind that summer credit has a tuition fee, though it's lower than the regular rate."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh, I didn't know that. I'll check with the financial aid office, then. Thanks so much."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To ask how to get course credit for an internship",
+        "To apply for a job at an engineering firm",
+        "To ask for help paying her rent",
+        "To complain about a grade in a design course"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the man, what does a faculty sponsor do?",
+       "options": [
+        "Approves learning goals and grades a final report",
+        "Teaches a summer design course",
+        "Finds internships for students",
+        "Pays part of the student's tuition"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man suggest the woman do today?",
+       "options": [
+        "Visit the engineering firm",
+        "Pay the tuition fee",
+        "Email Professor Reyes",
+        "Drop her design course"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the man say about paid internships?",
+       "options": [
+        "They can count for credit just like unpaid ones.",
+        "They cannot be used for course credit.",
+        "They must be approved by the financial aid office.",
+        "They require more hours than unpaid ones."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the woman mention the design course she took last spring?",
+       "options": [
+        "To explain why she chose an engineering firm",
+        "To explain why she thinks Professor Reyes would sponsor her",
+        "To show that she has already earned enough credits",
+        "To ask the man to change her grade"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will the woman probably do about the tuition fee?",
+       "options": [
+        "Ask Professor Reyes to lower it",
+        "Decide not to take the internship",
+        "Contact the financial aid office",
+        "Ask the engineering firm to pay it"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man advise the woman to contact her possible sponsor right away?",
+       "options": [
+        "The internship starts the next day.",
+        "The tuition fee increases after today.",
+        "The professor is leaving for the summer.",
+        "The form is due in about two weeks."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about the woman?",
+       "options": [
+        "She would prefer an unpaid internship.",
+        "She did not know that summer credit costs money.",
+        "She has never taken a class with Professor Reyes.",
+        "She has already chosen a different sponsor."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the learning agreement form?",
+       "options": [
+        "It replaces the final report.",
+        "It must be signed by the faculty sponsor before it is turned in.",
+        "It is completed by the engineering firm.",
+        "It is due at the end of the summer."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "The Decoy Effect",
+    "gender": "woman",
+    "text": "Today I want to talk about a pricing strategy that takes advantage of how we make choices. It's called the decoy effect. Imagine a coffee shop that sells a small coffee for three dollars and a large one for five dollars. Many customers choose the small one, since it's cheaper. Now suppose the shop adds a medium size for four dollars and seventy-five cents. Hardly anyone buys the medium. But something interesting happens: sales of the large coffee go up. Why? Next to the medium, the large suddenly looks like a bargain. For only twenty-five cents more, you get a lot more coffee. The medium is the decoy. Its real job isn't to be sold. Its job is to make the large look better. Researchers explain this by pointing out that people rarely judge value in absolute terms. We don't really know what a cup of coffee is worth, so we compare the options with each other. When one option is clearly worse than another, nearly the same price but much less coffee, we call it dominated. A dominated option gives us an easy comparison, and that comparison pulls us toward the option that beats it. The decoy effect isn't limited to coffee. It shows up in subscription plans and restaurant menus, for example. However, some studies suggest the effect is weaker when people know a lot about a product. An expert already has a sense of what things are worth, so a decoy doesn't change much. For your assignment, find one example of a decoy in a store or on a website."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "How coffee shops train their workers",
+        "Why coffee prices have gone up in recent years",
+        "Why customers prefer small drinks",
+        "How a less attractive option can change what people buy"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "In the professor's example, what happens after the medium size is added?",
+       "options": [
+        "More customers buy the large coffee.",
+        "The shop stops selling small coffee.",
+        "The price of the large coffee goes down.",
+        "Most customers buy the medium coffee."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, why do people compare options with each other?",
+       "options": [
+        "They do not really know what things are worth.",
+        "They always trust the most expensive choice.",
+        "Stores require them to compare prices.",
+        "They want to spend as much money as possible."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the professor ask the students to do?",
+       "options": [
+        "Interview an expert about prices",
+        "Find an example of a decoy in a store or online",
+        "Write a report about subscription plans",
+        "Visit a coffee shop and buy a medium coffee"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor give the medium coffee a price of four dollars and seventy-five cents?",
+       "options": [
+        "To explain why the shop loses money",
+        "To show that it is the cheapest choice",
+        "To show that it costs almost as much as the large",
+        "To compare it with prices in other shops"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what is a dominated option?",
+       "options": [
+        "The most expensive option on a menu",
+        "An option that is clearly worse than another one",
+        "The option that most customers choose",
+        "An option that is available for a limited time"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, when is the decoy effect weaker?",
+       "options": [
+        "When buyers know a lot about the product",
+        "When the decoy is very expensive",
+        "When buyers shop online",
+        "When the store has many customers"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "In the example, what is the main purpose of the medium coffee?",
+       "options": [
+        "To replace the small coffee",
+        "To become the shop's best-selling drink",
+        "To make the large coffee look like a better deal",
+        "To attract customers who want less coffee"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the professor imply about the medium coffee's low sales?",
+       "options": [
+        "They will soon cause the shop to remove the large size.",
+        "They show that customers dislike medium sizes.",
+        "They prove that the shop set its prices badly.",
+        "They do not mean that the decoy has failed."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor say, \"We don't really know what a cup of coffee is worth\"?",
+       "options": [
+        "To explain why experts avoid coffee shops",
+        "To suggest that coffee has no real value",
+        "To criticize coffee shops for charging too much",
+        "To support the idea that people judge value by comparison"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which shopper would the professor most likely expect to be least affected by a decoy?",
+       "options": [
+        "A tourist ordering from an unfamiliar menu",
+        "A professional photographer choosing between cameras",
+        "A student picking a phone plan for the first time",
+        "A first-time visitor choosing a coffee size"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the professor mention subscription plans and restaurant menus?",
+       "options": [
+        "To argue that these businesses are dishonest",
+        "To explain how experts choose subscriptions",
+        "To contrast them with situations without decoys",
+        "To show that the effect appears beyond coffee shops"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it in the classroom",
+       "distractor": "leave"
+      },
+      {
+       "context": "What time does the movie start?",
+       "answer": "It starts at seven so we should leave soon",
+       "distractor": "start"
+      },
+      {
+       "context": "Did you finish the reading for history class?",
+       "answer": "Not yet because I had to work late",
+       "distractor": "worked"
+      },
+      {
+       "context": "Can you tell me where the bookstore is?",
+       "answer": "It is right next to the student center",
+       "distractor": "near"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why did you change your major?",
+       "answer": "I wanted to study something that is more practical",
+       "distractor": "most"
+      },
+      {
+       "context": "Have you heard back about the internship?",
+       "answer": "I haven't heard anything from the company yet",
+       "distractor": "hear"
+      },
+      {
+       "context": "What did the professor say about the deadline?",
+       "answer": "She extended it until the end of the month",
+       "distractor": "extend"
+      },
+      {
+       "context": "Who is leading the study group?",
+       "answer": "The student with the highest midterm score is leading it",
+       "distractor": "leads"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why was the experiment delayed?",
+       "answer": "The equipment we ordered had not arrived in time",
+       "distractor": "arrive"
+      },
+      {
+       "context": "What did you think of the guest lecture?",
+       "answer": "It was far more engaging than I had expected",
+       "distractor": "expect"
+      },
+      {
+       "context": "Did the committee approve your proposal?",
+       "answer": "They wanted to know how I would measure the results",
+       "distractor": "measured"
+      },
+      {
+       "context": "How did the city reduce traffic downtown?",
+       "answer": "It charged drivers a fee to enter the central area",
+       "distractor": "charge"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You moved into an apartment building last month. For the past week, the heater in your bedroom has not worked properly, and the room gets very cold at night. You reported the problem at the front desk five days ago, but no one has come to repair it.",
+    "recipient": "Ms. Patel, the building manager",
+    "points": [
+     "Describe the problem with the heater and how it is affecting you",
+     "Explain what you have already done to report the problem",
+     "Ask for a specific action and say when you need it to be done"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are dropping off your bicycle at a bike repair shop.",
+    "sentences": [
+     "Hi there, how can I help?",
+     "Please leave your bike by the front door.",
+     "A basic tune-up usually takes about one full business day.",
+     "Please write your name and phone number clearly on this repair form.",
+     "We will send you a text message as soon as your bike is ready for pickup.",
+     "If we find any other problems, we will call you before we do any extra work on it."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Free time and hobbies",
+    "questions": [
+     "What is a hobby you enjoy, and how did you first become interested in it?",
+     "Do you prefer to spend your free time alone or with other people? Why?",
+     "Some people say hobbies should help people develop skills that are useful for school or work. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
