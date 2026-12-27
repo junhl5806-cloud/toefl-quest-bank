@@ -1,0 +1,1036 @@
+{
+ "id": "2026-12-27",
+ "date": "2026-12-27",
+ "version": 1,
+ "createdAt": "2026-12-27T09:55:31Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-27T09:55:50Z",
+  "mismatches": 1,
+  "fixed": [
+   "0 MCQ/ctw key mismatches; 1 flag",
+   "W0 5.5 i1: 'again' could move; replaced with 'They want us to explain how we will spend the money'",
+   "W0 4.5 i2: 'giving out' allowed 'giving free meals out'; changed to 'offering'",
+   "Round 2 clean; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "hover",
+    "pos": "v.",
+    "ko": "공중에 떠 있다, 맴돌다",
+    "ex": "A hummingbird can hover in front of a flower while it drinks."
+   },
+   {
+    "w": "wing",
+    "pos": "n.",
+    "ko": "날개",
+    "ex": "The bird moved its wings so fast that they looked like a blur."
+   },
+   {
+    "w": "envelope",
+    "pos": "n.",
+    "ko": "봉투",
+    "ex": "She put the letter in an envelope and wrote the address on it."
+   },
+   {
+    "w": "deadline",
+    "pos": "n.",
+    "ko": "마감일, 기한",
+    "ex": "The deadline for the application is February first."
+   },
+   {
+    "w": "attend",
+    "pos": "v.",
+    "ko": "참석하다, 출석하다",
+    "ex": "Students who attend every class usually do better on exams."
+   },
+   {
+    "w": "tool",
+    "pos": "n.",
+    "ko": "도구, 공구",
+    "ex": "The mechanic showed us which tool to use for each repair."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "postage",
+    "pos": "n.",
+    "ko": "우편 요금",
+    "ex": "Before 1840, the receiver usually paid the postage on a letter."
+   },
+   {
+    "w": "uniform",
+    "pos": "adj.",
+    "ko": "균일한, 한결같은",
+    "ex": "Hill proposed a uniform rate for every letter, regardless of distance."
+   },
+   {
+    "w": "metabolism",
+    "pos": "n.",
+    "ko": "신진대사",
+    "ex": "Small animals often have a faster metabolism than large ones."
+   },
+   {
+    "w": "penalty",
+    "pos": "n.",
+    "ko": "벌칙, 감점",
+    "ex": "Late homework receives a ten percent penalty for each day."
+   },
+   {
+    "w": "adhesive",
+    "pos": "adj.",
+    "ko": "접착성의, 들러붙는",
+    "ex": "The first stamps had an adhesive back, so they could stick to paper."
+   },
+   {
+    "w": "recommendation",
+    "pos": "n.",
+    "ko": "추천, 추천서",
+    "ex": "Most graduate programs ask for two letters of recommendation."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "torpor",
+    "pos": "n.",
+    "ko": "휴면 상태, 무기력",
+    "ex": "On cold nights, some hummingbirds enter torpor to save energy."
+   },
+   {
+    "w": "cumbersome",
+    "pos": "adj.",
+    "ko": "번거로운, 다루기 힘든",
+    "ex": "The old postal system was cumbersome for both senders and receivers."
+   },
+   {
+    "w": "levy",
+    "pos": "v.",
+    "ko": "(세금·요금을) 부과하다",
+    "ex": "Governments often levy taxes on imported goods."
+   },
+   {
+    "w": "standardize",
+    "pos": "v.",
+    "ko": "표준화하다",
+    "ex": "The reform helped standardize postal rates across the country."
+   },
+   {
+    "w": "credential",
+    "pos": "n.",
+    "ko": "자격 증명, 자격증",
+    "ex": "Some employers value skills more than formal credentials."
+   },
+   {
+    "w": "physiology",
+    "pos": "n.",
+    "ko": "생리, 생리학",
+    "ex": "The physiology of hummingbirds allows them to hover for long periods."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How hummingbirds hover"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Hummingbirds are tiny birds that can stay still in the air. To do this, a hummingbird {mo|ves} its wings very {fa|st}, dozens of {ti|mes} each second. The wings also {tw|ist} at the shoulder, so they {pu|sh} air down on {bo|th} the forward and the back strokes. This lets the bird {dr|ink} nectar from {flo|wers} without landing. Because flying this way uses a lot of {ene|rgy}, a hummingbird must {e|at} many times a day."
+    },
+    "4.5": {
+     "paragraph": "Hummingbirds are the only birds that can hover in place for long periods. Their {wi|ngs} beat dozens of times per {sec|ond}, tracing a pattern shaped like a figure eight. {Unl|ike} most other birds, they can {rot|ate} their wings at the shoulder, which {all|ows} them to produce lift on both the {downs|troke} and the upstroke. This {sk|ill} lets them feed from flowers {wit|hout} landing, but it is costly. To {sup|port} such intense activity, a hummingbird has an extremely high {metab|olism} and must feed many times an hour."
+    },
+    "5.5": {
+     "paragraph": "Hummingbirds are the only birds capable of sustained hovering, a feat that demands extraordinary physiology. Their wings beat at {remar|kable} speeds and are {rot|ated} at the shoulder joint, so lift is {gene|rated} during both the downstroke and the upstroke, with {rou|ghly} a quarter of it coming from the upstroke. {Susta|ining} this motion requires one of the highest {meta|bolic} rates of any vertebrate. To {cons|erve} energy overnight, many species {en|ter} torpor, a state in which body {tempe|rature} falls sharply and the heart rate slows {dramat|ically}."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Course syllabus",
+    "text": "STAT 101: Introduction to Statistics\nCourse Policies\n\nAttendance: You may miss up to three classes with no effect on your grade. After that, each absence lowers your participation score by 2 points.\n\nHomework: Problem sets are due every Friday at 11:59 p.m. on the course website. Late work is accepted for up to 48 hours, with a 10% penalty for each day it is late. After 48 hours, it will not be accepted. Your lowest homework score will be dropped at the end of the term.\n\nExams: There are two midterms and a final exam. Make-up exams are given only if you submit documentation, such as a doctor's note, within one week of the missed exam.\n\nOffice hours: Tuesdays, 2-4 p.m. Email is the best way to reach me."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of this text?",
+       "options": [
+        "To announce the date of the final exam",
+        "To advertise a new statistics course",
+        "To ask students to choose an office hour",
+        "To explain the rules for a course"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "When is weekly homework due?",
+       "options": [
+        "At the start of each class",
+        "Every Friday at 11:59 p.m.",
+        "Within one business day",
+        "Every Tuesday at 2 p.m."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How many classes can a student miss without losing points?",
+       "options": [
+        "Three",
+        "One",
+        "Two",
+        "Four"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What happens to homework that is submitted three days late?",
+       "options": [
+        "It receives a 10% penalty.",
+        "It is not accepted.",
+        "It is accepted only with a doctor's note.",
+        "It receives a 30% penalty."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the text, what is the best way to contact the instructor?",
+       "options": [
+        "In class",
+        "By phone",
+        "By email",
+        "On the course website"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about a student who gets a very low score on one homework assignment?",
+       "options": [
+        "The student will lose participation points.",
+        "The student must attend office hours.",
+        "The score may not count toward the final grade.",
+        "The student must retake the assignment."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student submits a problem set on Saturday at 9 a.m. What will most likely happen?",
+       "options": [
+        "It will be graded with no penalty.",
+        "It will be graded with a 20% penalty.",
+        "It will be graded with a 10% penalty.",
+        "It will not be accepted."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "A student misses a midterm because of illness and brings a doctor's note ten days later. What will most likely happen?",
+       "options": [
+        "The student will be allowed to skip the final.",
+        "The student will not be given a make-up exam.",
+        "The student will take a make-up exam.",
+        "The student's lowest exam score will be dropped."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "By the end of the term, a student has missed five classes. How will this affect the student's participation score?",
+       "options": [
+        "It will be lowered by 2 points.",
+        "It will not be affected.",
+        "It will be lowered by 4 points.",
+        "It will be lowered by 10 points."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Penny Black and the Birth of the Postage Stamp",
+    "text": "In the early nineteenth century, sending a letter in Britain was complicated and expensive. Postage was usually paid not by the sender but by the person who received the letter, and the price depended on both the distance the letter traveled and the number of sheets it contained. Many people refused letters they could not afford, so the Post Office carried a great deal of mail without being paid for it. Some people even invented tricks, such as hiding short coded messages on the outside of a letter, so that the receiver could read the news and then decline to pay.\n\nIn 1837, a schoolteacher and reformer named Rowland Hill proposed a radical solution. He argued that the real cost of the postal system came from handling and accounting, not from carrying letters from place to place. He therefore suggested a single low rate of one penny for any letter under a set weight, paid in advance by the sender. As proof of payment, Hill proposed a small printed label with an adhesive back.\n\nThe result, the Penny Black, went on sale in May 1840. It carried a portrait of Queen Victoria and quickly became popular. The number of letters sent in Britain more than doubled within a year, and over the following decades many other countries adopted prepaid stamps of their own."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How letters were carried across long distances",
+        "How a system of prepaid postage began in Britain",
+        "Why Queen Victoria liked to write letters",
+        "Why coded messages were popular in the 1800s"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, who usually paid for a letter before 1840?",
+       "options": [
+        "The sender",
+        "The Post Office",
+        "The government",
+        "The person who received it"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what did Rowland Hill believe?",
+       "options": [
+        "Only short letters should be delivered.",
+        "Receivers should always pay for their letters.",
+        "Letters should cost more if they traveled farther.",
+        "Most postal costs came from handling, not from carrying letters."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"refused\" in the passage is closest in meaning to",
+       "options": [
+        "copied",
+        "would not accept",
+        "opened",
+        "delivered"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, what happened after the Penny Black went on sale?",
+       "options": [
+        "Fewer people used the Post Office.",
+        "Letters became more expensive.",
+        "Other countries banned stamps.",
+        "Many more letters were sent."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention coded messages on the outside of a letter?",
+       "options": [
+        "To describe an early form of the stamp",
+        "To show that most letters contained secrets",
+        "To show how some people avoided paying postage",
+        "To explain how the Post Office tracked letters"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, how would a sender show that postage had been paid?",
+       "options": [
+        "By attaching a small printed label",
+        "By writing the price on the outside",
+        "By signing the letter",
+        "By paying the receiver directly"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"radical\" in the passage is closest in meaning to",
+       "options": [
+        "costly",
+        "widely known",
+        "dramatically new",
+        "temporary"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the Post Office before 1840?",
+       "options": [
+        "It lost money on letters that were not accepted.",
+        "It charged the same price for every letter.",
+        "It earned large profits from long-distance mail.",
+        "It refused to deliver letters with more than one sheet."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, which is true of the Penny Black?",
+       "options": [
+        "It was designed by Queen Victoria.",
+        "It was first used in another country.",
+        "It was sold only to businesses.",
+        "It showed a portrait of Queen Victoria."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that the price depended on distance and the number of sheets?",
+       "options": [
+        "To explain why sending a letter was complicated and expensive",
+        "To show that most letters traveled only short distances",
+        "To suggest that people wrote shorter letters to save money",
+        "To argue that the old system was fairer than Hill's"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 2? \"He argued that the real cost of the postal system came from handling and accounting, not from carrying letters from place to place.\"",
+       "options": [
+        "Hill wanted the Post Office to stop keeping accounts of the letters it handled.",
+        "Hill believed the system was costly mainly because of handling and accounting, not transportation.",
+        "Hill argued that letters should be carried a shorter distance to reduce costs.",
+        "Hill thought carrying letters was the most expensive part of the postal system."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"decline\" in the passage is closest in meaning to",
+       "options": [
+        "request",
+        "refuse",
+        "decrease",
+        "delay"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "It can be inferred from the passage that Hill's single rate was practical partly because",
+       "options": [
+        "most letters were sent by wealthy people",
+        "receivers were happy to pay more for long letters",
+        "carrying a letter farther added relatively little to its total cost",
+        "the Post Office no longer needed to handle letters"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best describes the organization of the passage?",
+       "options": [
+        "Two competing theories are compared and one is rejected.",
+        "A series of events is listed in reverse order.",
+        "An invention is described, and its flaws are then explained.",
+        "A problem is described, a solution is proposed, and its results are reported."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "I went to the library yesterday.",
+        "The library has three floors.",
+        "Yes, I closed the book."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you pass me that stapler?",
+       "options": [
+        "The paper is very long.",
+        "I passed the test last week.",
+        "Sure, here you go.",
+        "No, I don't have a bus pass."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Are you coming to the review session on Thursday?",
+       "options": [
+        "Yes, I'll be there.",
+        "I came on Thursday.",
+        "The session was reviewed.",
+        "I reviewed my notes yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "How long did it take you to finish the essay?",
+       "options": [
+        "Yes, I finished my lunch.",
+        "I'll take it to class.",
+        "The essay has a long title.",
+        "About three hours."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "I took a seat yesterday.",
+        "No, go ahead and sit down.",
+        "The seats are blue.",
+        "Yes, I'm taking chemistry."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Have you heard back about your scholarship application?",
+       "options": [
+        "I applied for it next month.",
+        "I'll apply for a job back home.",
+        "Yes, I can hear you fine.",
+        "Not yet. They said it would take a few weeks."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you mind if I opened the window?",
+       "options": [
+        "Yes, I opened it yesterday.",
+        "Not at all. It's warm in here.",
+        "I don't mind the window's color.",
+        "I'll open my laptop."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why didn't you come to the meeting this morning?",
+       "options": [
+        "I'm meeting my friend tomorrow.",
+        "The meeting room is upstairs.",
+        "Because I come every morning.",
+        "I had a dentist appointment."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Do you think the professor will extend the deadline?",
+       "options": [
+        "I extended my visit last week.",
+        "The line was very long.",
+        "I doubt it. The syllabus says no extensions.",
+        "I think the professor came early."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Where should I put these boxes?",
+       "options": [
+        "I'll put them yesterday.",
+        "I put on my boxing gloves.",
+        "The boxes came from the store.",
+        "Just leave them by the door."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped this week. Any chance you could cover my shift on Saturday?",
+       "options": [
+        "I covered my book with paper.",
+        "Sure, I can take it. What time does it start?",
+        "The shift key on my laptop is broken.",
+        "I've never been to a swamp."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "You haven't by any chance seen my calculator lying around?",
+       "options": [
+        "By chance, I'll calculate it.",
+        "I think I saw one on the table in the lounge.",
+        "I've never used a calculator before.",
+        "I lie down when I'm tired."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Wow, that exam was a lot harder than I expected.",
+       "options": [
+        "I'll tell you when I take it.",
+        "Tell me about it. I barely finished in time.",
+        "I expected you at noon.",
+        "Harder wood is better for furniture."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'm thinking of dropping by the career center. Want to tag along?",
+       "options": [
+        "My bag has a tag on it.",
+        "Sure, I could use some help with my resume.",
+        "The career center was built last year.",
+        "I dropped my phone this morning."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I'd rather not take the bus if we can help it.",
+       "options": [
+        "I'd rather have tea, thanks.",
+        "Okay, then let's just walk. It's not that far.",
+        "I can help you with the bus.",
+        "The bus took me there yesterday."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Asking for a letter of recommendation",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, Professor Grant. Do you have a minute? I wanted to ask you about something."
+     },
+     {
+      "speaker": "Man",
+      "text": "Of course, Elena. Come in. What's on your mind?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'm applying for a summer research program in marine biology, and I need two letters of recommendation. I was hoping you could write one for me."
+     },
+     {
+      "speaker": "Man",
+      "text": "I'd be glad to. You did excellent work in my ecology class last spring. When is the application due?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "The deadline is February first. I know that's only about five weeks away."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's fine, but it would help if you sent me a few things first. Could you email me your resume and a draft of your personal statement?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Sure. I can send them by Friday. Is there anything else you need?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes. Remind me of the projects you did in my class. I remember your field report on the wetland, but a short list would help me include specific details."
+     },
+     {
+      "speaker": "Woman",
+      "text": "No problem. Should I also tell you why I chose this program?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Definitely. If I know what attracts you to it, I can explain why you're a good fit."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Thank you so much. I'll send everything together by Friday."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. And send me a reminder a week before the deadline, just in case."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman visit the man?",
+       "options": [
+        "To turn in her field report on the wetland",
+        "To invite him to a marine biology lecture",
+        "To ask him about her grade in his ecology class",
+        "To ask him to write a letter of recommendation for her"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "When is the application due?",
+       "options": [
+        "Next Friday",
+        "In two weeks",
+        "February first",
+        "Next spring"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the woman send the man by Friday?",
+       "options": [
+        "The application fee",
+        "Her final exam",
+        "Her resume and a draft of her personal statement",
+        "A letter from another professor"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the man ask the woman for a list of her projects?",
+       "options": [
+        "He needs them for his own research.",
+        "He lost her field report.",
+        "He wants to include specific details in his letter.",
+        "He wants to grade them again."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the man want to know why the woman chose the program?",
+       "options": [
+        "So he can suggest a different program",
+        "So he can apply to the program himself",
+        "So he can decide whether to write the letter",
+        "So he can explain why she is a good fit for it"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man ask the woman to do a week before the deadline?",
+       "options": [
+        "Visit his office again",
+        "Send him a reminder",
+        "Submit her application",
+        "Call the program director"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the man's opinion of the woman?",
+       "options": [
+        "He prefers students from his ecology class.",
+        "He thinks highly of her abilities.",
+        "He doubts that she is ready for research.",
+        "He thinks she should have asked him earlier."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the man mention the woman's field report on the wetland?",
+       "options": [
+        "To criticize the quality of the report",
+        "To suggest she send the report to the program",
+        "To explain why her grade was high",
+        "To show he remembers some of her work but wants more details"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man imply when he says \"just in case\"?",
+       "options": [
+        "He expects the woman to miss the deadline.",
+        "He thinks the deadline may change.",
+        "He might forget the deadline without a reminder.",
+        "He is not sure he will write the letter."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "A new bike repair clinic",
+    "speaker": "Campus recreation coordinator",
+    "gender": "woman",
+    "text": "Good afternoon, everyone. This is an announcement from the Campus Recreation Office. Starting next Monday, we're opening a free bike repair clinic in the basement of the student union. The clinic will be open Monday through Thursday from three to seven p.m. Trained student mechanics will help you fix flat tires, adjust brakes, and replace chains. Basic parts, like tire tubes and brake pads, are free while supplies last, but larger parts, such as new wheels, must be purchased elsewhere. Please note that the mechanics won't simply fix your bike for you. Instead, they'll show you how to do the repair yourself, so you'll know what to do next time. You don't need an appointment, but you do need your student ID. Thanks, and ride safely."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "A sale on new bicycles",
+        "A new free bike repair service",
+        "A job opening for mechanics",
+        "A bike race next Monday"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What must students bring to the clinic?",
+       "options": [
+        "An appointment card",
+        "A new tire tube",
+        "Their student ID",
+        "Their own tools"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When is the clinic open?",
+       "options": [
+        "Monday through Thursday, three to seven p.m.",
+        "Only on weekends",
+        "Every day from noon to five",
+        "Friday afternoons"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will the student mechanics do?",
+       "options": [
+        "Pick up broken bikes from dormitories",
+        "Sell new bikes at a discount",
+        "Repair bikes while students wait outside",
+        "Teach students how to repair their own bikes"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the speaker, which item is NOT free?",
+       "options": [
+        "A new wheel",
+        "A brake pad",
+        "A tire tube",
+        "Help from a mechanic"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Where is the clinic located?",
+       "options": [
+        "In a parking garage",
+        "In the basement of the student union",
+        "In the recreation center lobby",
+        "Next to the bike racks outside the library"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student wants help adjusting her brakes and arrives at the clinic on Friday. What will most likely happen?",
+       "options": [
+        "The clinic will be closed.",
+        "She will be asked to make an appointment.",
+        "A mechanic will fix the brakes for her.",
+        "She will have to pay for the repair."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the speaker say that the mechanics won't simply fix students' bikes?",
+       "options": [
+        "To warn that the mechanics are not well trained",
+        "To suggest that students go to a bike shop instead",
+        "To make clear that students will do the repairs themselves",
+        "To explain why the clinic charges a fee"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the speaker imply about the free basic parts?",
+       "options": [
+        "They may run out.",
+        "They can be used only for new bikes.",
+        "They are available only on Mondays.",
+        "They are better than parts sold in stores."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "What did you think of the movie?",
+       "answer": "It was much better than I expected it to be",
+       "distractor": "more"
+      },
+      {
+       "context": "Where is the nearest printer?",
+       "answer": "There is one right next to the front desk",
+       "distractor": "it"
+      },
+      {
+       "context": "Why weren't you in class yesterday?",
+       "answer": "I had to take my sister to the doctor",
+       "distractor": "taking"
+      },
+      {
+       "context": "Can you help me move on Saturday?",
+       "answer": "I'd be happy to help you carry the boxes",
+       "distractor": "helping"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Did you finish the lab report?",
+       "answer": "Not yet but I'm planning to finish it tonight",
+       "distractor": "plan"
+      },
+      {
+       "context": "What did your advisor say about your schedule?",
+       "answer": "She told me to drop one of my classes",
+       "distractor": "said"
+      },
+      {
+       "context": "Why is the cafeteria so crowded today?",
+       "answer": "They're offering free meals to celebrate the new menu",
+       "distractor": "offered"
+      },
+      {
+       "context": "Have you decided where to live next year?",
+       "answer": "I'm thinking about renting an apartment with two classmates",
+       "distractor": "rent"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you know why the lecture was canceled?",
+       "answer": "I heard that the professor had to attend a conference abroad",
+       "distractor": "attended"
+      },
+      {
+       "context": "What did the committee decide about your proposal?",
+       "answer": "They want us to explain how we will spend the money",
+       "distractor": "spent"
+      },
+      {
+       "context": "How was your internship interview?",
+       "answer": "I wish I had prepared more for the technical questions",
+       "distractor": "prepare"
+      },
+      {
+       "context": "Why are you switching to a different lab?",
+       "answer": "The new lab's research is much closer to my interests",
+       "distractor": "close"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Alvarez",
+    "course": "Business Management",
+    "question": "A growing number of companies now hire people based on skills tests and work samples instead of requiring a college degree. Supporters say this opens doors for talented people who could not attend college. Should employers stop requiring degrees for most jobs? Why or why not?",
+    "posts": [
+     {
+      "name": "Priya",
+      "text": "I think employers should drop degree requirements for most jobs. A degree shows that someone finished school, but it doesn't prove they can do the work. A well-designed skills test or a portfolio shows exactly what a person can do. This would also help people who couldn't afford college but taught themselves valuable skills."
+     },
+     {
+      "name": "Marcus",
+      "text": "I disagree. A degree tells an employer more than a single test can. Finishing four years of college shows that a person can manage deadlines, work with others, and stick with something difficult for a long time. A skills test measures only one moment, and some people are good at tests without being reliable employees."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are training to work at the front desk of a campus fitness center. Listen to your trainer and repeat what she says.",
+    "sentences": [
+     "Welcome to the campus fitness center.",
+     "Please scan your student card at the front desk.",
+     "Towels are available on the shelf next to the locker rooms.",
+     "Group classes fill up quickly, so sign up online at least a day early.",
+     "If any machine is not working properly, please report it to a staff member right away.",
+     "Guests are welcome on weekends, but each guest must sign a waiver and show a photo ID first."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Travel and new places",
+    "questions": [
+     "Tell me about a place you visited for the first time that surprised you. What was it like?",
+     "When you travel, do you prefer to plan every detail in advance or to stay flexible? Why?",
+     "Some people say that traveling teaches you more than taking classes does. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
