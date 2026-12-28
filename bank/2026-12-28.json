@@ -1,0 +1,1056 @@
+{
+ "id": "2026-12-28",
+ "date": "2026-12-28",
+ "version": 1,
+ "createdAt": "2026-12-28T09:54:33Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-28T09:55:45Z",
+  "mismatches": 3,
+  "fixed": [
+   "0 MCQ/ctw/build key mismatches; 3 ambiguity flags",
+   "R0 4.5: 'gr|ind' also fit grate/graze; changed blank to 'scr|ape'",
+   "W0 3.5 i3: distractor 'more' could replace 'better'; changed to 'best'",
+   "W0 5.5 i1: statistics/research methods could swap; rewrote as 'She suggested that I take fewer classes during my first semester' (distractor 'taking')",
+   "Options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "glacier",
+    "pos": "n.",
+    "ko": "빙하",
+    "ex": "A glacier moves so slowly that you cannot see it move."
+   },
+   {
+    "w": "valley",
+    "pos": "n.",
+    "ko": "계곡, 골짜기",
+    "ex": "The river runs through a deep valley between two mountains."
+   },
+   {
+    "w": "cancel",
+    "pos": "v.",
+    "ko": "취소하다",
+    "ex": "The college had to cancel the class because too few students signed up."
+   },
+   {
+    "w": "enroll",
+    "pos": "v.",
+    "ko": "등록하다, 수강 신청하다",
+    "ex": "You can enroll in the course online before the term begins."
+   },
+   {
+    "w": "tutor",
+    "pos": "n.",
+    "ko": "개인 교사, 튜터",
+    "ex": "A math tutor helped me understand the homework problems."
+   },
+   {
+    "w": "seal",
+    "pos": "v.",
+    "ko": "밀봉하다, 봉하다",
+    "ex": "Seal the jar tightly so that air cannot get inside."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "preserve",
+    "pos": "v.",
+    "ko": "보존하다, (음식을) 저장하다",
+    "ex": "People once used salt to preserve meat for the winter."
+   },
+   {
+    "w": "spoil",
+    "pos": "v.",
+    "ko": "(음식이) 상하다",
+    "ex": "Milk will spoil quickly if you leave it in a warm room."
+   },
+   {
+    "w": "atmosphere",
+    "pos": "n.",
+    "ko": "대기",
+    "ex": "Moving layers of air in the atmosphere make stars appear to twinkle."
+   },
+   {
+    "w": "patent",
+    "pos": "n.",
+    "ko": "특허",
+    "ex": "The inventor applied for a patent to protect his new design."
+   },
+   {
+    "w": "fragile",
+    "pos": "adj.",
+    "ko": "깨지기 쉬운, 연약한",
+    "ex": "Glass jars are fragile, so they must be packed carefully."
+   },
+   {
+    "w": "reliable",
+    "pos": "adj.",
+    "ko": "믿을 수 있는, 신뢰할 만한",
+    "ex": "Scientists need reliable data before they can draw conclusions."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "abrasion",
+    "pos": "n.",
+    "ko": "마모, 깎임",
+    "ex": "Abrasion by rock fragments in the ice slowly smooths the valley floor."
+   },
+   {
+    "w": "turbulence",
+    "pos": "n.",
+    "ko": "난류, (공기의) 요동",
+    "ex": "Atmospheric turbulence blurs the images that ground-based telescopes record."
+   },
+   {
+    "w": "microorganism",
+    "pos": "n.",
+    "ko": "미생물",
+    "ex": "Heat destroys the microorganisms that cause food to spoil."
+   },
+   {
+    "w": "contaminate",
+    "pos": "v.",
+    "ko": "오염시키다",
+    "ex": "Bacteria from unwashed hands can contaminate food during preparation."
+   },
+   {
+    "w": "impetus",
+    "pos": "n.",
+    "ko": "자극, 추진력",
+    "ex": "The need to feed large armies provided the impetus for new preservation methods."
+   },
+   {
+    "w": "rudimentary",
+    "pos": "adj.",
+    "ko": "초보적인, 기본적인",
+    "ex": "Early can openers were rudimentary tools that required considerable effort."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How glaciers carve valleys"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Glaciers are huge, thick bodies of ice that move very slowly across the land. As a glacier {sli|des} downhill, it {pi|cks} up rocks and {sto|nes} from the ground. These rocks are {fro|zen} into the bottom of the ice. When the glacier {mo|ves}, the rocks {scr|ape} the land like rough {sand|paper}. Over {thou|sands} of years, this process {tu|rns} narrow river valleys into wide valleys {sha|ped} like the letter U. Lakes often form later in these deep valleys."
+    },
+    "4.5": {
+     "paragraph": "Glaciers are among the most powerful forces that shape mountain landscapes. As a glacier {fl|ows} downhill under its own weight, it {loo|sens} and lifts blocks of rock from the {bed|rock} beneath it, a process called plucking. These {frag|ments} become frozen into the base of the {i|ce}, where they {scr|ape} against the ground like a giant file. Over {cent|uries}, this abrasion {wid|ens} and deepens the {val|ley}, {chan|ging} a narrow V-shaped river channel into a broad U-shaped trough."
+    },
+    "5.5": {
+     "paragraph": "Glacial erosion is responsible for some of the most dramatic topography on Earth. As ice {adva|nces}, meltwater seeps into {frac|tures} in the underlying rock and {refr|eezes}, loosening blocks that the glacier then {incorp|orates} into its base. This debris-laden ice acts as an {abra|sive}, {scou|ring} the valley floor and walls and leaving {para|llel} scratches known as striations. The {cumul|ative} effect, sustained over {mill|ennia}, is the {transfo|rmation} of winding river valleys into steep-sided, flat-bottomed troughs."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Lakeview Community College, Continuing Education\nTo: Daniel Reyes\nSubject: Your Tuesday evening class\n\nDear Daniel,\n\nWe're sorry to tell you that Conversational Spanish I (Tuesdays, 6:30-8:30 p.m.) has been canceled because too few students signed up. The class needed at least eight students, and only five registered.\n\nYou have three options:\n1. Move to the Thursday section of the same class, which starts on February 5 and still has open seats.\n2. Receive a full refund of your $95 fee within 10 business days.\n3. Keep the $95 as credit for any of our courses in the next twelve months.\n\nPlease reply by January 20 to tell us your choice. If we do not hear from you, we will send you a full refund automatically.\n\nThank you for your understanding,\nOffice of Continuing Education"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the email?",
+       "options": [
+        "To tell a student that his class was canceled and explain his choices",
+        "To remind a student that his course fee is overdue",
+        "To announce that the college is changing its class times",
+        "To invite a student to sign up for a new Spanish class"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why was the Tuesday class canceled?",
+       "options": [
+        "Not enough students registered for it.",
+        "The teacher was no longer available.",
+        "The college decided to stop teaching Spanish.",
+        "The classroom was needed for another event."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "When does the Thursday section begin?",
+       "options": [
+        "In ten business days",
+        "January 20",
+        "In twelve months",
+        "February 5"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "How many students did the Tuesday class need in order to run?",
+       "options": [
+        "Exactly five",
+        "At least ten",
+        "At least twelve",
+        "At least eight"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What will happen if Daniel does not reply by January 20?",
+       "options": [
+        "He will lose his $95 fee.",
+        "He will receive his $95 back.",
+        "He will be moved to the Thursday section.",
+        "His fee will be kept as credit."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about the Thursday section?",
+       "options": [
+        "It costs more than the Tuesday class.",
+        "It meets at the same time as the Tuesday class.",
+        "It has already held several class meetings.",
+        "It has not yet reached its maximum number of students."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the Tuesday class?",
+       "options": [
+        "Its teacher asked the college to cancel it.",
+        "It probably would have run if three more students had registered.",
+        "It will be offered again on Tuesdays next month.",
+        "It was the most popular course the college offered."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Daniel works late on Thursdays but hopes to take a different course at the college later this year. Which option fits his plans best?",
+       "options": [
+        "Asking the college to reopen the Tuesday class",
+        "Moving to the Thursday section of the class",
+        "Keeping the $95 as credit for a future course",
+        "Waiting until after January 20 to reply"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the college most likely explain what will happen if Daniel does not reply?",
+       "options": [
+        "So that students who ignore the email will still receive their money",
+        "So that students understand why the class was canceled",
+        "So that students will feel pressure to choose the Thursday section",
+        "So that students know credit expires after twelve months"
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Sealed Jars and Tin Cans: The Birth of Canned Food",
+    "text": "For most of history, people preserved food by drying, salting, smoking, or pickling it. These methods worked, but they changed the taste and texture of food, and none of them suited every kind of food. In the 1790s, the French government, which needed a reliable way to feed soldiers on long campaigns, offered a cash prize for a better method.\n\nThe prize went to Nicolas Appert, a confectioner and cook from Paris. After years of experiments, Appert found that food sealed tightly in glass jars and then heated in boiling water would stay edible for months. He received the award in 1810 and published a book describing his technique. Appert did not know why his method worked; he believed that keeping out air was the key. Decades later, Louis Pasteur showed that heat destroys the microorganisms that cause food to spoil.\n\nGlass jars, however, were heavy and fragile. Also in 1810, Peter Durand received a British patent for containers made of tin-coated iron, and within a few years a factory in London was supplying canned meat to the Royal Navy. Ironically, the first cans were so thick that they had to be opened with a hammer and chisel; practical can openers did not appear until the 1850s."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How the French army won its long military campaigns",
+        "How the method of preserving food in sealed containers developed",
+        "Why Louis Pasteur became interested in cooking",
+        "Why salting and smoking are the best ways to preserve food"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why did the French government offer a prize?",
+       "options": [
+        "It needed a better way to feed its soldiers.",
+        "It wanted cooks to write books about their recipes.",
+        "It hoped to sell more glass jars to other countries.",
+        "It wanted to improve the taste of French cooking."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 2, what did Appert do to preserve food?",
+       "options": [
+        "He dried the food and then covered it in salt.",
+        "He stored the food in tin-coated iron containers.",
+        "He sealed it in glass jars and heated the jars in boiling water.",
+        "He smoked the food over a fire for several days."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"fragile\" in the passage is closest in meaning to",
+       "options": [
+        "very expensive",
+        "slow to make",
+        "easily broken",
+        "hard to find"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, how were the first cans opened?",
+       "options": [
+        "By heating them in boiling water",
+        "With a hammer and chisel",
+        "With a simple can opener",
+        "By pulling off a metal ring"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention drying, salting, smoking, and pickling in paragraph 1?",
+       "options": [
+        "To explain how Appert first became a cook",
+        "To describe older methods that had clear weaknesses",
+        "To list the foods that soldiers liked best",
+        "To show that these methods were better than canning"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why did Appert think his method worked?",
+       "options": [
+        "He believed that keeping out air protected the food.",
+        "He believed that salt in the water preserved the food.",
+        "He believed that heat destroyed microorganisms.",
+        "He believed that glass gave the food a better taste."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about Appert's explanation of his method?",
+       "options": [
+        "It was based on his study of microorganisms.",
+        "It was the reason he won the prize.",
+        "It was immediately accepted by Pasteur.",
+        "It was later shown to be mistaken."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"reliable\" in the passage is closest in meaning to",
+       "options": [
+        "modern",
+        "rapid",
+        "inexpensive",
+        "dependable"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, what problem did tin-coated iron containers help solve?",
+       "options": [
+        "Glass jars changed the taste of the food.",
+        "Glass jars were too small for meat.",
+        "Glass jars could not be heated in water.",
+        "Glass jars were heavy and broke easily."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author use the word \"Ironically\" in paragraph 3?",
+       "options": [
+        "To point out that containers meant to make food easy to carry were very hard to open",
+        "To show that Durand did not deserve to receive a patent",
+        "To suggest that the Royal Navy did not actually want canned meat",
+        "To indicate that glass jars were stronger than early cans"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 2? \"Appert did not know why his method worked; he believed that keeping out air was the key.\"",
+       "options": [
+        "Appert thought his method succeeded because it kept air out, but he did not understand the real reason.",
+        "Appert did not care why his method worked as long as it kept air out of the food.",
+        "Appert knew exactly why his method worked, and keeping out air was the main reason.",
+        "Appert believed that air was needed to keep the food fresh, so he did not seal the jars."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about food preservation before Pasteur's work?",
+       "options": [
+        "Scientists already knew that microorganisms cause food to spoil.",
+        "Canned food was considered unsafe and was rarely eaten.",
+        "People could preserve food successfully without understanding why their methods worked.",
+        "No one was able to keep food from spoiling for more than a few days."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"campaigns\" in the passage is closest in meaning to",
+       "options": [
+        "political elections",
+        "military operations",
+        "scientific studies",
+        "advertising efforts"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does paragraph 3 suggest about the Royal Navy?",
+       "options": [
+        "It refused to use food stored in tin-coated containers.",
+        "It paid Peter Durand to develop his containers.",
+        "It invented the first practical can opener.",
+        "It was among the earliest customers for canned food."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "The library has a lot of books.",
+        "I think it's open until ten.",
+        "I'll go there yesterday.",
+        "Yes, I closed the book."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Could you help me carry these boxes to my car?",
+       "options": [
+        "Sure, which one should I take first?",
+        "My car is carrying it.",
+        "The boxes are help.",
+        "Yes, I carried a box last year."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Have you finished the reading for Monday's class?",
+       "options": [
+        "Almost. I have one chapter left.",
+        "The class finished the reading room.",
+        "I will read it last Monday.",
+        "Yes, Monday is my favorite day."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Where can I buy a notebook on campus?",
+       "options": [
+        "Yes, I bought it.",
+        "I wrote it in my notebook.",
+        "Notebooks are buying well.",
+        "The bookstore sells them near the entrance."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Why weren't you at practice yesterday?",
+       "options": [
+        "Practice makes perfect.",
+        "I had a doctor's appointment.",
+        "I'm going to be there yesterday.",
+        "The practice was at you."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the printer jammed again.",
+       "options": [
+        "Yes, I believe in printers.",
+        "The jam is in the refrigerator.",
+        "Want me to call the help desk?",
+        "I'll print it again yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you mind if I borrowed your notes from Thursday?",
+       "options": [
+        "The notes are very loud.",
+        "I minded the notes all day.",
+        "Not at all. I'll send you a copy tonight.",
+        "Yes, I borrowed them on Thursday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is the meeting still on for three o'clock?",
+       "options": [
+        "I met him at three last year.",
+        "Yes, three is a number.",
+        "As far as I know, nothing's changed.",
+        "The meeting is on the table."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How did your job interview go?",
+       "options": [
+        "I go to interviews by bus.",
+        "The interview is next to the gym.",
+        "I'll interview them very well.",
+        "Better than I expected, actually."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Do you want to split a pizza after the review session?",
+       "options": [
+        "I split my notes yesterday.",
+        "Pizza reviews are usually good.",
+        "The review session was split into two rooms.",
+        "Sure, as long as it doesn't have mushrooms."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm totally swamped with lab reports this week.",
+       "options": [
+        "Do you want to push our study session to next week?",
+        "I swam at the pool this week.",
+        "Did the lab flood again?",
+        "The reports said it would rain."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare phone charger, would you?",
+       "options": [
+        "I think there's one in my backpack. Let me check.",
+        "The charge was twenty dollars.",
+        "I spared him the trouble.",
+        "No, I wouldn't happen."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Professor Lee's office hours are kind of hit or miss.",
+       "options": [
+        "Did someone hit the office?",
+        "I'll hit the books tonight.",
+        "I missed the office yesterday.",
+        "So I should email before going over there?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "I'd rather not take the late shift again if I can help it.",
+       "options": [
+        "The shift was late by an hour.",
+        "I could switch with you this Friday if you want.",
+        "I'd rather take the bus.",
+        "Help is on the way."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Don't tell me the dining hall closed early again.",
+       "options": [
+        "I'll close it early next time.",
+        "The dining hall is very large.",
+        "Okay, I won't tell you anything.",
+        "Afraid so. They shut the doors at seven."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Applying to be a math tutor",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi. I saw a sign saying the math tutoring center is hiring. Is it too late to apply?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Not at all. We're accepting applications until the end of next week. Have you taken calculus here?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, I took Calculus One and Two last year and got A's in both."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. That's our main requirement. Tutors also need a recommendation from a math instructor. Do you have someone in mind?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Probably Professor Kim. I had Professor Kim for Calculus Two. But I'm a little worried about my schedule. I have labs on Tuesday and Thursday afternoons."
+     },
+     {
+      "speaker": "Man",
+      "text": "That shouldn't be a problem. Our busiest hours are in the evenings, from six to nine, especially before exams. We'd ask you to work about eight hours a week."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Evenings work well for me. Is there any training? I've never really taught anyone before."
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes. New tutors attend a four-hour session before the semester starts. We show you how to guide students toward answers instead of just solving the problems for them."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That makes sense. So how do I apply?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Fill out the online form and upload a copy of your transcript. Then ask Professor Kim to email the letter to me directly."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Perfect. I'll do all of that today. Thanks so much!"
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman talk to the man?",
+       "options": [
+        "To ask for a recommendation letter",
+        "To ask about a job at the tutoring center",
+        "To get help with her calculus homework",
+        "To change the time of her lab class"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "When are the tutoring center's busiest hours?",
+       "options": [
+        "On Tuesday afternoons",
+        "During lunchtime",
+        "In the evenings",
+        "Early in the morning"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What does the man tell the woman to upload with the online form?",
+       "options": [
+        "A list of her lab classes",
+        "A photo of her student ID",
+        "A letter from her classmates",
+        "A copy of her transcript"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is the woman worried about?",
+       "options": [
+        "Her afternoon lab schedule",
+        "Her grades in calculus",
+        "The distance to the center",
+        "The cost of the training"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the man, what do new tutors learn in the training session?",
+       "options": [
+        "How to grade students' exams quickly",
+        "How to teach advanced calculus topics",
+        "How to help students find answers on their own",
+        "How to use the online application form"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the woman?",
+       "options": [
+        "She probably meets the main requirement for the job.",
+        "She prefers to work in the afternoons.",
+        "She has worked as a tutor before.",
+        "She has not taken Calculus Two yet."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man mention the center's evening hours?",
+       "options": [
+        "To show that the woman's lab schedule will not prevent her from working",
+        "To suggest that the woman should drop one of her labs",
+        "To explain why the center needs more tutors before exams",
+        "To point out that tutors are paid more in the evening"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man imply about how tutors should work with students?",
+       "options": [
+        "They should meet each student for eight hours a week.",
+        "They should focus mainly on students preparing for exams.",
+        "They should not simply give students the answers.",
+        "They should ask instructors which problems to solve."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following will the woman most likely do?",
+       "options": [
+        "Ask the man to write her a recommendation",
+        "Move her labs to the evening",
+        "Ask a math instructor to send a letter to the man",
+        "Sign up for another calculus course"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "Why Stars Twinkle",
+    "gender": "woman",
+    "text": "Today I want to answer a question people have asked for thousands of years: why do stars twinkle? The surprising answer is that twinkling has almost nothing to do with the stars themselves. It's caused by our own atmosphere.\n\nLight from a distant star travels through space in a straight line. But at the very end of its journey, it passes through layers of air that are moving and that have different temperatures. Warm air and cold air bend light by slightly different amounts. So as these pockets of air shift, the starlight is bent one way, then another. From the ground, the star seems to flicker and change brightness, and sometimes even color. Astronomers call the cause of this effect atmospheric turbulence.\n\nNow, here's an interesting detail. If you look at Venus or Jupiter, you'll notice that they usually shine with a steady light. Why? Stars are so far away that each one looks like a single point. All of its light comes to us along one narrow path through the air, so any disturbance affects all of it at once. A planet is much closer, so it appears as a tiny disk. Its light arrives along many slightly different paths, and the flickering in each path averages out.\n\nTwinkling may be beautiful, but it's a real problem for astronomers, because it blurs images. That's one reason observatories are built on high mountains, above much of the atmosphere, and why some telescopes are placed in space, where there's no air to disturb the light at all."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "Why stars twinkle but planets usually do not",
+        "How telescopes are sent into space",
+        "How astronomers measure the distance to stars",
+        "Why Venus is brighter than Jupiter"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, what causes stars to twinkle?",
+       "options": [
+        "Moving air of different temperatures in Earth's atmosphere",
+        "Changes in the amount of light that stars produce",
+        "Clouds of dust between the stars",
+        "The movement of stars across the sky"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How do planets like Venus and Jupiter usually look in the night sky?",
+       "options": [
+        "They can only be seen with a telescope.",
+        "They flicker more than stars.",
+        "They shine with a steady light.",
+        "They change color every few seconds."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why are many observatories built on high mountains?",
+       "options": [
+        "They are closer to the planets.",
+        "Fewer people live near mountains.",
+        "They are above much of the atmosphere.",
+        "The weather there is always warm."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the professor, what happens when starlight passes through warm air and cold air?",
+       "options": [
+        "The light is completely blocked.",
+        "The light becomes much brighter.",
+        "The light stops moving in a straight line in space.",
+        "The light is bent by slightly different amounts."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does a planet's light flicker less than a star's light?",
+       "options": [
+        "Its light does not pass through the atmosphere.",
+        "It is surrounded by warm air that stays still.",
+        "Its light comes along many paths, and the changes average out.",
+        "It produces more light than any star."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the professor say that twinkling blurs images?",
+       "options": [
+        "To explain why twinkling is a problem for astronomers",
+        "To describe how astronomers first discovered planets",
+        "To argue that stars are less beautiful than planets",
+        "To show that telescopes are not useful"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What point does the professor make at the beginning of the lecture?",
+       "options": [
+        "Twinkling is caused mainly by Earth's air, not by the stars.",
+        "People only recently noticed that stars twinkle.",
+        "Only very large stars appear to twinkle.",
+        "Stars twinkle because they are burning out."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor ask \"Why?\" after mentioning Venus and Jupiter?",
+       "options": [
+        "To show that she is unsure about the answer",
+        "To introduce her explanation of a difference between stars and planets",
+        "To suggest that Venus and Jupiter are actually stars",
+        "To ask students to find the answer for homework"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about a star viewed through a telescope in space?",
+       "options": [
+        "It would look the same as a planet.",
+        "It would twinkle more than it does from the ground.",
+        "It would appear as a large disk.",
+        "It would not appear to twinkle."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the professor, why is all of a star's light affected at once?",
+       "options": [
+        "Stars are much smaller than planets.",
+        "Its light reaches us along a single narrow path through the air.",
+        "Stars are surrounded by moving layers of hot gas.",
+        "Starlight travels more slowly than the light from planets."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the professor's attitude toward twinkling?",
+       "options": [
+        "She considers it less interesting than planets.",
+        "She thinks it is the most useful tool astronomers have.",
+        "She finds it beautiful but sees it as a problem for research.",
+        "She believes it is too complicated to explain."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you leave your umbrella?",
+       "answer": "I think I left it in the library",
+       "distractor": "leave"
+      },
+      {
+       "context": "What time does the bus come?",
+       "answer": "The next bus should arrive in about ten minutes",
+       "distractor": "arrives"
+      },
+      {
+       "context": "Are you coming to the study group tonight?",
+       "answer": "I will be there after my chemistry class",
+       "distractor": "while"
+      },
+      {
+       "context": "What did you think of the movie?",
+       "answer": "It was much better than I expected it to be",
+       "distractor": "best"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Did the professor say anything about the exam?",
+       "answer": "She told us that it would cover chapters five through eight",
+       "distractor": "tell"
+      },
+      {
+       "context": "Why are you moving to a new apartment?",
+       "answer": "My current place is too far from campus",
+       "distractor": "farther"
+      },
+      {
+       "context": "Can you help me with this assignment?",
+       "answer": "I'd be happy to look at it after lunch",
+       "distractor": "happily"
+      },
+      {
+       "context": "Have you decided on a topic for your paper?",
+       "answer": "I'm thinking about writing on the history of jazz",
+       "distractor": "wrote"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why did the meeting end so early?",
+       "answer": "Nobody had prepared the report that the manager had asked for",
+       "distractor": "prepare"
+      },
+      {
+       "context": "What did your advisor say about your schedule?",
+       "answer": "She suggested that I take fewer classes during my first semester",
+       "distractor": "taking"
+      },
+      {
+       "context": "Are you still planning to apply for the internship?",
+       "answer": "I haven't decided whether it's worth giving up my summer",
+       "distractor": "worthy"
+      },
+      {
+       "context": "How did the experiment turn out?",
+       "answer": "The results were not nearly as clear as we had hoped",
+       "distractor": "clearly"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You borrowed a video camera from your university's media equipment desk for a class project. When you opened the case at home, you found that the battery charger was missing, and the battery is almost empty. Your project is due in four days.",
+    "recipient": "Mr. Alvarez, supervisor of the media equipment desk",
+    "points": [
+     "Explain what you borrowed and what was missing",
+     "Describe why this is a problem for your project",
+     "Ask for a solution, such as picking up a charger or exchanging the camera"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are on a guided tour of a science museum.",
+    "sentences": [
+     "Welcome to our science museum today.",
+     "Please stay with the group at all times.",
+     "Our first stop is the hall of dinosaur fossils.",
+     "You may take photos here, but please do not use a flash.",
+     "The planetarium show begins at two o'clock, so we will finish the tour before then.",
+     "If you have any questions about what you see, please feel free to ask me or another guide."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Sleep and daily routines",
+    "questions": [
+     "Describe your usual routine on a weekday morning. What do you do first after you wake up?",
+     "Many students stay up late to study before exams. Have you ever done this, and how did it affect you?",
+     "Some people say schools and workplaces should start later in the morning so that people can get more sleep. Do you agree or disagree? Explain why."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
