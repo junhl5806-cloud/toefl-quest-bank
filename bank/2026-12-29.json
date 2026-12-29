@@ -1,0 +1,1034 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "version": 1,
+ "createdAt": "2026-12-29T09:54:08Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-29T09:55:43Z",
+  "mismatches": 4,
+  "fixed": [
+   "0 MCQ/ctw/build key mismatches; 4 flags",
+   "W0 3.5 i0: 'only' could move; replaced with 'I still have two more pages to read'",
+   "W0 4.5 i1: distractor 'printing' could replace 'copy'; replaced twice, now 'You should try the copy center in the library' (distractor 'tried')",
+   "W0 5.5 i0: 'until spring' could move; replaced, and advisor named Ms. Park so 'She' is supported",
+   "R1 5.5 q1: removed unsupported 'she' for Dana",
+   "Round 2 re-check done; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "pattern",
+    "pos": "n.",
+    "ko": "무늬, 패턴",
+    "ex": "An octopus can create bright patterns on its skin to warn predators."
+   },
+   {
+    "w": "hide",
+    "pos": "v.",
+    "ko": "숨다, 숨기다",
+    "ex": "Many small animals hide under rocks during the day."
+   },
+   {
+    "w": "swap",
+    "pos": "v.",
+    "ko": "바꾸다, 교환하다",
+    "ex": "The two employees agreed to swap shifts next weekend."
+   },
+   {
+    "w": "strength",
+    "pos": "n.",
+    "ko": "힘, 강도",
+    "ex": "Engineers tested the strength of the new bridge before it opened."
+   },
+   {
+    "w": "record",
+    "pos": "v.",
+    "ko": "녹화하다, 기록하다",
+    "ex": "The professor decided to record her lectures for students who were absent."
+   },
+   {
+    "w": "warn",
+    "pos": "v.",
+    "ko": "경고하다",
+    "ex": "Bright colors on some frogs warn birds that they are poisonous."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "pigment",
+    "pos": "n.",
+    "ko": "색소",
+    "ex": "Plants use a green pigment called chlorophyll to capture sunlight."
+   },
+   {
+    "w": "conceal",
+    "pos": "v.",
+    "ko": "숨기다, 감추다",
+    "ex": "Some insects conceal themselves by looking like leaves or twigs."
+   },
+   {
+    "w": "reinforce",
+    "pos": "v.",
+    "ko": "강화하다, 보강하다",
+    "ex": "Steel bars are often used to reinforce concrete walls."
+   },
+   {
+    "w": "audit",
+    "pos": "v.",
+    "ko": "(학점 없이) 청강하다",
+    "ex": "She chose to audit a music course because her schedule was already full."
+   },
+   {
+    "w": "predator",
+    "pos": "n.",
+    "ko": "포식자",
+    "ex": "The octopus changes color quickly to escape from predators."
+   },
+   {
+    "w": "expand",
+    "pos": "v.",
+    "ko": "확장하다, 늘리다",
+    "ex": "The library plans to expand its hours during final exams."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "camouflage",
+    "pos": "n.",
+    "ko": "위장, 보호색",
+    "ex": "Camouflage allows many animals to blend into their surroundings."
+   },
+   {
+    "w": "aggregate",
+    "pos": "n.",
+    "ko": "골재; 집합체",
+    "ex": "Crushed rock is commonly used as aggregate in concrete."
+   },
+   {
+    "w": "crystallize",
+    "pos": "v.",
+    "ko": "결정화하다; 구체화되다",
+    "ex": "As the solution cooled, salt began to crystallize on the bottom of the dish."
+   },
+   {
+    "w": "longevity",
+    "pos": "n.",
+    "ko": "수명, 장수",
+    "ex": "The longevity of ancient structures depends partly on the materials used."
+   },
+   {
+    "w": "stigma",
+    "pos": "n.",
+    "ko": "오명, 낙인",
+    "ex": "Public campaigns can reduce the stigma attached to asking for help."
+   },
+   {
+    "w": "contend",
+    "pos": "v.",
+    "ko": "주장하다; 맞서 싸우다",
+    "ex": "Some researchers contend that recorded lectures improve learning outcomes."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How octopuses change color"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "An octopus can change the color of its skin in less than a single second. Its skin holds thousands of tiny {ce|lls} filled with {co|lor}. When the octopus {tigh|tens} small muscles {aro|und} these cells, the color {spr|eads} out and becomes easy to see. This helps the {ani|mal} hide from {dan|ger} on rocks or sand. An octopus can {al|so} make bright {patt|erns} to warn other animals or to {sc|are} them away."
+    },
+    "4.5": {
+     "paragraph": "Octopuses are famous for changing color almost instantly. Their skin contains thousands of small {org|ans} called chromatophores, each holding a sac of {pig|ment} that is red, yellow, or brown. Tiny muscles {surr|ound} each sac, and when the {br|ain} signals them to contract, the sac {stre|tches} and the color {bec|omes} visible. By {contr|olling} many sacs at once, an octopus can {con|ceal} itself against coral or {sa|nd} within a second. The same {abi|lity} lets it flash warning patterns at predators."
+    },
+    "5.5": {
+     "paragraph": "The octopus possesses one of the most sophisticated camouflage systems in the animal kingdom. Its skin is studded with {chromat|ophores}, elastic sacs of pigment {enci|rcled} by radial muscles that are {contr|olled} directly by nerves. Because these muscles respond within {millis|econds}, an octopus can alter its {appea|rance} far faster than animals that {re|ly} on hormones. Deeper layers of {refle|ctive} cells further {mod|ify} the light, producing {shimm|ering} blues and greens. {Remar|kably}, octopuses achieve this precision even though they appear to lack color vision."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Email",
+    "text": "From: Dana Ruiz, Manager\nTo: All Café Staff\nSubject: New process for swapping shifts\n\nHi everyone,\n\nStarting next Monday, all shift swaps must go through the ShiftBoard app instead of the paper sheet by the back door. To swap, post your shift in the app at least 48 hours before it starts. A coworker who accepts it will get a confirmation, but the swap is not final until I approve it. I usually check requests each morning by 10 a.m.\n\nIf an emergency comes up with less than 48 hours' notice, please call me directly rather than texting a coworker. You are still responsible for any shift you posted until it shows \"Approved\" in the app.\n\nThanks for helping keep our schedule accurate.\n\nDana"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why did Dana write this email?",
+       "options": [
+        "To hire new staff members",
+        "To explain a new way to swap shifts",
+        "To announce new café hours",
+        "To ask staff to work extra shifts"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Where should staff post a shift they want to swap?",
+       "options": [
+        "On the paper sheet by the back door",
+        "In an email to Dana",
+        "In a text message to a coworker",
+        "In the ShiftBoard app"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "How early must a shift be posted for a swap?",
+       "options": [
+        "At least 48 hours before it starts",
+        "At least one week before it starts",
+        "By 10 a.m. on the same day",
+        "Any time before it starts"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the email, when does a swap become final?",
+       "options": [
+        "As soon as it is posted",
+        "When Dana approves it",
+        "When a coworker accepts it",
+        "When the paper sheet is signed"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What should an employee do if an emergency comes up the night before a shift?",
+       "options": [
+        "Call Dana directly",
+        "Text a coworker to cover the shift",
+        "Write a note on the paper sheet",
+        "Post the shift in the app"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the paper sheet by the back door?",
+       "options": [
+        "It will be used only for emergencies",
+        "It lists every employee's phone number",
+        "It will be moved to the front counter",
+        "It will no longer be used for shift swaps"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "An employee posted a Saturday shift, and a coworker accepted it, but the app still shows \"Pending.\" According to the email, who is responsible for the shift?",
+       "options": [
+        "Whoever arrives at the café first",
+        "The employee who posted it",
+        "The coworker who accepted it",
+        "Dana, the manager"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does Dana mention checking requests each morning by 10 a.m.?",
+       "options": [
+        "To let staff know roughly when approvals happen",
+        "To set a daily deadline for posting shifts",
+        "To ask staff to arrive at work by 10 a.m.",
+        "To explain why the café opens late"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which action would Dana most likely be unhappy about?",
+       "options": [
+        "Accepting a coworker's posted shift in the app",
+        "Checking the app to see whether a swap was approved",
+        "Posting a shift in the app three days in advance",
+        "Texting a coworker to cover a shift that starts in three hours"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Roman Concrete and Its Remarkable Longevity",
+    "text": "Many structures built by the ancient Romans are still standing after two thousand years, including harbor walls that have been battered by seawater for centuries. Modern concrete, by contrast, often begins to crack and crumble within a few decades, especially in marine environments. This difference has long puzzled engineers, who wondered what gave Roman concrete its unusual longevity.\n\nPart of the answer lies in the ingredients. Roman builders mixed lime with volcanic ash and used chunks of rock as aggregate. When seawater seeped into harbor structures, it reacted with the ash and caused new minerals to crystallize inside the concrete. Rather than weakening the material, these minerals filled tiny gaps and actually increased its strength over time.\n\nResearchers have also noticed small white lumps of lime scattered throughout Roman concrete. These were once dismissed as signs of careless mixing, but recent studies suggest they served a purpose. When a crack forms and water enters, the lime dissolves and then hardens again, sealing the crack. Engineers are now studying whether similar self-healing designs could reinforce modern buildings and reduce the need for costly repairs."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How volcanoes produce ash",
+        "Why modern concrete is cheaper to make",
+        "Why Roman concrete has lasted so long",
+        "How the Romans built their roads"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 1, what often happens to modern concrete in marine environments?",
+       "options": [
+        "It turns white",
+        "It cracks and crumbles within a few decades",
+        "It lasts for two thousand years",
+        "It becomes stronger over time"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, what did Roman builders mix with lime?",
+       "options": [
+        "Wood chips",
+        "Melted metal",
+        "Desert sand",
+        "Volcanic ash"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"strength\" in the passage is closest in meaning to",
+       "options": [
+        "weight",
+        "size",
+        "toughness",
+        "color"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, what happens when water enters a crack in Roman concrete?",
+       "options": [
+        "The lime dissolves and hardens again, sealing the crack",
+        "The crack slowly becomes wider",
+        "The volcanic ash washes away",
+        "The concrete breaks apart"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention harbor walls in paragraph 1?",
+       "options": [
+        "To compare Roman buildings with Greek buildings",
+        "To show that the Romans often traveled by sea",
+        "To explain how Roman harbors were designed",
+        "To give an example of Roman concrete surviving harsh conditions"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, how did seawater affect Roman harbor concrete?",
+       "options": [
+        "It caused new minerals to form that made the concrete stronger",
+        "It caused the concrete to crack",
+        "It had no effect on the concrete",
+        "It slowly dissolved the volcanic ash"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"crystallize\" in the passage is closest in meaning to",
+       "options": [
+        "harden into a solid form",
+        "dissolve in water",
+        "break apart",
+        "move away"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the white lumps of lime?",
+       "options": [
+        "They are common in modern concrete",
+        "They were added to the concrete by mistake",
+        "Scientists' view of their role has changed",
+        "They make the concrete weaker"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, why are engineers studying Roman concrete?",
+       "options": [
+        "To rebuild ancient Roman harbors",
+        "To find new sources of volcanic ash",
+        "To prove that Roman builders mixed concrete carelessly",
+        "To find designs that could reduce the need for costly repairs"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the function of paragraph 1 in the passage as a whole?",
+       "options": [
+        "It presents a puzzle that the rest of the passage helps explain",
+        "It summarizes the results of recent laboratory studies",
+        "It argues that modern concrete should no longer be used",
+        "It describes the history of Roman harbors in detail"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 2? \"Rather than weakening the material, these minerals filled tiny gaps and actually increased its strength over time.\"",
+       "options": [
+        "Tiny gaps in the concrete allowed the minerals to escape over time.",
+        "The minerals weakened the concrete at first but made it stronger later.",
+        "Instead of weakening the concrete, the minerals made it stronger by filling small gaps.",
+        "The concrete became weaker because minerals filled its gaps."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"dismissed\" in the passage is closest in meaning to",
+       "options": [
+        "carefully measured",
+        "quickly removed",
+        "rejected as unimportant",
+        "widely praised"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred from the passage about the effect of seawater?",
+       "options": [
+        "Roman builders tried to keep it away from their concrete",
+        "It affects modern and Roman concrete in the same way",
+        "It tends to damage modern concrete but strengthened Roman harbor concrete",
+        "It is a key ingredient in most modern concrete"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which statement would the author most likely agree with?",
+       "options": [
+        "Roman builders were generally careless with their materials",
+        "Studying ancient materials can help solve modern engineering problems",
+        "Modern concrete is more durable than Roman concrete",
+        "Volcanic ash is no longer available for construction"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "Yes, I closed the book.",
+        "I think it closes at midnight.",
+        "The library was very quiet.",
+        "I'll bring it back tomorrow."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Can I borrow your charger for a minute?",
+       "options": [
+        "It charged a lot of money.",
+        "Sure, here you go.",
+        "My phone is brand new.",
+        "I borrowed it last week."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your chemistry exam?",
+       "options": [
+        "Chemistry is my sister's major.",
+        "I examined it carefully.",
+        "Better than I expected.",
+        "I'll take it on Friday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Are you going to the career fair tomorrow?",
+       "options": [
+        "Yes, I'm bringing copies of my résumé.",
+        "That's a fair question.",
+        "I went there yesterday.",
+        "The bus fare is two dollars."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Where should I put these boxes?",
+       "options": [
+        "Boxes come in many sizes.",
+        "Just leave them by the door.",
+        "I put them on yesterday.",
+        "I should go now."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I didn't see you at the study group last night.",
+       "options": [
+        "I'll see you at the study group.",
+        "Last night was very dark.",
+        "The group studied the night sky.",
+        "I had to work a late shift."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Would you mind proofreading my essay before I submit it?",
+       "options": [
+        "I mind my own business.",
+        "Proof is hard to find.",
+        "Yes, I submitted it yesterday.",
+        "Not at all. Send it over."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "The printer in the lab is out of paper again.",
+       "options": [
+        "The paper is about lab safety.",
+        "I'll let the front desk know.",
+        "Printers print very fast.",
+        "I was out again yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Have you decided which elective to take next semester?",
+       "options": [
+        "I decided it last semester.",
+        "Next semester is very long.",
+        "I'm leaning toward photography.",
+        "The election is next month."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm thinking of dropping my statistics class.",
+       "options": [
+        "The class dropped by ten degrees.",
+        "I dropped my phone yesterday.",
+        "Statistics show it will rain.",
+        "Have you talked to your advisor first?"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand with this poster before the meeting.",
+       "options": [
+        "Sure, what do you need me to do?",
+        "I handed out posters yesterday.",
+        "The meeting used the poster.",
+        "My hands are cold today."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Don't tell me the shuttle's running late again.",
+       "options": [
+        "I won't tell you about it.",
+        "Afraid so. It's stuck in traffic.",
+        "I'll tell you after I run.",
+        "Running is good exercise."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I wouldn't count on the professor extending the deadline.",
+       "options": [
+        "The deadline was extended by counting.",
+        "I counted the pages twice.",
+        "The professor extended the room.",
+        "Then I'd better start tonight."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "So much for our picnic this afternoon.",
+       "options": [
+        "We had so much food at the picnic.",
+        "Thanks so much for asking.",
+        "I know. Who expected a thunderstorm?",
+        "This afternoon is for picnics."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You might want to double-check those figures before the presentation.",
+       "options": [
+        "The presentation was doubled.",
+        "I checked two figures yesterday.",
+        "Good point. I'll go over them again.",
+        "Figures are drawings of people."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Asking to audit a course",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, Professor Lin. Do you have a minute? I wanted to ask about your film history course next semester."
+     },
+     {
+      "speaker": "Man",
+      "text": "Of course. Are you thinking of enrolling?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Actually, I was hoping to audit it. I'm a biology major, and my schedule is already full of lab courses, but I've always been interested in film."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's fine with me. You should know, though, that auditing students don't receive a grade or credit. The course just appears on your record as an audit."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's okay. I mainly want to attend the lectures. Do I need to do the assignments?"
+     },
+     {
+      "speaker": "Man",
+      "text": "You don't have to write the papers, but I do ask auditors to complete the weekly viewing and join the discussions. Otherwise, it's hard for them to follow the lectures."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That sounds reasonable. How many films are there each week?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Usually one, about two hours long. We hold screenings on Tuesday evenings, or you can stream the films through the library."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Streaming would work better for me. I have a lab on Tuesday nights."
+     },
+     {
+      "speaker": "Man",
+      "text": "Then just fill out the audit form at the registrar's office, and I'll sign it. The deadline is the end of the first week of classes."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Great. I'll pick one up this afternoon. Thank you so much."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To ask for a job in his office",
+        "To complain about a grade",
+        "To talk about changing her major",
+        "To ask about auditing his course"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man say about auditing students?",
+       "options": [
+        "They must write all the papers",
+        "They can attend only one lecture",
+        "They do not receive a grade or credit",
+        "They must pay an extra fee"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What will the woman probably do this afternoon?",
+       "options": [
+        "Drop one of her lab courses",
+        "Pick up an audit form at the registrar's office",
+        "Go to her biology lab",
+        "Watch a film screening"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the woman want to audit the course instead of enrolling in it?",
+       "options": [
+        "She took the course before and failed it",
+        "She does not like getting grades",
+        "The course is already full",
+        "Her schedule is already full of lab courses"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man ask auditors to do?",
+       "options": [
+        "Write all of the course papers",
+        "Take the final exam",
+        "Attend every Tuesday screening in person",
+        "Watch the weekly films and join the discussions"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the woman prefer to stream the films?",
+       "options": [
+        "She has a lab on Tuesday nights",
+        "The library is closed on Tuesdays",
+        "She does not like watching films in groups",
+        "The screenings are held too early in the day"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the man ask auditors to complete the weekly viewing?",
+       "options": [
+        "The library requires it for streaming access",
+        "He needs it to give them a final grade",
+        "Without it, they would have trouble following the lectures",
+        "It counts toward their course credit"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What is the man's attitude toward the woman's request?",
+       "options": [
+        "He is supportive but expects her to take part",
+        "He thinks she should enroll for credit instead",
+        "He is reluctant and tries to discourage her",
+        "He is surprised that a biology major likes film"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man imply about the audit form?",
+       "options": [
+        "He already has a copy of it in his office",
+        "It must be completed by the end of the first week of classes",
+        "It is available only through the library website",
+        "It must also be signed by the woman's advisor"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "New hours for the campus food pantry",
+    "speaker": "Student services coordinator",
+    "gender": "man",
+    "text": "Hello, everyone. This is a message from Student Services. Our campus food pantry, on the ground floor of the student center, is expanding its hours. Beginning next week, the pantry will be open Monday through Friday from ten a.m. to six p.m., instead of just two afternoons a week. Any enrolled student can take up to fifteen items per visit, including fresh fruit, bread, and canned goods. You'll just need to show your student ID; no other paperwork is required. We know some students feel uncomfortable asking for help, so please remember that the pantry is for everyone, and there's no stigma in using it. We're also looking for volunteers to sort donations on Friday mornings. If you're interested, sign up at the front desk of the student center. Thank you."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the announcement mainly about?",
+       "options": [
+        "The food pantry will be open more often",
+        "A sale at the campus bookstore",
+        "A cooking class for students",
+        "A new dining hall is opening"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How many items can a student take per visit?",
+       "options": [
+        "Up to five",
+        "As many as they want",
+        "Up to fifteen",
+        "Up to fifty"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What do students need to show at the pantry?",
+       "options": [
+        "A volunteer form",
+        "Their student ID",
+        "A class schedule",
+        "A letter from an advisor"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "How will the pantry's hours change?",
+       "options": [
+        "It will be open only on Friday mornings",
+        "It will be open every weekday instead of two afternoons a week",
+        "It will be open only on weekends",
+        "It will close earlier each day"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the speaker ask volunteers to help with?",
+       "options": [
+        "Cooking meals for students",
+        "Delivering food to residence halls",
+        "Checking student IDs at the door",
+        "Sorting donations on Friday mornings"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the speaker say that no other paperwork is required?",
+       "options": [
+        "To describe how volunteers sign up",
+        "To show that using the pantry is easy",
+        "To ask students to bring extra forms",
+        "To explain why the pantry is closing"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the speaker say \"there's no stigma in using it\"?",
+       "options": [
+        "To ask students to donate more food",
+        "To explain why a student ID is needed",
+        "To encourage students who may feel embarrassed to use the pantry",
+        "To warn students about the pantry's rules"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the pantry's old schedule?",
+       "options": [
+        "It made the pantry harder for many students to visit",
+        "It included hours on the weekend",
+        "It was the same as the student center's hours",
+        "It was set by student volunteers"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What should a student who wants to volunteer do?",
+       "options": [
+        "Bring donations to the pantry",
+        "Email Student Services",
+        "Show up on any weekday afternoon",
+        "Sign up at the front desk of the student center"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you finish the reading for class?",
+       "answer": "I still have two more pages to read",
+       "distractor": "reading"
+      },
+      {
+       "context": "Where is the new study room?",
+       "answer": "It is on the second floor of the library",
+       "distractor": "at"
+      },
+      {
+       "context": "Can we meet to work on the project?",
+       "answer": "I can meet you after my last class ends",
+       "distractor": "meeting"
+      },
+      {
+       "context": "What did the professor say about the quiz?",
+       "answer": "She said it will cover chapters three and four",
+       "distractor": "covered"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you at practice today?",
+       "answer": "I had to finish a lab report that was due",
+       "distractor": "because"
+      },
+      {
+       "context": "Do you know where I can print my poster?",
+       "answer": "You should try the copy center in the library",
+       "distractor": "tried"
+      },
+      {
+       "context": "Did you sign up for the volunteer event?",
+       "answer": "I signed up for the Saturday morning cleanup shift",
+       "distractor": "sign"
+      },
+      {
+       "context": "How did your interview go?",
+       "answer": "They asked me more questions than I expected",
+       "distractor": "expecting"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "What did Ms. Park, your advisor, tell you about your schedule?",
+       "answer": "She suggested that I take statistics during my second year",
+       "distractor": "suggest"
+      },
+      {
+       "context": "Is the museum exhibit worth seeing?",
+       "answer": "It's one of the most impressive exhibits I've ever seen",
+       "distractor": "seeing"
+      },
+      {
+       "context": "Why did the meeting end so early?",
+       "answer": "Nobody had prepared the data we were supposed to discuss",
+       "distractor": "suppose"
+      },
+      {
+       "context": "Have you heard back about the internship?",
+       "answer": "I haven't heard anything since my second interview last week",
+       "distractor": "nothing"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Okafor",
+    "course": "Education",
+    "question": "Many universities now record lectures and post them online so students can watch them at any time. Some professors worry that this leads students to skip class. Should universities record and post every lecture online? Why or why not?",
+    "posts": [
+     {
+      "name": "Hannah",
+      "text": "Yes, I think every lecture should be recorded. Students get sick, have family emergencies, or work jobs that sometimes conflict with class. Recordings also help people review difficult material before exams. Even students who attend every class can benefit from watching a confusing explanation a second time."
+     },
+     {
+      "name": "Diego",
+      "text": "I don't think all lectures should be posted. When students know a recording will be available, many of them stop coming to class, and they miss the chance to ask questions and join discussions. Recordings could be offered only to students with a good reason, like an illness, instead of to everyone."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are checking in for a class at a community recreation center. Listen to the staff member and repeat each sentence exactly.",
+    "sentences": [
+     "Welcome to the community recreation center.",
+     "Please show your membership card at the desk.",
+     "Yoga classes meet in the large room on the top floor.",
+     "Mats and towels are free, but please return them to the basket afterward.",
+     "If you arrive more than ten minutes late, please wait for the next session.",
+     "Lockers are available near the showers, but you will need to bring your own small lock from home."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Music and entertainment",
+    "questions": [
+     "Tell me about a song, album, or concert that has been meaningful to you. Why do you remember it?",
+     "How do you usually enjoy music or other entertainment: alone, with friends, or online? Has that changed over the years?",
+     "Some people say schools should require every student to learn a musical instrument. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
