@@ -1,0 +1,1061 @@
+{
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "version": 1,
+ "createdAt": "2026-12-30T09:55:54Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-30T09:55:54Z",
+  "mismatches": 4,
+  "fixed": [
+   "0 MCQ/ctw/build key mismatches; 4 flags",
+   "W0 3.5 i2: bus/truck could swap; replaced with 'I overslept because my alarm clock didn't ring' (distractor 'rang')",
+   "W0 4.5 i2: distractor 'enjoyed' also fit; changed to 'enjoying'",
+   "R0 5.5: blank com|pact could be 'complex'; changed to de|nse",
+   "L2 3.5 q1: removed unsupported 'He' for the waiter",
+   "Round 2 re-check done; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "trunk",
+    "pos": "n.",
+    "ko": "나무 줄기",
+    "ex": "The age of a tree can be found by counting the rings inside its trunk."
+   },
+   {
+    "w": "reserve",
+    "pos": "v.",
+    "ko": "예약하다",
+    "ex": "Students can reserve a study room up to a week in advance."
+   },
+   {
+    "w": "grade",
+    "pos": "n.",
+    "ko": "성적, 점수",
+    "ex": "She asked her professor why her grade on the report was lower than expected."
+   },
+   {
+    "w": "rapid",
+    "pos": "adj.",
+    "ko": "빠른, 급속한",
+    "ex": "The invention of the telegraph led to a rapid change in how news traveled."
+   },
+   {
+    "w": "estimate",
+    "pos": "v.",
+    "ko": "추정하다, 어림잡다",
+    "ex": "Scientists estimate the age of old wooden beams by studying their rings."
+   },
+   {
+    "w": "wire",
+    "pos": "n.",
+    "ko": "전선, 철사",
+    "ex": "Early telegraph messages were sent as electric signals along a wire."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "transmit",
+    "pos": "v.",
+    "ko": "전송하다, 전달하다",
+    "ex": "The telegraph made it possible to transmit messages across long distances in minutes."
+   },
+   {
+    "w": "incomplete",
+    "pos": "adj.",
+    "ko": "불완전한, 미완성의",
+    "ex": "People often keep thinking about tasks that are still incomplete."
+   },
+   {
+    "w": "occupy",
+    "pos": "v.",
+    "ko": "(공간을) 차지하다, 사용하다",
+    "ex": "Groups may not occupy a study room for more than three hours a day."
+   },
+   {
+    "w": "annual",
+    "pos": "adj.",
+    "ko": "해마다의, 연간의",
+    "ex": "Each annual ring in a tree represents one year of growth."
+   },
+   {
+    "w": "rubric",
+    "pos": "n.",
+    "ko": "채점 기준표",
+    "ex": "The professor posted a grading rubric so students would know what was expected."
+   },
+   {
+    "w": "telegraph",
+    "pos": "n.",
+    "ko": "전신, 전보",
+    "ex": "By the 1850s, the telegraph connected most major cities in the United States."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "intrusive",
+    "pos": "adj.",
+    "ko": "거슬리는, 자꾸 떠오르는; 침해하는",
+    "ex": "Unfinished work can produce intrusive thoughts that interrupt other activities."
+   },
+   {
+    "w": "replicate",
+    "pos": "v.",
+    "ko": "(실험을) 재현하다, 반복하다",
+    "ex": "Later researchers were not always able to replicate the original findings."
+   },
+   {
+    "w": "concise",
+    "pos": "adj.",
+    "ko": "간결한",
+    "ex": "The cost of sending each word encouraged reporters to write in a concise style."
+   },
+   {
+    "w": "rumination",
+    "pos": "n.",
+    "ko": "반추, 곱씹어 생각함",
+    "ex": "Some psychologists link unfinished goals to rumination about the past."
+   },
+   {
+    "w": "corroborate",
+    "pos": "v.",
+    "ko": "(증거로) 뒷받침하다, 확증하다",
+    "ex": "Tree-ring data can corroborate historical records of severe droughts."
+   },
+   {
+    "w": "monopolize",
+    "pos": "v.",
+    "ko": "독점하다",
+    "ex": "Time limits prevent any single group from monopolizing the study rooms."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How tree rings record the past"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Trees can tell us about the past through the rings inside their trunks. Each year, a tree {gr|ows} a new layer of wood {un|der} its bark. In spring, the wood is light in {co|lor} because the tree grows {qui|ckly}. In late summer, growth {sl|ows}, and the wood becomes {dar|ker}. One light band and one dark band {toge|ther} make one ring. By {coun|ting} the rings, scientists can {le|arn} how old a tree is. Wide rings usually {me|an} the tree had plenty of rain that year."
+    },
+    "4.5": {
+     "paragraph": "Tree rings provide a remarkably detailed record of the conditions a tree has experienced. Every growing season, a tree {prod|uces} a fresh layer of wood just beneath its bark. Wood formed early in the {sea|son} is pale and soft, {wh|ile} wood formed later is denser and {dar|ker}. Together, these two bands form one annual ring. Because trees grow {fas|ter} in favorable years, wide rings {usu|ally} indicate warm, wet {condi|tions}, whereas narrow rings {sug|gest} drought or cold. By {comp|aring} rings from many trees, researchers can {recon|struct} past climates."
+    },
+    "5.5": {
+     "paragraph": "Dendrochronology, the study of tree rings, lets researchers date wooden objects and reconstruct past climates precisely. Each year, the cambium, a thin layer of {divi|ding} cells beneath the bark, {gene|rates} new wood. Earlywood, formed {dur|ing} the spring flush of growth, is {relat|ively} porous, whereas latewood is {de|nse} and dark. Since ring {wi|dth} responds to temperature and {mois|ture}, trees in the same {reg|ion} share distinctive sequences of wide and narrow rings. By {matc|hing} these patterns across living trees and old timbers, scientists have {asse|mbled} chronologies extending back thousands of years."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Policy",
+    "text": "Group Study Rooms: Reservation Policy\nMain Library, Second and Third Floors\n\n- Rooms may be reserved by groups of two or more current students.\n- Reservations can be made up to seven days in advance on the library website.\n- Each group may book a maximum of three hours per day.\n- If no one from your group arrives within 15 minutes of the start time, the reservation will be canceled and the room released to others.\n- Rooms without a reservation may be used on a first-come, first-served basis but must be given up when a group with a reservation arrives.\n- Food is not allowed. Covered drinks are permitted.\n- During final exam weeks, the daily limit is reduced to two hours.\n\nQuestions? Please ask at the Circulation Desk."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the text?",
+       "options": [
+        "To list the library's hours during exam week",
+        "To explain the rules for using group study rooms",
+        "To invite students to join a study group",
+        "To announce that new study rooms are opening"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How far in advance can a group reserve a room?",
+       "options": [
+        "Up to seven days",
+        "Up to three days",
+        "Up to two weeks",
+        "Up to fifteen minutes"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which of the following is allowed in the study rooms?",
+       "options": [
+        "A reservation by one student",
+        "A drink with a cover",
+        "A four-hour booking",
+        "A small snack"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will most likely happen if a group arrives 20 minutes after its reservation starts?",
+       "options": [
+        "The reservation will have been canceled.",
+        "The group will have to pay a fee.",
+        "The group will be moved to the third floor.",
+        "The group will receive 20 extra minutes."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "A group is using a room without a reservation when a group with a reservation arrives. What must the first group do?",
+       "options": [
+        "Leave the room for the other group",
+        "Share the room with the other group",
+        "Stay until their three hours are over",
+        "Make a reservation at the Circulation Desk"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about final exam weeks?",
+       "options": [
+        "The study rooms are probably in higher demand.",
+        "The study rooms are closed on the third floor.",
+        "Groups do not need a reservation.",
+        "Food is allowed in the study rooms."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A group reserved a room from 1:00 to 4:00 on a Monday during final exam week. What is the problem with this booking?",
+       "options": [
+        "It is longer than the daily limit for that week.",
+        "It was made more than seven days in advance.",
+        "It starts too early in the afternoon.",
+        "It does not include enough students."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the policy most likely release rooms after 15 minutes?",
+       "options": [
+        "To keep reserved rooms from sitting empty",
+        "To give staff time to clean the rooms",
+        "To make groups arrive before the library opens",
+        "To allow groups to extend their reservations"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which student is following the policy?",
+       "options": [
+        "A student who eats lunch in a reserved room while waiting for classmates",
+        "A student who reserves a room ten days before a group meeting",
+        "A student who brings coffee in a cup with a lid to a reserved room with a classmate",
+        "A student who reserves a room alone in order to study quietly"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Telegraph and the Speed of News",
+    "text": "Before the 1840s, news could travel only as fast as a horse, a train, or a ship could carry it. A report of an important event in one city might take days or even weeks to reach readers elsewhere. The electric telegraph changed this almost overnight. In 1844, Samuel Morse sent a message over a wire from Washington to Baltimore, and within a few years telegraph lines connected most major American cities.\n\nNewspapers were among the first businesses to see the value of the new technology, but sending long reports by wire was expensive because telegraph companies charged by the word. To reduce costs, several New York newspapers agreed in 1846 to share the expense of gathering distant news, an arrangement that eventually grew into the Associated Press. The high price of each word also encouraged reporters to write in a more concise style.\n\nSome historians argue that the telegraph also shaped the structure of news stories. Because lines often failed in the middle of a transmission, reporters learned to place the most important facts first, so that even an incomplete message would be useful. Whether or not this explanation is entirely correct, it is clear that the telegraph made speed a central value of journalism, one that remains powerful today."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why some newspapers refused to use the telegraph",
+        "Why newspapers preferred trains to telegraph lines",
+        "How Samuel Morse became interested in science",
+        "How the telegraph made news travel faster and changed how it was written"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, where did Samuel Morse send a message in 1844?",
+       "options": [
+        "From one ship to another",
+        "From Washington to Baltimore",
+        "From New York to Washington",
+        "From Baltimore to New York"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why was sending news by telegraph expensive?",
+       "options": [
+        "Messages had to be carried by horse as well.",
+        "Telegraph lines had to be rebuilt every year.",
+        "Telegraph companies charged for each word.",
+        "Only one newspaper could use a line at a time."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"reduce\" in the passage is closest in meaning to",
+       "options": [
+        "measure",
+        "repeat",
+        "explain",
+        "lower"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 3, why did reporters put the most important facts first?",
+       "options": [
+        "So readers could finish stories more quickly",
+        "So telegraph companies would charge less",
+        "So editors could add their own opinions",
+        "So a message would still be useful if the line failed"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention a horse, a train, and a ship in paragraph 1?",
+       "options": [
+        "To compare the costs of different kinds of travel",
+        "To explain how telegraph lines were built",
+        "To show how slowly news traveled before the telegraph",
+        "To describe how newspapers were delivered to readers"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what did several New York newspapers agree to do in 1846?",
+       "options": [
+        "Stop using the telegraph for long reports",
+        "Charge readers for each word they read",
+        "Share the cost of gathering distant news",
+        "Build their own telegraph lines"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"concise\" in the passage is closest in meaning to",
+       "options": [
+        "formal",
+        "brief",
+        "colorful",
+        "careful"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 2 about the Associated Press?",
+       "options": [
+        "It began partly as a way for newspapers to save money.",
+        "It was created by Samuel Morse in 1844.",
+        "It owned most of the telegraph companies.",
+        "It refused to send news by telegraph."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, what is true about the idea that the telegraph shaped the structure of news stories?",
+       "options": [
+        "It was first suggested by Samuel Morse.",
+        "Historians are not completely certain that it is correct.",
+        "It has been proven wrong by recent research.",
+        "It explains why telegraph lines often failed."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention that telegraph companies charged by the word?",
+       "options": [
+        "To show that newspapers rarely used the telegraph",
+        "To compare the cost of the telegraph with the cost of the mail",
+        "To explain two ways newspapers responded to the cost of the telegraph",
+        "To criticize telegraph companies for charging unfair prices"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 3? \"Because lines often failed in the middle of a transmission, reporters learned to place the most important facts first, so that even an incomplete message would be useful.\"",
+       "options": [
+        "Reporters discovered that sending the most important facts first caused lines to fail.",
+        "Reporters sent the most important facts twice because telegraph lines often failed.",
+        "Because incomplete messages were useless, reporters stopped using lines that often failed.",
+        "Since transmissions were often cut off, reporters put key facts at the beginning so that partial messages still had value."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"arrangement\" in the passage is closest in meaning to",
+       "options": [
+        "ranking",
+        "decoration",
+        "schedule",
+        "agreement"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the author imply about journalism today?",
+       "options": [
+        "It still places a high value on reporting news quickly.",
+        "It no longer cares how quickly news is reported.",
+        "It depends mainly on the telegraph to send reports.",
+        "It has returned to writing long, detailed reports."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Which statement would the author most likely agree with?",
+       "options": [
+        "The telegraph affected journalism in ways beyond simply delivering news faster.",
+        "The telegraph had little effect on newspapers until the 1900s.",
+        "Reporters began writing longer stories after the telegraph appeared.",
+        "Historians have proven how the structure of news stories developed."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know if the library is open on Sunday?",
+       "options": [
+        "Yes, from noon until six.",
+        "I've already read that book.",
+        "Monday comes after Sunday.",
+        "No, I opened it last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Can you help me carry these boxes?",
+       "options": [
+        "Sure, where do they go?",
+        "They're made of cardboard.",
+        "I carried it yesterday.",
+        "I helped him with his homework."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "What time does your bus leave?",
+       "options": [
+        "I bought a new watch.",
+        "In about ten minutes.",
+        "Yesterday I left early.",
+        "The bus is very big."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I think I left my phone in the cafeteria.",
+       "options": [
+        "The cafeteria food is good.",
+        "I'll leave it tomorrow.",
+        "Did you check the lost and found?",
+        "My phone number is new."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Would you like to join our study group?",
+       "options": [
+        "It was a nice group photo.",
+        "Study hard for your test.",
+        "I'd love to. When do you meet?",
+        "Yes, I would like it yesterday."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the printer is jammed again.",
+       "options": [
+        "It will be jammed yesterday.",
+        "Let's try the one on the second floor.",
+        "Jam is my favorite breakfast.",
+        "I believe it printed."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Have you finished the reading for Thursday?",
+       "options": [
+        "The reading is on the shelf.",
+        "Almost. I have one chapter left.",
+        "I'll finish it last week.",
+        "Thursday was a long day."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why don't we grab lunch after class?",
+       "options": [
+        "Sounds good. Where do you want to go?",
+        "Lunch was delicious yesterday.",
+        "I grabbed my bag.",
+        "Because class is after lunch."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Is it okay if I borrow your notes from Monday?",
+       "options": [
+        "Notes are important in music.",
+        "I borrowed them on Monday.",
+        "Sure, just give them back by Friday.",
+        "No, Monday is okay."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "The professor moved our exam to next week.",
+       "options": [
+        "The exam moved me a lot.",
+        "I'll take it last week.",
+        "She moves to a new house.",
+        "Great, that gives us more time to study."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped this week. Any chance we could push our meeting back?",
+       "options": [
+        "I pushed the door already.",
+        "The swamp is far from campus.",
+        "Yes, the meeting was back.",
+        "No problem. Does next Tuesday work?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare pen, would you?",
+       "options": [
+        "My pen is spare time.",
+        "It happened last week.",
+        "Sure, I think I have an extra one.",
+        "I'd happen to be there."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm on the fence about taking statistics next semester.",
+       "options": [
+        "I took it on the fence.",
+        "Statistics was last semester.",
+        "What's making you hesitate?",
+        "Be careful, that fence is old."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Don't you think the reading list for this course is a bit much?",
+       "options": [
+        "The course is a bit of list.",
+        "It's long, but most of the chapters are short.",
+        "I'll read it much yesterday.",
+        "I made a list of things to buy."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I could've sworn the shuttle came every fifteen minutes.",
+       "options": [
+        "It used to, but they changed the schedule.",
+        "Please don't swear on the shuttle.",
+        "The shuttle is fifteen years old.",
+        "I'll swear it fifteen minutes ago."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Asking about a lab report grade",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, Professor Grant. Do you have a minute? I wanted to ask about my lab report grade."
+     },
+     {
+      "speaker": "Man",
+      "text": "Of course. Come in. Which experiment was it?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "The one on reaction rates. I got a C, and I was surprised, because my results matched what we expected."
+     },
+     {
+      "speaker": "Man",
+      "text": "Your results were fine. The problem was the discussion section. You didn't explain the sources of error at all."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh. I thought that part was optional. The instructions just said to discuss your findings."
+     },
+     {
+      "speaker": "Man",
+      "text": "I can see how that might be confusing. But on the first day, I mentioned that every discussion should include an error analysis. It's also on the grading rubric I posted online."
+     },
+     {
+      "speaker": "Woman",
+      "text": "I must have missed the rubric. Is there anything I can do now?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Well, I don't usually accept revisions. But since the instructions weren't very clear, I'll let you rewrite the discussion section if you turn it in by Friday."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Thank you so much! Should I write about things like measurement mistakes?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, and think about the temperature in the lab. It changed during the experiment, and temperature affects how fast a reaction happens."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Right, it got warmer near the end. I'll include that."
+     },
+     {
+      "speaker": "Man",
+      "text": "Good. And next time, please read the rubric before you start writing."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to see the man?",
+       "options": [
+        "To turn in a lab report late",
+        "To ask about her grade on a lab report",
+        "To ask about joining a research project",
+        "To ask for help with a new experiment"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What was missing from the woman's report?",
+       "options": [
+        "An explanation of possible errors",
+        "The results of the experiment",
+        "A list of the materials she used",
+        "The temperature of the lab"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the man allow the woman to do?",
+       "options": [
+        "Rewrite part of her report by Friday",
+        "Take the class again next semester",
+        "Skip the next lab report",
+        "Repeat the experiment in the lab"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why was the woman surprised by her grade?",
+       "options": [
+        "Her results matched what was expected.",
+        "She had followed the rubric carefully.",
+        "She had turned in her report early.",
+        "The man had praised her experiment."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the man make an exception for the woman?",
+       "options": [
+        "She had a good reason for missing class.",
+        "Her results were the best in the class.",
+        "He made a mistake when grading her report.",
+        "He agrees that the instructions were not very clear."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the man suggest the woman write about?",
+       "options": [
+        "How the temperature in the lab changed",
+        "How other students wrote their reports",
+        "What she learned on the first day of class",
+        "Why her results matched expectations"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the man imply when he says, \"I don't usually accept revisions\"?",
+       "options": [
+        "The woman is receiving an unusual opportunity.",
+        "The woman should not have come to his office.",
+        "Other students have asked for revisions this week.",
+        "The woman's revision will not change her grade."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the woman?",
+       "options": [
+        "She did not finish the experiment on time.",
+        "She has taken several classes from the man before.",
+        "She thinks the man graded her report unfairly.",
+        "She did not look at the grading rubric before writing her report."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the man's attitude toward the woman's confusion?",
+       "options": [
+        "He thinks it is understandable but expects her to be more careful.",
+        "He blames himself completely and changes her grade.",
+        "He thinks it is a poor excuse for doing careless work.",
+        "He is surprised that any student could be confused."
+       ],
+       "answer": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "The Zeigarnik Effect",
+    "gender": "woman",
+    "text": "Have you ever noticed that an unfinished task seems to stay on your mind? You stop working on an essay halfway through, and later, while you're eating dinner, you keep thinking about it. Psychologists have a name for this: the Zeigarnik effect.\n\nThe idea goes back to the 1920s, to a young researcher named Bluma Zeigarnik, who was working in Berlin. According to a well-known story, her professor, Kurt Lewin, noticed that a waiter in a cafe could remember complicated orders perfectly, but only until the customers paid. Once the bill was settled, the waiter seemed to forget the details almost immediately.\n\nZeigarnik decided to test this in the lab. She gave people a series of simple tasks, like solving puzzles or making small clay figures. Some tasks they were allowed to finish. Others were interrupted before they were done. Afterward, she asked them to list the tasks they remembered. People tended to recall the interrupted tasks better than the completed ones.\n\nHer explanation was that starting a task creates a kind of mental tension, and that tension doesn't go away until the task is finished. So the mind keeps the unfinished task active.\n\nNow, I should mention that later studies haven't always found the same result. The effect seems to depend on things like how motivated people are. But the basic idea has practical uses. For example, some students deliberately stop studying in the middle of a section rather than at the end, so they're more eager to return to it the next day."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the talk mainly about?",
+       "options": [
+        "How puzzles can improve memory",
+        "Why students should finish their work early",
+        "How waiters learn to remember orders",
+        "Why people tend to remember unfinished tasks"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the story, what did the waiter do?",
+       "options": [
+        "Asked customers to pay before they ordered",
+        "Forgot the details of orders after customers paid",
+        "Wrote every order down on paper",
+        "Remembered orders even after customers left"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "In Zeigarnik's study, which tasks did people remember better?",
+       "options": [
+        "Tasks that were very difficult",
+        "Tasks that involved clay",
+        "Tasks that were interrupted",
+        "Tasks that were finished"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to the professor, what do some students do?",
+       "options": [
+        "Study with a partner every night",
+        "Study only at the end of the day",
+        "Stop studying in the middle of a section",
+        "Finish every section before they rest"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor tell the story about the waiter?",
+       "options": [
+        "To describe the observation that led to Zeigarnik's research",
+        "To explain why customers should pay quickly",
+        "To give an example of a failed experiment",
+        "To show that waiters have unusually good memories"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How did Zeigarnik explain her results?",
+       "options": [
+        "Starting a task creates tension that remains until the task is finished.",
+        "Interrupted tasks are usually easier than finished ones.",
+        "People remember tasks better when they enjoy them.",
+        "Completed tasks are more difficult to describe."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What does the professor say about later studies?",
+       "options": [
+        "They were all done in Berlin.",
+        "They have not always found the same result.",
+        "They found the effect only in waiters.",
+        "They have shown that the effect does not exist."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the professor mention small clay figures?",
+       "options": [
+        "To explain why some tasks were interrupted",
+        "To show that the participants were artists",
+        "To give an example of the tasks used in the experiment",
+        "To describe a hobby that improves memory"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the professor imply about the waiter's memory of orders?",
+       "options": [
+        "It improved when customers paid in advance.",
+        "It was weaker than the memory of most other waiters.",
+        "It was better for simple orders than for complicated ones.",
+        "It depended on whether the order was still incomplete."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What does the professor suggest about the Zeigarnik effect?",
+       "options": [
+        "It applies only to tasks done in a laboratory.",
+        "It has no practical value outside psychology.",
+        "It has been confirmed by every study since the 1920s.",
+        "It may not occur equally in all circumstances."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the professor mention students who stop studying in the middle of a section?",
+       "options": [
+        "To explain why later studies found different results",
+        "To suggest that students should take more breaks",
+        "To show how the effect can be applied in everyday life",
+        "To criticize students who do not finish their work"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to Zeigarnik's explanation, what would most likely happen if a person finished a task that had been interrupted?",
+       "options": [
+        "The task would become easier to start again.",
+        "The person would feel more tension than before.",
+        "The person would remember the task more clearly than before.",
+        "The task would become less likely to stay on the person's mind."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Did you finish the history assignment?",
+       "answer": "I still need to write the last paragraph",
+       "distractor": "wrote"
+      },
+      {
+       "context": "Where should we meet before the movie?",
+       "answer": "Let's meet in front of the main entrance",
+       "distractor": "meeting"
+      },
+      {
+       "context": "Why were you late to class this morning?",
+       "answer": "I overslept because my alarm clock didn't ring",
+       "distractor": "rang"
+      },
+      {
+       "context": "Have you tried the new cafeteria menu yet?",
+       "answer": "I haven't tried it because I usually cook at home",
+       "distractor": "cooked"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Are you going to the career fair tomorrow?",
+       "answer": "I'm planning to go after my morning lab ends",
+       "distractor": "plan"
+      },
+      {
+       "context": "Could you tell me where the registrar's office is?",
+       "answer": "It's on the second floor of the administration building",
+       "distractor": "build"
+      },
+      {
+       "context": "Why did you decide to switch from biology to English?",
+       "answer": "I realized that I enjoy writing more than lab work",
+       "distractor": "enjoying"
+      },
+      {
+       "context": "Do you know when the assignment is due?",
+       "answer": "The professor said it is due by the end of the week",
+       "distractor": "during"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "How did your presentation go yesterday?",
+       "answer": "Better than I expected even though I was really nervous",
+       "distractor": "expecting"
+      },
+      {
+       "context": "Have you heard back about the internship?",
+       "answer": "I'm still waiting for them to make a final decision",
+       "distractor": "deciding"
+      },
+      {
+       "context": "Should we take the train or drive to the conference?",
+       "answer": "The train would let us review our notes on the way",
+       "distractor": "letting"
+      },
+      {
+       "context": "What made you choose this university?",
+       "answer": "Its research opportunities for undergraduates were hard to turn down",
+       "distractor": "turned"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You submitted your final paper for a history course, but you uploaded it to the wrong folder on the course website. The deadline has now passed, and you just noticed the mistake. Write an email to your teaching assistant.",
+    "recipient": "Mr. Alvarez, teaching assistant",
+    "points": [
+     "Explain what happened to your paper",
+     "Say when you originally submitted it",
+     "Ask what you should do now"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are starting a new job at a grocery store. Listen to your manager and repeat each sentence exactly.",
+    "sentences": [
+     "Welcome to your first day here.",
+     "Your locker is next to the break room.",
+     "Always wash your hands before you handle any fresh food.",
+     "If a customer asks where an item is, please walk them to it.",
+     "Check the dates on the milk every morning and remove anything that has already expired.",
+     "Before you go home each day, make sure a manager has counted the money in your register drawer."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Cooking and food",
+    "questions": [
+     "Tell me about a dish you know how to make. How did you learn to cook it?",
+     "Do you prefer eating at home or eating out? Has that changed since you were younger?",
+     "Some people think every high school should teach students how to cook. Do you agree or disagree? Explain your opinion."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
