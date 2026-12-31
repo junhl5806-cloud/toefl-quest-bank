@@ -1,0 +1,1038 @@
+{
+ "id": "2026-12-31",
+ "date": "2026-12-31",
+ "version": 1,
+ "createdAt": "2026-12-31T09:55:09Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2026-12-31T09:55:36Z",
+  "mismatches": 4,
+  "fixed": [
+   "0 key mismatches; 4 flags (plus position bias, resolved by shuffle)",
+   "W0 3.5 i0: two word orders possible; replaced with 'I'm going to the bookstore to buy a notebook'",
+   "W0 3.5 i2: distractor 'says' also fit; changed to 'told'",
+   "R2: 'US and Canada' four zones disputed; now 'railroads of the United States'",
+   "R0 4.5: blank 'pro|duce' could be 'provide'; changed to 'develop'",
+   "Round 2 re-check clean; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "seed",
+    "pos": "n.",
+    "ko": "씨앗",
+    "ex": "The wind can carry a seed far away from its parent plant."
+   },
+   {
+    "w": "spread",
+    "pos": "v.",
+    "ko": "퍼뜨리다, 퍼지다",
+    "ex": "Birds help spread the seeds of many fruit trees."
+   },
+   {
+    "w": "locker",
+    "pos": "n.",
+    "ko": "사물함",
+    "ex": "Students can rent a locker at the recreation center."
+   },
+   {
+    "w": "clock",
+    "pos": "n.",
+    "ko": "시계",
+    "ex": "Every town once set its clock by the position of the sun."
+   },
+   {
+    "w": "abroad",
+    "pos": "adv.",
+    "ko": "해외에서, 해외로",
+    "ex": "Many students choose to study abroad for one semester."
+   },
+   {
+    "w": "ban",
+    "pos": "v.",
+    "ko": "금지하다",
+    "ex": "Some cities ban plastic bags in grocery stores."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "germinate",
+    "pos": "v.",
+    "ko": "발아하다, 싹트다",
+    "ex": "Some seeds germinate only after a forest fire."
+   },
+   {
+    "w": "adopt",
+    "pos": "v.",
+    "ko": "채택하다",
+    "ex": "The railroads adopted a new system of time zones in 1883."
+   },
+   {
+    "w": "transcript",
+    "pos": "n.",
+    "ko": "성적 증명서",
+    "ex": "A course withdrawal appears as a \"W\" on your transcript."
+   },
+   {
+    "w": "eligible",
+    "pos": "adj.",
+    "ko": "자격이 있는",
+    "ex": "Only full-time students are eligible for this scholarship."
+   },
+   {
+    "w": "belongings",
+    "pos": "n.",
+    "ko": "소지품",
+    "ex": "Please remove all your belongings from the locker by Thursday."
+   },
+   {
+    "w": "reusable",
+    "pos": "adj.",
+    "ko": "재사용할 수 있는",
+    "ex": "Many shoppers now bring reusable bags to the store."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "propagate",
+    "pos": "v.",
+    "ko": "번식시키다; 전파하다",
+    "ex": "Gardeners often propagate plants from small cuttings."
+   },
+   {
+    "w": "arbitrary",
+    "pos": "adj.",
+    "ko": "임의적인, 자의적인",
+    "ex": "Critics argued that the new time zone boundaries were arbitrary."
+   },
+   {
+    "w": "discrepancy",
+    "pos": "n.",
+    "ko": "불일치, 차이",
+    "ex": "There was a discrepancy between the two railroads' schedules."
+   },
+   {
+    "w": "externality",
+    "pos": "n.",
+    "ko": "외부 효과",
+    "ex": "Pollution is a classic example of a negative externality."
+   },
+   {
+    "w": "eject",
+    "pos": "v.",
+    "ko": "내뿜다, 튀어나가게 하다",
+    "ex": "Some plants eject their seeds with surprising force."
+   },
+   {
+    "w": "provisional",
+    "pos": "adj.",
+    "ko": "임시의, 잠정적인",
+    "ex": "The committee approved a provisional schedule for the spring term."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How plants spread their seeds"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Plants cannot walk, but they still need to send their seeds to new places. Some {se|eds} are very {li|ght} and {tra|vel} on the {wi|nd}. Others have small hooks that {st|ick} to the fur of passing animals. Many birds eat sweet {fr|uit} and later drop the seeds far {aw|ay}. Some plants grow near {riv|ers}, so their seeds can {fl|oat} to a new home. When seeds land in a good {pl|ace}, they can grow into new plants."
+    },
+    "4.5": {
+     "paragraph": "Because plants are rooted in one spot, they depend on outside forces to spread their seeds. Wind {car|ries} the light, feathery seeds of dandelions over long {dist|ances}. Other species {dev|elop} burrs with tiny hooks that {att|ach} to the fur of passing mammals. Many trees grow {colo|rful} fruits that birds {swa|llow}; the seeds pass {thr|ough} the bird's body and are {depo|sited} far from the {par|ent} plant. This movement {red|uces} competition between young plants and their parents for light and water."
+    },
+    "5.5": {
+     "paragraph": "Seed dispersal is essential to plant survival, since seedlings that sprout beneath their parent must compete with it for light, water, and nutrients. Plants have {evo|lved} remarkably {div|erse} strategies to overcome this {pro|blem}. Maple seeds {rot|ate} like helicopter blades, {slo|wing} their descent so that {bre|ezes} can carry them away. Coconuts can {dr|ift} across oceans for months and still {germ|inate} on distant shores. Some plants, such as witch hazel, {ej|ect} their seeds {explo|sively}, launching them several meters from the parent."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Notice",
+    "text": "NOTICE: Locker Clean-Out\nCampus Recreation Center\n\nAll lockers in the main locker rooms will be cleaned out on Friday, January 8, so that spring semester rentals can begin.\n\n- Please remove all belongings and your lock by 9 p.m. on Thursday, January 7.\n- Any locks still on lockers after that time will be cut off. The contents will be kept at the front desk for two weeks, and unclaimed items will then be donated.\n- Spring semester lockers can be rented at the front desk starting Monday, January 11, for $15. Students who rented a locker in the fall may keep the same locker if they renew by January 15.\n\nQuestions? Ask at the front desk or email the recreation office."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the notice?",
+       "options": [
+        "To explain how to buy a new lock",
+        "To tell people to empty their lockers by a certain time",
+        "To announce that the recreation center will close for the spring",
+        "To ask students to donate clothes to the front desk"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "By when must people remove their belongings?",
+       "options": [
+        "By Monday, January 11",
+        "By 9 p.m. on Thursday, January 7",
+        "By noon on Friday, January 8",
+        "By January 15"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "How much does a spring semester locker cost?",
+       "options": [
+        "$9",
+        "$15",
+        "$7",
+        "$11"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What will happen to a lock that is still on a locker on January 8?",
+       "options": [
+        "It will be left in place until spring.",
+        "It will be returned by mail.",
+        "It will be sold at the front desk.",
+        "It will be cut off."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What happens to items that nobody collects within two weeks?",
+       "options": [
+        "They are donated.",
+        "They are thrown away.",
+        "They are sent to the campus police.",
+        "They are put back in the lockers."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about a fall locker renter who renews on January 20?",
+       "options": [
+        "The renter will pay a lower price.",
+        "The renter may not be able to keep the same locker.",
+        "The renter will get a refund for the fall.",
+        "The renter must wait until next fall."
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student accidentally leaves a jacket in a locker and remembers on January 12. What will most likely happen?",
+       "options": [
+        "The student must rent the locker again to get the jacket.",
+        "The jacket will stay locked in the locker until spring.",
+        "The student can pick up the jacket at the front desk.",
+        "The jacket has already been donated."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which student will be able to keep the same locker as last semester?",
+       "options": [
+        "A fall renter who leaves a lock on the locker over the break",
+        "A fall renter who renews on January 18",
+        "A fall renter who renews on January 13",
+        "A new student who rents a locker on January 11"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about January 8 to January 10?",
+       "options": [
+        "The recreation center will be closed to everyone.",
+        "Students can rent lockers at a lower price.",
+        "Spring semester lockers cannot be rented yet.",
+        "Lost items will be donated on those days."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Railroads and the Birth of Standard Time",
+    "text": "For most of the nineteenth century, every town in the United States kept its own time. Clocks were set by the sun, so noon was the moment the sun stood highest in the sky. Because the sun appears to move westward, noon in Boston arrived about twelve minutes earlier than noon in New York. For farmers and shopkeepers, these small differences hardly mattered, since few people traveled far in a single day.\n\nThe railroads changed that. A train crossing the country passed through dozens of local times, and each railroad company published its schedules in its own time, often based on the clock in its headquarters city. Some large stations displayed several clocks at once, one for each railroad. Passengers found the situation confusing, and the discrepancy between schedules made it harder to prevent collisions on shared tracks.\n\nOn November 18, 1883, the major railroads of the United States adopted a system of four standard time zones, each one hour apart. Within a zone, every clock showed the same time, regardless of the sun's exact position. Some critics complained that the zone boundaries were arbitrary and that \"railroad time\" ignored nature. Nevertheless, most cities soon followed the railroads, and Congress officially made standard time law in 1918."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How railroads led to the creation of standard time zones",
+        "Why Boston and New York became large cities",
+        "Why farmers did not like the railroads",
+        "How clocks were first invented"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 1, how did towns set their clocks before standard time?",
+       "options": [
+        "By clocks in New York",
+        "By signals from the railroads",
+        "By a national law",
+        "By the position of the sun"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the passage, how many standard time zones did the railroads adopt in 1883?",
+       "options": [
+        "Twelve",
+        "Four",
+        "Two",
+        "Three"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why did some large stations have several clocks?",
+       "options": [
+        "The stations were very large.",
+        "The clocks often broke.",
+        "Passengers wanted to know the time in other countries.",
+        "Each railroad used its own time."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"displayed\" in the passage is closest in meaning to",
+       "options": [
+        "removed",
+        "repaired",
+        "showed",
+        "sold"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention Boston and New York in paragraph 1?",
+       "options": [
+        "To show which city adopted standard time first",
+        "To compare the sizes of two cities",
+        "To explain where the first railroad was built",
+        "To show that local times differed from place to place"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 1, why did differences in local time not matter much to farmers and shopkeepers?",
+       "options": [
+        "They did not own clocks.",
+        "They worked only at night.",
+        "They used railroad time instead.",
+        "Few people traveled far in a single day."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what was one danger of having many different schedules?",
+       "options": [
+        "Stations ran out of clocks.",
+        "It was harder to prevent train collisions.",
+        "Railroad companies lost their headquarters.",
+        "Trains could not carry enough passengers."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the passage, who first created the standard time zones?",
+       "options": [
+        "Farmers and shopkeepers",
+        "The United States Congress",
+        "Clock makers in Boston",
+        "Railroad companies"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"adopted\" in the passage is closest in meaning to",
+       "options": [
+        "began using",
+        "delayed",
+        "invented",
+        "rejected"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What is the purpose of paragraph 2 in relation to the passage as a whole?",
+       "options": [
+        "It explains why critics opposed standard time.",
+        "It describes the problem that led to the creation of standard time.",
+        "It argues that railroads should have used local time.",
+        "It describes how Congress passed a law about time."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which of the following best expresses the essential information in this sentence from paragraph 3? \"Within a zone, every clock showed the same time, regardless of the sun's exact position.\"",
+       "options": [
+        "Clocks in a zone were set by the exact position of the sun.",
+        "All clocks in a zone showed one time, even though the sun's position varied within it.",
+        "Each clock in a zone showed a slightly different time.",
+        "The sun was in the same position everywhere in a zone."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred from paragraph 3 about the period between 1883 and 1918?",
+       "options": [
+        "Standard time was widely used before it became a law.",
+        "Congress created additional time zones.",
+        "Most cities refused to use standard time.",
+        "The railroads returned to local time."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, why did some critics object to the new system?",
+       "options": [
+        "They felt the zone boundaries were chosen without good reason.",
+        "They thought the change would make trains slower.",
+        "They wanted the government to run the railroads.",
+        "They believed four zones were too few for the railroads."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "The word \"discrepancy\" in the passage is closest in meaning to",
+       "options": [
+        "delay",
+        "connection",
+        "difference",
+        "agreement"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know where the printer is on this floor?",
+       "options": [
+        "I printed it yesterday.",
+        "Yes, it's right next to the elevators.",
+        "The floor was just cleaned.",
+        "I'd like it in color, please."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Would you like to join our study group tonight?",
+       "options": [
+        "It gets dark early tonight.",
+        "The group photo looks great.",
+        "Sure, what time are you meeting?",
+        "I joined the gym last year."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How long does it take to walk to the library?",
+       "options": [
+        "About ten minutes from here.",
+        "The library has a lot of books.",
+        "It was a really long book.",
+        "I walked there yesterday."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I can't find my keys anywhere.",
+       "options": [
+        "Keys are usually made of metal.",
+        "I found it on the map.",
+        "Did you check your jacket pocket?",
+        "Anywhere is fine with me."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is the cafeteria open on Sundays?",
+       "options": [
+        "Yes, I'm open to new ideas.",
+        "The cafeteria was built last year.",
+        "I opened it last Sunday.",
+        "Only for lunch, I think."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Have you finished the reading for Professor Lee's class?",
+       "options": [
+        "I'll read it last week.",
+        "Professor Lee finished his class early.",
+        "The reading room is upstairs.",
+        "Almost. I have about ten pages left."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Could you save me a seat? I'm running a few minutes late.",
+       "options": [
+        "I saved some money last month.",
+        "Sure, I'll put my bag on the chair next to me.",
+        "I ran a few miles this morning.",
+        "The seats are made of plastic."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why didn't you come to the meeting yesterday?",
+       "options": [
+        "I'm meeting him at noon.",
+        "I had a doctor's appointment I couldn't move.",
+        "The meeting room is very big.",
+        "Because I'll come tomorrow."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Which section of the course did you sign up for?",
+       "options": [
+        "The course was very hard.",
+        "I signed my name on the form.",
+        "Yes, I signed up.",
+        "The Tuesday-Thursday morning one."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "The copier on the second floor is jammed again.",
+       "options": [
+        "Let's try the one in the lobby, then.",
+        "The second floor is quiet.",
+        "I like strawberry jam.",
+        "I'll copy your notes again."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I'm swamped this week. Any chance we could push our meeting back?",
+       "options": [
+        "The swamp is near the lake.",
+        "I pushed it back yesterday.",
+        "No problem. How does next Tuesday sound?",
+        "Sure, I'll push the door open for you."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare phone charger on you, would you?",
+       "options": [
+        "No, I wouldn't happen.",
+        "Actually, I do. It's in my backpack.",
+        "The charges are on my bill.",
+        "My phone was spare."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I can't make heads or tails of these lab instructions.",
+       "options": [
+        "I made the instructions last year.",
+        "Heads, I win.",
+        "The lab is open until five.",
+        "Want me to walk you through them?"
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Don't you think the professor went a little overboard with the homework?",
+       "options": [
+        "No, she didn't go on the boat.",
+        "I'll go home after work.",
+        "Yeah, three chapters in one night is a lot.",
+        "The homework is on the board."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'd take the eight a.m. section if I were you. The later ones fill up fast.",
+       "options": [
+        "The section filled my cup.",
+        "Eight is my lucky number.",
+        "Good point. I'll register for it tonight.",
+        "I was you last semester."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Withdrawing from a course",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, how can I help you today?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Hi. I'm thinking about dropping my chemistry class, but I'm not sure if it's too late."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Let me check. The deadline to drop a class without any record was last Friday, so you can't do a regular drop anymore."
+     },
+     {
+      "speaker": "Man",
+      "text": "Oh no. So I'm stuck with it?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Not exactly. You can still withdraw until the end of the tenth week. A withdrawal shows up as a \"W\" on your transcript, but it doesn't affect your grade point average."
+     },
+     {
+      "speaker": "Man",
+      "text": "That's a relief. Will I get any money back?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "I'm afraid not. Refunds stopped after the second week. But there's one more thing you should check. If you withdraw, you'll have only nine credits this semester."
+     },
+     {
+      "speaker": "Man",
+      "text": "Is that a problem?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "It could be. Students need at least twelve credits to be considered full-time, and some scholarships require full-time status. Do you have a scholarship?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, a small one from the engineering department."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Then talk to the financial aid office before you turn in the form. They can tell you whether dropping below twelve credits would affect it."
+     },
+     {
+      "speaker": "Man",
+      "text": "Good idea. I'll go there this afternoon and come back if everything's OK."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the man go to the office?",
+       "options": [
+        "To ask whether he can still drop a class",
+        "To apply for a new job",
+        "To pay for his textbooks",
+        "To sign up for a chemistry class"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What will appear on the man's transcript if he withdraws?",
+       "options": [
+        "A failing grade",
+        "A \"W\"",
+        "Nothing at all",
+        "A note from his professor"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will the man do this afternoon?",
+       "options": [
+        "Take a chemistry test",
+        "Visit the financial aid office",
+        "Meet his engineering professor",
+        "Pay a late fee"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why can't the man do a regular drop?",
+       "options": [
+        "His professor will not allow it.",
+        "The deadline for it has already passed.",
+        "He has not paid his fees.",
+        "The registration system is closed for repairs."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the woman say about refunds?",
+       "options": [
+        "Refunds are given until the tenth week.",
+        "The man will get half of his money back.",
+        "The man will not get any money back.",
+        "The man must ask the financial aid office for a refund."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Why does the woman mention twelve credits?",
+       "options": [
+        "It is the number of credits the man needs to graduate.",
+        "It is the number of credits in the chemistry class.",
+        "It is the most a student can take in one semester.",
+        "It is the minimum for full-time status."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the man's scholarship?",
+       "options": [
+        "It pays for all of his classes.",
+        "It might require him to be a full-time student.",
+        "It will end after this semester.",
+        "It is only for chemistry majors."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the man say, \"That's a relief\"?",
+       "options": [
+        "He is pleased that the drop deadline has not passed.",
+        "He is happy that he will get a full refund.",
+        "He is glad that he does not have to talk to anyone else.",
+        "He is glad that a withdrawal will not lower his grade point average."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What is the woman's attitude toward the man's plan to withdraw?",
+       "options": [
+        "She strongly advises him to stay in the class.",
+        "She thinks he should check its possible effects before deciding.",
+        "She thinks it will cause no problems at all.",
+        "She believes it is already too late to withdraw."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Study abroad information session",
+    "speaker": "Laura Bennett, Office of International Programs",
+    "gender": "woman",
+    "text": "Good afternoon, everyone. I'm Laura Bennett from the Office of International Programs. I'd like to tell you about an information session for students who are interested in studying abroad next fall. The session will be held this Wednesday at four o'clock in the Student Union, Room 210. Advisors will explain which programs fit different majors, how credits transfer back to our university, and how to apply for travel grants. Several students who studied abroad last year will also share their experiences and answer questions. The application deadline for fall programs is February 15, so this session is a great chance to start planning early. You don't need to sign up in advance, but if you can't attend, the slides and a recording will be posted on our website the next day. Thank you."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the announcement?",
+       "options": [
+        "To announce that a trip has been canceled",
+        "To explain how to find a job overseas",
+        "To announce an information session about studying abroad",
+        "To introduce a new foreign language class"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When will the session take place?",
+       "options": [
+        "February 15",
+        "Wednesday at ten o'clock",
+        "Wednesday at four o'clock",
+        "Friday at four o'clock"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Who will share their experiences at the session?",
+       "options": [
+        "Students who studied abroad last year",
+        "Professors from other countries",
+        "Travel agents",
+        "Students from other universities"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "According to the speaker, what will advisors explain at the session?",
+       "options": [
+        "How to get a passport",
+        "How credits from abroad transfer back",
+        "How to find housing in the city",
+        "How to choose a major"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the speaker mention February 15?",
+       "options": [
+        "To announce when grants will be paid",
+        "To tell students when programs begin",
+        "To encourage students to start planning early",
+        "To give the date of the session"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can students do if they cannot attend the session?",
+       "options": [
+        "Attend a second session on Friday",
+        "Ask a friend to sign up for them",
+        "Watch a recording on the website",
+        "Make an appointment with the speaker"
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What does the speaker imply about attending the session?",
+       "options": [
+        "Only students with high grades may attend.",
+        "Students can simply come without registering.",
+        "Students must apply before attending.",
+        "Seats are limited, so students should arrive early."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the speaker mention that past participants will attend?",
+       "options": [
+        "To explain why the session will last a long time",
+        "To show that attendees can hear firsthand accounts",
+        "To suggest that only experienced travelers should apply",
+        "To thank the students who organized the event"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Which student would probably benefit most from the session?",
+       "options": [
+        "A student who has already finished a program abroad",
+        "A student who hopes to study overseas next fall but is unsure how credits transfer",
+        "A student who wants to study abroad three years from now only for fun",
+        "A student who needs help writing a research paper"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where are you going after class?",
+       "answer": "I'm going to the bookstore to buy a notebook",
+       "distractor": "went"
+      },
+      {
+       "context": "Did you finish the homework?",
+       "answer": "Not yet but I will finish it tonight",
+       "distractor": "finished"
+      },
+      {
+       "context": "What did the professor say about the test?",
+       "answer": "She said the test will be on Friday",
+       "distractor": "told"
+      },
+      {
+       "context": "Can I borrow your notes?",
+       "answer": "Sure but please give them back by Monday",
+       "distractor": "gave"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why weren't you at the meeting?",
+       "answer": "I didn't know that it had been moved to Tuesday",
+       "distractor": "move"
+      },
+      {
+       "context": "Have you decided on a topic for your paper?",
+       "answer": "I'm thinking of writing about how cities can reduce traffic",
+       "distractor": "thought"
+      },
+      {
+       "context": "The library's quiet floor was full this morning.",
+       "answer": "You could try the reading room on the third floor",
+       "distractor": "tried"
+      },
+      {
+       "context": "What did your advisor, Ms. Grant, tell you?",
+       "answer": "She suggested that I take statistics before my junior year",
+       "distractor": "suggest"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Do you know why the lecture was canceled?",
+       "answer": "I heard that the professor had to fly to a conference",
+       "distractor": "flew"
+      },
+      {
+       "context": "Are you going to apply for the summer internship?",
+       "answer": "Not unless they extend the deadline to next month",
+       "distractor": "extended"
+      },
+      {
+       "context": "What did you think of the guest speaker?",
+       "answer": "I found her argument more convincing than I had expected",
+       "distractor": "convinced"
+      },
+      {
+       "context": "Why is the café so crowded today?",
+       "answer": "It's the first day they're offering free coffee to students",
+       "distractor": "offered"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Okafor",
+    "course": "Environmental Policy",
+    "question": "Many cities want to reduce the plastic waste that comes from grocery bags. Some cities have banned single-use plastic bags completely, while others charge shoppers a small fee for each bag. Which approach do you think is more effective, and why?",
+    "posts": [
+     {
+      "name": "Priya",
+      "text": "I think a complete ban works better. When bags cost only a few cents, many shoppers just pay the fee and keep using plastic out of habit. A ban forces everyone to change at once, and after a few weeks, bringing a reusable bag becomes normal. It also shows that the city is serious."
+     },
+     {
+      "name": "Marcus",
+      "text": "I'd support a fee instead. A ban can push stores to switch to paper bags, which take more energy to produce and transport. A small charge still discourages waste but gives people a choice when they forget their bags. The money collected could also pay for cleanup programs or free reusable bags."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are starting a volunteer job at a farmers' market. Listen to the market manager and repeat what she says.",
+    "sentences": [
+     "Welcome to the Saturday farmers' market.",
+     "Please wear your name tag at all times.",
+     "Vendors usually start setting up their tables at seven o'clock.",
+     "Your first job is to help visitors find the booths they need.",
+     "If someone asks about prices, please send them directly to the vendor at that booth.",
+     "At the end of the day, we collect unsold food and donate it to a local family shelter."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Goals and new beginnings",
+    "questions": [
+     "Tell me about a goal you set for yourself in the past. What did you do to try to reach it?",
+     "When you start something new, such as a class or a job, how do you usually prepare for it?",
+     "Some people believe that setting goals at the start of a new year is helpful, while others think it rarely works. What is your opinion, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
