@@ -1,0 +1,1037 @@
+{
+ "id": "2027-01-01",
+ "date": "2027-01-01",
+ "version": 1,
+ "createdAt": "2027-01-01T09:55:25Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2027-01-01T09:55:51Z",
+  "mismatches": 4,
+  "fixed": [
+   "R0 5.5: blank 'surplus' also fit 'surface'; unblanked it and blanked 'countless'",
+   "W0 3.5 i0: two word orders; now 'I left it on the kitchen table'",
+   "W0 3.5 i3: distractor 'wanted' also fit; changed to 'want'",
+   "W0 4.5 i3: fronted 'since' clause possible; now 'Let's walk so we can enjoy the nice weather'",
+   "Round 2 re-check clean; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "direction",
+    "pos": "n.",
+    "ko": "방향",
+    "ex": "The bees flew in the direction of the flowers."
+   },
+   {
+    "w": "distance",
+    "pos": "n.",
+    "ko": "거리",
+    "ex": "The wind can carry sand a long distance."
+   },
+   {
+    "w": "guide",
+    "pos": "n.",
+    "ko": "안내원, 가이드",
+    "ex": "Our tour guide showed us the science building first."
+   },
+   {
+    "w": "shuttle",
+    "pos": "n.",
+    "ko": "셔틀버스, 순환 버스",
+    "ex": "The campus shuttle stops in front of the library."
+   },
+   {
+    "w": "practice",
+    "pos": "v.",
+    "ko": "연습하다",
+    "ex": "She goes to the music building to practice singing."
+   },
+   {
+    "w": "volunteer",
+    "pos": "n.",
+    "ko": "자원봉사자",
+    "ex": "Each volunteer at the library helps children choose books."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "migrate",
+    "pos": "v.",
+    "ko": "이동하다, 이주하다",
+    "ex": "Some sand dunes migrate several meters every year."
+   },
+   {
+    "w": "forage",
+    "pos": "v.",
+    "ko": "(먹이를) 찾아다니다",
+    "ex": "Worker bees forage for nectar on warm, sunny days."
+   },
+   {
+    "w": "navigate",
+    "pos": "v.",
+    "ko": "길을 찾다, 항해하다",
+    "ex": "Honeybees use the sun to navigate between flowers and the hive."
+   },
+   {
+    "w": "applicant",
+    "pos": "n.",
+    "ko": "지원자",
+    "ex": "Each applicant must submit a short statement by the deadline."
+   },
+   {
+    "w": "flexible",
+    "pos": "adj.",
+    "ko": "유연한, 융통성 있는",
+    "ex": "A flexible schedule lets employees balance work and family."
+   },
+   {
+    "w": "prospective",
+    "pos": "adj.",
+    "ko": "장래의, 예비의",
+    "ex": "Student guides lead tours for prospective students and their families."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "encode",
+    "pos": "v.",
+    "ko": "부호화하다, (정보를) 담다",
+    "ex": "The waggle dance encodes both the direction and the distance of food."
+   },
+   {
+    "w": "accumulate",
+    "pos": "v.",
+    "ko": "축적되다, 쌓이다",
+    "ex": "Sand accumulates near the crest of the dune until it slides down."
+   },
+   {
+    "w": "orientation",
+    "pos": "n.",
+    "ko": "방향, 방위",
+    "ex": "The orientation of the waggle run tells other bees which way to fly."
+   },
+   {
+    "w": "meticulous",
+    "pos": "adj.",
+    "ko": "꼼꼼한, 세심한",
+    "ex": "The researchers kept meticulous records of every bee's flight."
+   },
+   {
+    "w": "commensurate",
+    "pos": "adj.",
+    "ko": "상응하는, 걸맞은",
+    "ex": "Pay should be commensurate with the hours employees actually work."
+   },
+   {
+    "w": "ambivalent",
+    "pos": "adj.",
+    "ko": "상반된 감정을 가진, 양가적인",
+    "ex": "Many managers remain ambivalent about the four-day workweek."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How sand dunes move"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Sand dunes are large hills of sand that slowly move across deserts and beaches. The {wi|nd} picks up small {gra|ins} of sand and {car|ries} them a short {dist|ance}. The grains land on the side of the dune that {fa|ces} the wind. Then they {ro|ll} over the top and {fa|ll} down the other side. Over many {ye|ars}, this process moves the {wh|ole} dune forward. Some dunes move more than ten {met|ers} in one year."
+    },
+    "4.5": {
+     "paragraph": "Sand dunes are not fixed features of a landscape; they gradually migrate in the direction of the prevailing wind. On the gentle windward {sl|ope}, wind lifts sand {gra|ins} and moves them in short {ju|mps}, a process called saltation. When the grains {re|ach} the crest, they {col|lect} there until the pile becomes too {st|eep}. Then the sand {sli|des} down the {oppo|site} side, known as the slip face. Because this cycle {rep|eats} constantly, the {ent|ire} dune advances, sometimes burying roads and buildings."
+    },
+    "5.5": {
+     "paragraph": "Although sand dunes appear to be permanent fixtures of arid landscapes, many of them are in perpetual motion. Wind propels individual grains up the gently inclined windward face through saltation, a series of short, {boun|cing} {trajec|tories}. Sand {accum|ulates} near the crest until the {lee|ward} slope exceeds its angle of {rep|ose}, at which point the excess sand {casc|ades} down the slip face. The {cumul|ative} effect of {coun|tless} such {avala|nches} is that the dune {migr|ates} downwind, occasionally encroaching on farmland and settlements."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Job posting",
+    "text": "STUDENT TOUR GUIDES WANTED\nOffice of Admissions\n\nDo you love our campus? Share it with future students! We are hiring 12 student tour guides for the spring semester.\n\nDuties: Lead groups of 10-20 prospective students and their families on 60-minute walking tours. Answer questions about classes, housing, and student life.\n\nRequirements:\n- Completed at least one full semester on campus\n- Able to walk for an hour in all kinds of weather\n- Available at least two weekday afternoons or one Saturday morning each week\n\nPay: $15 per hour. Training is paid and takes place January 20-22.\n\nTo apply, email a short statement (250 words or fewer) explaining why you want to be a guide to the Office of Admissions by January 14. Selected applicants will be invited to give a five-minute practice tour."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the posting?",
+       "options": [
+        "To hire students to lead campus tours",
+        "To explain how to apply to the university",
+        "To announce a new type of student housing",
+        "To invite families to visit the campus"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How long does each tour last?",
+       "options": [
+        "Twenty minutes",
+        "Five minutes",
+        "Two hours",
+        "One hour"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What must students send to apply?",
+       "options": [
+        "A letter from a professor",
+        "A video of a practice tour",
+        "A list of the classes they have taken",
+        "A short statement about why they want the job"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What is stated about the training?",
+       "options": [
+        "It takes place only on Saturday mornings.",
+        "It is unpaid but optional.",
+        "It is paid and lasts three days.",
+        "It must be completed before students apply."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which student would NOT be able to get this job?",
+       "options": [
+        "A student who is free only on Saturday mornings",
+        "A student who is free on Tuesday and Thursday afternoons",
+        "A student who started classes for the first time this month",
+        "A student who has finished three semesters on campus"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the practice tour?",
+       "options": [
+        "It lasts as long as a regular tour.",
+        "It is given to families of prospective students.",
+        "Not every applicant will be asked to give one.",
+        "Every applicant must give one by January 14."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the posting mention \"all kinds of weather\"?",
+       "options": [
+        "To suggest that guides should check the forecast before applying",
+        "To explain why training takes place in January",
+        "To warn that tours are often canceled in winter",
+        "To indicate that tours take place outdoors even in bad conditions"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "A student who has been on campus for two years is free only on Wednesday mornings. What is most likely true?",
+       "options": [
+        "The student meets every requirement for the job.",
+        "The student does not meet the availability requirement.",
+        "The student can work only during the training days.",
+        "The student must send a longer statement."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What can be inferred about how guides will be chosen?",
+       "options": [
+        "Every student who applies will be hired.",
+        "Guides will be chosen based only on their grades.",
+        "The final decision will be made on January 14.",
+        "The selection process has more than one stage."
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "The Waggle Dance of the Honeybee",
+    "text": "When a honeybee worker discovers a rich patch of flowers, she returns to the hive and performs a remarkable series of movements known as the waggle dance. The dance, first decoded by the Austrian scientist Karl von Frisch, allows the forager to tell her nestmates where the food is located.\n\nThe dance consists of a straight run, during which the bee vigorously shakes her abdomen, followed by a loop back to the starting point. The direction of the straight run communicates the direction of the food. Because the dance is performed on a vertical comb inside the dark hive, the bee uses gravity as a reference: a run straight up the comb means \"fly toward the sun,\" while a run angled 40 degrees to the right of vertical means \"fly 40 degrees to the right of the sun.\" The duration of the waggle run indicates distance; the longer the run, the farther away the flowers are.\n\nFor many years, some researchers doubted that bees actually used this information, suggesting that recruits simply followed the scent of flowers on the dancer's body. Later experiments, including studies that tracked recruits with radar, showed that bees do fly in the direction encoded in the dance, although they often rely on odor to find the exact spot once they arrive."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "Why honeybees prefer some flowers over others",
+        "How scientists use radar to count bees",
+        "How honeybees use a dance to tell other bees where food is",
+        "How honeybees build combs inside the hive"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what does the direction of the straight run show?",
+       "options": [
+        "The number of flowers",
+        "The time of day",
+        "The direction of the food",
+        "The size of the hive"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 2, what tells other bees how far away the flowers are?",
+       "options": [
+        "How strongly the flowers smell",
+        "How many loops the bee makes",
+        "How long the waggle run lasts",
+        "How high the bee climbs on the comb"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"remarkable\" in the passage is closest in meaning to",
+       "options": [
+        "amazing",
+        "quiet",
+        "quick",
+        "ordinary"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, what did some researchers once believe?",
+       "options": [
+        "Bees found food by following the smell on the dancer's body.",
+        "Bees used radar to find flowers.",
+        "Bees danced only when the weather was warm.",
+        "Bees could not see the sun from inside the hive."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention Karl von Frisch?",
+       "options": [
+        "To describe a scientist who studied flowers",
+        "To argue that the dance has no real purpose",
+        "To show that the dance was discovered recently",
+        "To identify the scientist who first explained the meaning of the dance"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"vigorously\" in the passage is closest in meaning to",
+       "options": [
+        "slowly",
+        "energetically",
+        "rarely",
+        "carefully"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 2, why does the dancing bee use gravity as a reference?",
+       "options": [
+        "Because the sun is not visible on cloudy days",
+        "Because the other bees cannot feel her movements",
+        "Because gravity helps the bee fly faster",
+        "Because the dance takes place on a vertical surface in the dark"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "A bee performs a waggle run pointing straight down the comb. What does this most likely tell other bees?",
+       "options": [
+        "The food is very close to the hive.",
+        "Fly directly away from the sun.",
+        "There is no food nearby.",
+        "Fly directly toward the sun."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 3, what did the radar experiments show?",
+       "options": [
+        "Bees cannot find food without radar.",
+        "Recruits ignore the dance and follow scent only.",
+        "Recruits fly in the direction indicated by the dance.",
+        "Dancers travel farther than recruits."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author include the example of a run angled 40 degrees to the right of vertical?",
+       "options": [
+        "To show that bees can only fly at certain angles",
+        "To suggest that the dance is too complicated for most bees",
+        "To explain why some dances are longer than others",
+        "To illustrate how an angle on the comb corresponds to a flight direction relative to the sun"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "The word \"encoded\" in the passage is closest in meaning to",
+       "options": [
+        "concealed",
+        "reversed",
+        "conveyed",
+        "exaggerated"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which of the following best expresses the essential information in the last sentence of the passage?",
+       "options": [
+        "Thanks to radar, bees can now find the exact location of food without using odor.",
+        "Experiments showed that recruits stop paying attention to the dance once they smell flowers.",
+        "Experiments showed that recruits follow the dance's direction but often use scent to locate the food precisely.",
+        "Radar studies proved that odor is more important than the dance for finding food."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about the view that recruits simply followed the scent of flowers?",
+       "options": [
+        "It was partly correct, since odor still plays a role near the food.",
+        "It was first proposed by Karl von Frisch.",
+        "It explains how bees judge the distance to food.",
+        "It was fully confirmed by the radar studies."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Two bees return from different flower patches, and one performs a much longer waggle run than the other. What can be inferred?",
+       "options": [
+        "Her food source has more nectar.",
+        "Her food source is closer to the sun's direction.",
+        "Her food source is farther from the hive.",
+        "Her food source has a stronger scent."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Excuse me, is this seat taken?",
+       "options": [
+        "No, go ahead and sit down.",
+        "I'll take it to go, please.",
+        "The seats are blue.",
+        "I took it last week."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "What time does the bookstore close today?",
+       "options": [
+        "I bought two books today.",
+        "It's very close to the library.",
+        "I closed the door.",
+        "At six, I think."
+       ],
+       "answer": 3
+      },
+      {
+       "prompt": "Did you like the movie last night?",
+       "options": [
+        "Yes, it was really funny.",
+        "The movie theater is downtown.",
+        "I'll like it tomorrow.",
+        "Last night was cold."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Can you help me carry these boxes?",
+       "options": [
+        "I carried a box yesterday.",
+        "I can help myself, thanks.",
+        "Sure, where do they go?",
+        "The boxes are made of cardboard."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "How was your first day at the new job?",
+       "options": [
+        "I'll start a new job next year.",
+        "It's the first day of the month.",
+        "I got a new jacket.",
+        "Busy, but everyone was friendly."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "Would you mind if I borrowed your calculator for a minute?",
+       "options": [
+        "Yes, I'd love to borrow it.",
+        "It calculates very quickly.",
+        "Not at all. Here you go.",
+        "I minded it yesterday."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I heard the chemistry exam got moved to Thursday.",
+       "options": [
+        "Really? Then I'll have an extra day to study.",
+        "I'll move to a new apartment on Thursday.",
+        "Chemistry is in the science building.",
+        "I heard a strange noise last night."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Are you going to the career fair this afternoon?",
+       "options": [
+        "I went to a career talk last year, too.",
+        "I'd like to, but I have a lab until four.",
+        "The weather is fair this afternoon.",
+        "Afternoons are my favorite time of day."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Why don't we meet at the café instead of the library?",
+       "options": [
+        "Good idea. We can get coffee while we work.",
+        "Because the library closed early.",
+        "I met him at the café.",
+        "The café doesn't have any books."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Do you know if Professor Chen has office hours today?",
+       "options": [
+        "I had office hours yesterday.",
+        "The office is on the second floor of the library.",
+        "I think she's in from two to four.",
+        "Today is my busiest day."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a second pair of eyes on this essay.",
+       "options": [
+        "Second place isn't bad at all.",
+        "You should get your eyes checked.",
+        "Sure, send it over and I'll read it tonight.",
+        "I have two pairs of glasses."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare phone charger, would you?",
+       "options": [
+        "It happened last week.",
+        "I'll spare you the details.",
+        "Actually, I do. What kind of phone do you have?",
+        "I'm not charging anyone for it."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm swamped this week. Can we push our meeting back?",
+       "options": [
+        "We met back in September.",
+        "No problem. How about next Monday?",
+        "I'll push the door open for you.",
+        "The swamp is full of birds."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Don't tell me the printer's jammed again.",
+       "options": [
+        "I'll tell you about the jam.",
+        "I'm afraid so. I'll call the tech office.",
+        "I love strawberry jam.",
+        "I printed it again yesterday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "I wouldn't say no to a coffee break right now.",
+       "options": [
+        "I broke the coffee pot last week.",
+        "Me neither. Let's go to the café downstairs.",
+        "The coffee was on sale yesterday.",
+        "Why did you say no?"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Reserving a practice room",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I'm hoping to reserve a practice room. I just joined the university choir, and I need somewhere to practice my part."
+     },
+     {
+      "speaker": "Man",
+      "text": "Sure. Are you a music major? Music majors can book rooms online, but other students have to sign up here at the front desk."
+     },
+     {
+      "speaker": "Woman",
+      "text": "No, I'm a biology major. So do I need to come in person every time?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Only once a week. On Mondays, you can reserve up to three hours for the whole week."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Three hours should be enough. Are there rooms with a piano?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Most of them have one. The small rooms on the second floor have upright pianos, and those are usually open in the evenings."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Evenings are perfect. My lab classes end around five."
+     },
+     {
+      "speaker": "Man",
+      "text": "Great. I just need to see your student ID. And remember, if you're more than fifteen minutes late, the room goes to the next person on the waiting list."
+     },
+     {
+      "speaker": "Woman",
+      "text": "That's fair. What if I need to cancel?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Just call the desk or stop by before your time starts. If you miss three reservations without canceling, you lose your booking privileges for the rest of the semester."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Got it. Could I book Tuesday and Thursday from six to seven thirty, then?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Let me check... yes, Room 214 is free both nights. You're all set."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the front desk?",
+       "options": [
+        "To reserve a room where she can practice singing",
+        "To ask about biology classes",
+        "To sign up for the university choir",
+        "To rent a piano for her apartment"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the woman have to sign up in person?",
+       "options": [
+        "She wants a room with a piano.",
+        "She does not have a student ID.",
+        "She is not a music major.",
+        "The online system is not working."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "When will the woman practice?",
+       "options": [
+        "Every day after five o'clock",
+        "On Tuesday and Thursday evenings",
+        "On Tuesday and Thursday mornings",
+        "On Monday and Wednesday evenings"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "What does the man say about the small rooms on the second floor?",
+       "options": [
+        "They are usually full in the evenings.",
+        "They are too small for a piano.",
+        "They can be booked only by music majors.",
+        "They have pianos and are usually free in the evenings."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the man, what happens if a student is more than fifteen minutes late?",
+       "options": [
+        "The room is given to someone on the waiting list.",
+        "The student must pay a small fee.",
+        "The student loses booking privileges for the semester.",
+        "The reservation is moved to the next day."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the woman prefer evening times?",
+       "options": [
+        "The rooms are cheaper in the evenings.",
+        "The choir meets in the mornings.",
+        "The man recommends evenings for beginners.",
+        "Her lab classes end around five."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "What can be inferred about the woman's reservations?",
+       "options": [
+        "They are shorter than she needs for her choir part.",
+        "They use all of the practice time she is allowed for the week.",
+        "They can be changed online at any time.",
+        "They will have to be approved by a music professor."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Why does the man mention missing three reservations?",
+       "options": [
+        "To suggest that the woman book fewer hours",
+        "To show that the rooms are rarely used",
+        "To explain the penalty for not canceling reservations",
+        "To warn her that the rooms might be closed"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Suppose the woman learns on Thursday afternoon that she cannot come that evening. What should she do?",
+       "options": [
+        "Send the man an email after her reservation time",
+        "Do nothing, since the room will be given away automatically",
+        "Contact the front desk before six o'clock",
+        "Ask a music major to use the room for her"
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "announcement",
+   "shared": {
+    "title": "Winter changes to the campus shuttle",
+    "speaker": "David Park, Campus Transportation",
+    "gender": "man",
+    "text": "Good morning, everyone. This is David Park from Campus Transportation with an update on the shuttle service for the winter term. Starting next Monday, daytime shuttles will run every fifteen minutes instead of every ten, because fewer students take classes during the winter term. However, evening service will be extended. The last shuttle will now leave the main library at midnight instead of eleven. We're also adding a new stop outside the recreation center, which many students asked for in our fall survey. If snow makes the roads unsafe, service may be delayed or suspended. You can check the current status on the transportation website, or sign up for text alerts at the information desk in the Student Union. Thank you, and stay warm."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the announcement?",
+       "options": [
+        "To explain how to drive safely in snow",
+        "To describe changes to the campus shuttle service",
+        "To announce that the shuttle service will end",
+        "To ask students to fill out a survey"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What time will the last shuttle leave the main library?",
+       "options": [
+        "At one o'clock",
+        "At ten o'clock",
+        "At eleven o'clock",
+        "At midnight"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why is a new stop being added?",
+       "options": [
+        "The recreation center is new.",
+        "The old stop was damaged by snow.",
+        "Many students asked for it in a survey.",
+        "The library is moving."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "How will daytime service change?",
+       "options": [
+        "Shuttles will stop running during the day.",
+        "Shuttles will come less often.",
+        "Shuttles will use a different route to the library.",
+        "Shuttles will come more often."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the speaker, what may happen when it snows?",
+       "options": [
+        "The new stop will be closed.",
+        "Service may be delayed or stopped.",
+        "Students will receive free rides.",
+        "Shuttles will run every ten minutes."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does the speaker say students can do to get updates?",
+       "options": [
+        "Wait at the library for an announcement",
+        "Sign up for text alerts at the Student Union",
+        "Ask their professors in class",
+        "Call the recreation center"
+       ],
+       "answer": 1
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the speaker mention that fewer students take classes during the winter term?",
+       "options": [
+        "To explain why daytime shuttles will run less frequently",
+        "To encourage students to sign up for winter classes",
+        "To explain why a new stop is being added",
+        "To explain why service may be suspended"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the new recreation center stop?",
+       "options": [
+        "It will replace the stop at the main library.",
+        "It will be used only in the evenings.",
+        "The transportation office acted on student feedback.",
+        "It was planned before the fall survey."
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which student would benefit most from the extended evening service?",
+       "options": [
+        "A student who takes no classes in the winter term",
+        "A student who studies at the library until late at night",
+        "A student who has an early morning class",
+        "A student who drives to campus every day"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you put my history book?",
+       "answer": "I left it on the kitchen table",
+       "distractor": "leave"
+      },
+      {
+       "context": "Are you coming to the party on Saturday?",
+       "answer": "I'm afraid I have to work that evening",
+       "distractor": "worked"
+      },
+      {
+       "context": "How did you get to campus this morning?",
+       "answer": "My roommate gave me a ride in her car",
+       "distractor": "give"
+      },
+      {
+       "context": "When is the essay due?",
+       "answer": "The professor wants it by the end of next week",
+       "distractor": "want"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Why is the lab closed today?",
+       "answer": "They are replacing some of the old equipment",
+       "distractor": "replaced"
+      },
+      {
+       "context": "Did you get the email about the schedule change?",
+       "answer": "I haven't checked my inbox since this morning",
+       "distractor": "check"
+      },
+      {
+       "context": "What did Mr. Alvarez say about your project?",
+       "answer": "He told me that my conclusion needed more evidence",
+       "distractor": "said"
+      },
+      {
+       "context": "Should we take the bus or walk to the museum?",
+       "answer": "Let's walk so we can enjoy the nice weather",
+       "distractor": "walked"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "Why did you drop the statistics course?",
+       "answer": "I realized it would have conflicted with my work schedule",
+       "distractor": "conflict"
+      },
+      {
+       "context": "Has the committee made a decision yet?",
+       "answer": "Not until they have reviewed all of the applications",
+       "distractor": "review"
+      },
+      {
+       "context": "How was the guest lecture yesterday?",
+       "answer": "It was so interesting that I lost track of time",
+       "distractor": "lose"
+      },
+      {
+       "context": "Why weren't you at the study session?",
+       "answer": "I had no idea it was starting an hour earlier",
+       "distractor": "start"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "discussion",
+   "shared": {
+    "professor": "Dr. Nakamura",
+    "course": "Sociology",
+    "question": "Some companies have started offering a four-day workweek, in which employees work longer days but get three days off. Others prefer to keep the traditional five-day schedule. Do you think a four-day workweek is a good idea for most workplaces? Why or why not?",
+    "posts": [
+     {
+      "name": "Elena",
+      "text": "I think a four-day week would benefit most workers. With a three-day weekend, people have more time to rest, see their families, and run errands, so they come back to work refreshed. Companies that have tried it often report that employees are happier and less likely to quit, which saves money on hiring and training."
+     },
+     {
+      "name": "Jamal",
+      "text": "I'm not convinced it works everywhere. Ten-hour days can be exhausting, especially in jobs like nursing or construction, where tired workers make more mistakes. Also, many businesses, such as stores and clinics, need to stay open five or more days a week, so they would have to hire extra staff to cover the missing day."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are volunteering at a public library's reading program for children. Listen to the librarian and repeat what she says.",
+    "sentences": [
+     "Thank you for helping us today.",
+     "Story time begins at ten every Saturday.",
+     "Please help the children find a comfortable place to sit.",
+     "After the story, each child may choose one book to borrow.",
+     "If a parent asks about library cards, please send them to the front desk.",
+     "Before you leave, please stack the chairs by the wall and return any books left on the tables."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Friends and social life",
+    "questions": [
+     "Tell me about a close friend of yours. How did the two of you first meet?",
+     "How do you usually spend time with your friends on the weekend?",
+     "Some people think it is better to have a few close friends, while others prefer to have many friends. Which do you prefer, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
