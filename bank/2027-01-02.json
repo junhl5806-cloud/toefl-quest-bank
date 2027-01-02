@@ -1,0 +1,1060 @@
+{
+ "id": "2027-01-02",
+ "date": "2027-01-02",
+ "version": 1,
+ "createdAt": "2027-01-02T09:55:43Z",
+ "levels": [
+  "3.5",
+  "4.5",
+  "5.5"
+ ],
+ "verified": {
+  "method": "blind-solve by separate agent",
+  "at": "2027-01-02T09:56:09Z",
+  "mismatches": 4,
+  "fixed": [
+   "R0 3.5: blank 'pulls' also fit 'pumps'; unblanked it and blanked 'openings'",
+   "W0 3.5 i1: 'The'/'our' could swap; now 'Our group usually meets right after chemistry lab'",
+   "W0 5.5 i1: vague target; now 'My advisor convinced me that economics offered better job opportunities'",
+   "W0 5.5 i3: distractor 'postpone' also fit; changed to 'postponing'",
+   "No answer-key mismatches; round 2 re-check clean; options shuffled"
+  ]
+ },
+ "words": {
+  "3.5": [
+   {
+    "w": "silk",
+    "pos": "n.",
+    "ko": "비단, (거미 등의) 실",
+    "ex": "Spiders use silk to build their webs."
+   },
+   {
+    "w": "thread",
+    "pos": "n.",
+    "ko": "실, 가닥",
+    "ex": "A single thread of spider silk is thinner than a human hair."
+   },
+   {
+    "w": "replace",
+    "pos": "v.",
+    "ko": "교체하다, 대신하다",
+    "ex": "You can replace a lost ID card at the campus office."
+   },
+   {
+    "w": "trail",
+    "pos": "n.",
+    "ko": "오솔길, 산길",
+    "ex": "The hiking club followed a snowy trail up the hill."
+   },
+   {
+    "w": "instrument",
+    "pos": "n.",
+    "ko": "악기; 기구",
+    "ex": "The piano was the most common instrument in small theaters."
+   },
+   {
+    "w": "sticky",
+    "pos": "adj.",
+    "ko": "끈적끈적한",
+    "ex": "Insects get caught on the sticky parts of a web."
+   }
+  ],
+  "4.5": [
+   {
+    "w": "accompany",
+    "pos": "v.",
+    "ko": "반주하다; 동반하다",
+    "ex": "Live musicians accompanied silent films in most theaters."
+   },
+   {
+    "w": "dehydrate",
+    "pos": "v.",
+    "ko": "탈수시키다, 건조시키다",
+    "ex": "Tardigrades can survive even when they are completely dehydrated."
+   },
+   {
+    "w": "protein",
+    "pos": "n.",
+    "ko": "단백질",
+    "ex": "Spider silk is made of long chains of protein."
+   },
+   {
+    "w": "elastic",
+    "pos": "adj.",
+    "ko": "탄력 있는, 신축성 있는",
+    "ex": "Elastic silk stretches when an insect hits the web."
+   },
+   {
+    "w": "reservation",
+    "pos": "n.",
+    "ko": "예약",
+    "ex": "The library could not find the group's room reservation."
+   },
+   {
+    "w": "improvise",
+    "pos": "v.",
+    "ko": "즉흥으로 하다",
+    "ex": "Early pianists often improvised music while watching the film."
+   }
+  ],
+  "5.5": [
+   {
+    "w": "dormant",
+    "pos": "adj.",
+    "ko": "휴면 상태의, 잠자는",
+    "ex": "A dried tardigrade remains dormant until water returns."
+   },
+   {
+    "w": "tensile",
+    "pos": "adj.",
+    "ko": "인장의, 잡아당기는 힘에 관한",
+    "ex": "Spider silk has remarkable tensile strength for its weight."
+   },
+   {
+    "w": "displace",
+    "pos": "v.",
+    "ko": "대체하다, 밀어내다",
+    "ex": "Recorded soundtracks quickly displaced live theater musicians."
+   },
+   {
+    "w": "extremophile",
+    "pos": "n.",
+    "ko": "극한 환경 생물",
+    "ex": "Some microbes are extremophiles that thrive in boiling hot springs."
+   },
+   {
+    "w": "repertoire",
+    "pos": "n.",
+    "ko": "레퍼토리, 연주 목록",
+    "ex": "A theater pianist needed a large repertoire of familiar melodies."
+   },
+   {
+    "w": "negligible",
+    "pos": "adj.",
+    "ko": "무시해도 될 정도의, 미미한",
+    "ex": "In the tun state, the animal's metabolism becomes almost negligible."
+   }
+  ]
+ },
+ "tasks": [
+  {
+   "key": "R0",
+   "step": "R",
+   "kind": "ctw",
+   "shared": {
+    "topic": "How spiders make silk"
+   },
+   "byLevel": {
+    "3.5": {
+     "paragraph": "Spiders make silk inside their bodies. The silk starts as a {liq|uid} that is {sto|red} in special glands. When a spider pulls this liquid out through {ti|ny} {open|ings}, it {qui|ckly} turns into a {so|lid} thread. Spiders use silk in many ways. They {bu|ild} webs to {ca|tch} insects, wrap up their food, and {pro|tect} their eggs. Some young spiders even ride on long threads that are carried by the wind. Although spider silk is very light, it is also surprisingly {str|ong}."
+    },
+    "4.5": {
+     "paragraph": "Spiders produce silk in glands located in their abdomens. Inside the gland, silk exists as a {th|ick} liquid made of {prot|eins}. As the spider draws this liquid through {nar|row} ducts, the proteins line up and link {toge|ther}, forming a {so|lid} fiber. Many spiders can make {sev|eral} types of silk, each suited to a {parti|cular} purpose. For example, the threads of a web may be dry in some places but {sti|cky} and {ela|stic} in others. This variety allows spiders to {cap|ture} prey efficiently."
+    },
+    "5.5": {
+     "paragraph": "Spider silk has long intrigued materials scientists because of its remarkable combination of properties. Within specialized glands, silk proteins are stored as a {concen|trated} solution. When this solution is {for|ced} through a tapering duct, changes in acidity and {mecha|nical} stress cause the {mole|cules} to align and crystallize into a fiber. The resulting material rivals {st|eel} in tensile {stre|ngth} relative to its weight, yet it can {str|etch} considerably before {brea|king}. Researchers have attempted to {repl|icate} this process synthetically, but reproducing silk's structure on an {indus|trial} scale remains elusive."
+    }
+   }
+  },
+  {
+   "key": "R1",
+   "step": "R",
+   "kind": "daily",
+   "shared": {
+    "genre": "Club newsletter",
+    "text": "Campus Hiking Club: January Newsletter\n\nWelcome back! Our first trip of the semester is a snowshoe hike on Saturday, January 16. The bus leaves from the Student Center at 8:00 a.m. and returns around 4:00 p.m.\n\nThe trip costs $15 for members and $25 for non-members. The price includes transportation and snowshoe rental. Bring your own lunch, water, and warm layers. Space is limited to 30 people, so sign up at the club table by Wednesday, January 13.\n\nNew this semester: members who attend three trips will receive a free club water bottle.\n\nOur next meeting is Tuesday at 7:00 p.m. in Room 204 of the Recreation Center. We will vote on the spring trip schedule, so please come and share your ideas!\n\nMaya, Club President"
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the main purpose of the newsletter?",
+       "options": [
+        "To ask members to choose a new club president",
+        "To give information about an upcoming trip and a meeting",
+        "To advertise club water bottles for sale",
+        "To announce that a trip has been canceled"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What time does the bus return from the hike?",
+       "options": [
+        "Around 4:00 p.m.",
+        "Around 1:00 p.m.",
+        "Around 7:00 p.m.",
+        "Around 8:00 a.m."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What is included in the price of the trip?",
+       "options": [
+        "Transportation and snowshoe rental",
+        "Warm clothing and a water bottle",
+        "A club membership",
+        "Lunch and water"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "By when must students sign up for the snowshoe hike?",
+       "options": [
+        "Tuesday at 7:00 p.m.",
+        "Saturday, January 16",
+        "The morning of the trip",
+        "Wednesday, January 13"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "What can be inferred about students who are not club members?",
+       "options": [
+        "They must attend the meeting before the trip.",
+        "They can join the trip but must pay more.",
+        "They do not have to rent snowshoes.",
+        "They are not allowed to go on the trip."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What will happen at the next club meeting?",
+       "options": [
+        "The club will collect trip payments.",
+        "Maya will hand out free water bottles.",
+        "Members will pick up their snowshoes.",
+        "Members will vote on the spring trip schedule."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "A student who is not a club member has $20 to spend on the trip. What is most likely true?",
+       "options": [
+        "The student has enough money if he or she brings lunch.",
+        "The student can use the money to rent snowshoes only.",
+        "The student can pay the rest of the cost after the trip.",
+        "The student does not have enough money for the non-member price."
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Why does the newsletter most likely mention that space is limited to 30 people?",
+       "options": [
+        "To show that the club has few members",
+        "To suggest that the bus may be uncomfortable",
+        "To explain why the trip is expensive",
+        "To encourage students to sign up soon"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "Which person would receive a free water bottle?",
+       "options": [
+        "A member who attends three club meetings",
+        "A non-member who signs up by January 13",
+        "One of the first 30 people to sign up for the hike",
+        "A member who goes on this hike and two later club trips"
+       ],
+       "answer": 3
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "R2",
+   "step": "R",
+   "kind": "academic",
+   "shared": {
+    "title": "Music for Silent Films",
+    "text": "Although the films of the early twentieth century are usually called \"silent,\" audiences rarely watched them in silence. From the earliest public screenings, theaters hired musicians to accompany the images on the screen. In small towns, a single pianist might play throughout the evening, while large city theaters employed full orchestras. Music covered the noise of the projector, but more importantly, it helped viewers understand the mood of each scene.\n\nAt first, musicians often improvised, choosing melodies they already knew well. This approach could produce awkward results, such as a cheerful song during a sad moment. To solve this problem, film studios began sending cue sheets along with their films. A cue sheet listed each scene and suggested pieces of music that would suit it. Publishers also printed collections of short pieces organized by mood, with titles such as \"Hurry\" or \"Sorrow,\" so that players could quickly find appropriate music.\n\nThe arrival of synchronized sound in the late 1920s changed the industry rapidly. Once films carried their own recorded soundtracks, theaters no longer needed live performers, and thousands of musicians lost their jobs within a few years. Nevertheless, many techniques used during the silent era, such as giving each main character a musical theme, continue to shape film music today."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the passage mainly about?",
+       "options": [
+        "How pianists learned to play in orchestras",
+        "How music was used with silent films and how that practice changed",
+        "Why film studios stopped making films in the 1920s",
+        "Why early films were made without any sound"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to paragraph 1, why did theaters hire musicians?",
+       "options": [
+        "To teach audiences popular songs",
+        "To read the words on the screen aloud",
+        "To play while audiences found their seats",
+        "To help viewers understand the mood of scenes"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, what was a cue sheet?",
+       "options": [
+        "A song written for one famous film",
+        "A ticket for a seat near the orchestra",
+        "A list of scenes with suggested music",
+        "A schedule of when films would be shown"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "According to paragraph 3, what happened after films began to carry recorded sound?",
+       "options": [
+        "Theaters hired more pianists.",
+        "Many theater musicians lost their jobs.",
+        "Cue sheets became more detailed.",
+        "Audiences returned to silent films."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"awkward\" in the passage is closest in meaning to",
+       "options": [
+        "exciting",
+        "expensive",
+        "familiar",
+        "unsuitable"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention small towns and large city theaters in paragraph 1?",
+       "options": [
+        "To show where the first films were produced",
+        "To argue that city audiences preferred films more",
+        "To explain why pianists earned more than orchestras",
+        "To show that the amount of live music varied from place to place"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to paragraph 2, why did film studios begin sending cue sheets?",
+       "options": [
+        "To prevent music from failing to match the scenes",
+        "To advertise new songs to audiences",
+        "To reduce the cost of hiring musicians",
+        "To replace live musicians entirely"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the collections of short pieces organized by mood?",
+       "options": [
+        "They made it easier for players to match music to scenes quickly.",
+        "They contained the same music as the cue sheets.",
+        "They were used only after sound films appeared.",
+        "They were written mainly for orchestras in large cities."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to paragraph 3, what is true about techniques from the silent era?",
+       "options": [
+        "They were used only in small towns.",
+        "Some of them still influence film music.",
+        "They depended on recorded soundtracks.",
+        "They were forgotten once sound arrived."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "The word \"employed\" in the passage is closest in meaning to",
+       "options": [
+        "praised",
+        "trained",
+        "avoided",
+        "hired"
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the author mention \"a cheerful song during a sad moment\"?",
+       "options": [
+        "To criticize the cue sheets that studios provided",
+        "To show that audiences enjoyed unexpected music",
+        "To illustrate a problem that could result from improvisation",
+        "To explain why pianists preferred cheerful songs"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "Which sentence best expresses the essential information in this sentence from paragraph 3? \"Once films carried their own recorded soundtracks, theaters no longer needed live performers, and thousands of musicians lost their jobs within a few years.\"",
+       "options": [
+        "Because many musicians lost their jobs, theaters decided to use recorded soundtracks.",
+        "Recorded soundtracks made live theater musicians unnecessary, so many of them soon became unemployed.",
+        "Theaters kept live performers for several years even after soundtracks appeared.",
+        "Musicians recorded soundtracks for films, which created thousands of new jobs."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does paragraph 1 suggest about the term \"silent\" films?",
+       "options": [
+        "It refers to the films' lack of recorded sound, not to the viewing experience.",
+        "It was invented by musicians who played in theaters.",
+        "It was used only for films shown in small towns.",
+        "It describes how quiet audiences were expected to be."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the author mention \"the noise of the projector\"?",
+       "options": [
+        "To argue that orchestras were too loud for small theaters",
+        "To show that projectors were improved in the 1920s",
+        "To give a practical reason for music that was less important than its emotional role",
+        "To explain why early theaters were uncomfortable"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "The word \"Nevertheless\" in the passage is closest in meaning to",
+       "options": [
+        "Consequently",
+        "However",
+        "Similarly",
+        "Specifically"
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L0",
+   "step": "L",
+   "kind": "choose",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "prompt": "Do you know when the library closes tonight?",
+       "options": [
+        "I think it's open until ten.",
+        "Yes, I closed the book.",
+        "I knew it yesterday.",
+        "The library is a big building."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Could you help me carry these boxes to my car?",
+       "options": [
+        "Sure, which one should I take first?",
+        "I carried them last week.",
+        "Boxes are made of paper.",
+        "My car is red."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Did you finish the reading for biology?",
+       "options": [
+        "I will finished it yesterday.",
+        "Almost. I have one chapter left.",
+        "Biology is a science.",
+        "The reading room is upstairs."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "How was your weekend?",
+       "options": [
+        "Weekends are two days long.",
+        "It is every weekend.",
+        "Pretty relaxing. I mostly stayed home.",
+        "I will go weekend."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Is this seat taken?",
+       "options": [
+        "Seats are comfortable.",
+        "Yes, I'm taking the bus.",
+        "I took a seat yesterday.",
+        "No, go ahead and sit down."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "prompt": "I can't believe the printer is out of paper again.",
+       "options": [
+        "I'll grab some from the front office.",
+        "The printer was believing it.",
+        "I printed the paper last night.",
+        "Paper comes from trees."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "Would you mind if I borrowed your notes from Monday?",
+       "options": [
+        "Yes, I borrowed them Monday.",
+        "My notes minded nothing.",
+        "Not at all. I'll send you a copy.",
+        "Monday is my busiest day."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Have you heard whether the meeting was moved?",
+       "options": [
+        "I moved here last year.",
+        "I will hear the meeting.",
+        "Yes, it's on Thursday now.",
+        "The meeting room is very large."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "Why don't we grab lunch after class?",
+       "options": [
+        "Good idea. I'm starving.",
+        "I grabbed it already yesterday.",
+        "Lunch is a meal.",
+        "Because class is after lunch."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "I'm thinking about dropping my chemistry course.",
+       "options": [
+        "I dropped my phone yesterday.",
+        "Chemistry was thinking too.",
+        "Really? Are you having trouble with it?",
+        "The course is in Room 12."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "prompt": "I could really use a hand with this poster before tomorrow.",
+       "options": [
+        "Your hands look fine to me.",
+        "I'm free after four, if that works.",
+        "I used the poster yesterday.",
+        "Tomorrow is Thursday."
+       ],
+       "answer": 1
+      },
+      {
+       "prompt": "Don't tell me the café is closed again.",
+       "options": [
+        "The café closes me.",
+        "I won't tell you anything about me.",
+        "I'm afraid so. It's closed for repairs all week.",
+        "I'd like a coffee tomorrow."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "You wouldn't happen to have a spare charger, would you?",
+       "options": [
+        "Chargers are expensive.",
+        "I'm not happening today.",
+        "Actually, I do. Here you go.",
+        "I charged it last week."
+       ],
+       "answer": 2
+      },
+      {
+       "prompt": "I'm not sure the professor's deadline is set in stone.",
+       "options": [
+        "Maybe we should ask about an extension.",
+        "The deadline was set yesterday.",
+        "Stones are very heavy.",
+        "I'm sure the professor is here."
+       ],
+       "answer": 0
+      },
+      {
+       "prompt": "That presentation went better than I expected.",
+       "options": [
+        "I expected it to go.",
+        "See? You were worried for nothing.",
+        "The presentation is going next week.",
+        "Better than what I'll expect."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L1",
+   "step": "L",
+   "kind": "conversation",
+   "shared": {
+    "title": "Replacing a lost student ID card",
+    "lines": [
+     {
+      "speaker": "Woman",
+      "text": "Hi, I think I lost my student ID card. I had it at the gym yesterday, but I can't find it anywhere."
+     },
+     {
+      "speaker": "Man",
+      "text": "I'm sorry to hear that. Have you checked the gym's lost and found?"
+     },
+     {
+      "speaker": "Woman",
+      "text": "Yes, I went there this morning, but nobody had turned it in."
+     },
+     {
+      "speaker": "Man",
+      "text": "Okay. Then the first thing you should do is report it as lost online. That way the card is turned off, and no one else can use your meal plan or enter your residence hall with it."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Oh, I didn't realize someone could do that. I'll report it right away. How do I get a new card?"
+     },
+     {
+      "speaker": "Man",
+      "text": "You can get one right here. A replacement costs twenty dollars. We can take a new photo, or we can use the one from your old card."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Twenty dollars? That's more than I expected. Is there any way to avoid the fee?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Only if the card was stolen and you have a police report, or if your old card is damaged and you bring it in."
+     },
+     {
+      "speaker": "Woman",
+      "text": "No, I just lost it. Can I put the charge on my student account?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Yes, it'll show up on your next bill. The new card will be ready in about ten minutes."
+     },
+     {
+      "speaker": "Woman",
+      "text": "Great. And what if I find the old one later?"
+     },
+     {
+      "speaker": "Man",
+      "text": "Just bring it back to us. Once you report it lost, it won't work again."
+     }
+    ]
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "Why does the woman go to the office?",
+       "options": [
+        "To report a problem at the gym",
+        "To sign up for a meal plan",
+        "To get a replacement for her lost ID card",
+        "To pay a bill for her residence hall"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "How much does a replacement card cost?",
+       "options": [
+        "Twenty dollars",
+        "Ten dollars",
+        "Thirty dollars",
+        "Fifteen dollars"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "How will the woman pay for the new card?",
+       "options": [
+        "By putting the charge on her student account",
+        "With her meal plan",
+        "She will not have to pay.",
+        "With cash"
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the man tell the woman to report the card as lost online?",
+       "options": [
+        "So that she can avoid the replacement fee",
+        "So that no one else can use her old card",
+        "So that the gym can search for it",
+        "So that the office can mail her a new card"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "Where has the woman already looked for her card?",
+       "options": [
+        "At the police station",
+        "At the dining hall",
+        "In her residence hall",
+        "At the gym's lost and found"
+       ],
+       "answer": 3
+      },
+      {
+       "q": "According to the man, what will be true if the woman finds her old card?",
+       "options": [
+        "She can use it again right away.",
+        "She will need a police report.",
+        "It will no longer work, so she should return it.",
+        "She will get her money back."
+       ],
+       "answer": 2
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the woman ask whether there is a way to avoid the fee?",
+       "options": [
+        "The cost is higher than she expected.",
+        "She does not have a student account.",
+        "She thinks the card was stolen.",
+        "She already paid for a card this year."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the man, which student could get a replacement card without paying?",
+       "options": [
+        "A student who brings in an old card that is damaged",
+        "A student who reports the card lost within a day",
+        "A student who uses the photo from the old card",
+        "A student who lost the card in a university building"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What can be inferred about the woman's old card?",
+       "options": [
+        "It was damaged at the gym.",
+        "It has already been turned off by the gym.",
+        "Someone who found it could use it until she reports it lost.",
+        "It cannot be replaced on the same day."
+       ],
+       "answer": 2
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "L2",
+   "step": "L",
+   "kind": "talk",
+   "shared": {
+    "title": "How Tardigrades Survive Extreme Conditions",
+    "gender": "woman",
+    "text": "Today I want to talk about one of the toughest animals on Earth: the tardigrade. Tardigrades are tiny, eight-legged animals, usually less than a millimeter long. Because of the slow, clumsy way they walk, they're often called \"water bears.\" They live almost everywhere, from ocean sediments to hot springs, but they're especially common in the thin film of water that covers moss.\n\nThat thin film of water is the key to understanding them. Moss dries out often, so tardigrades living there must survive when their water disappears. As a tardigrade dries out, it pulls in its head and legs and curls into a small, dry ball called a tun. In this state, its metabolism slows so much that it's hard to detect at all. Scientists call this condition cryptobiosis, which means \"hidden life.\"\n\nIn the tun state, tardigrades can tolerate conditions that would kill most animals. In laboratory experiments, they've survived extreme cold and very high doses of radiation. In one experiment in 2007, some even survived several days of exposure to the vacuum of space. When water returns, many of them simply rehydrate and start moving again.\n\nNow, it's important not to exaggerate. Tardigrades aren't indestructible. When they're active, they're actually fairly fragile. Their toughness depends on entering the tun state before conditions change. What interests researchers is how they protect their cells while dry. Some species produce special proteins that seem to shield their DNA from damage, and scientists hope this could someday help protect medicines that currently need refrigeration."
+   },
+   "byLevel": {
+    "3.5": {
+     "questions": [
+      {
+       "q": "What is the lecture mainly about?",
+       "options": [
+        "How tardigrades survive very harsh conditions",
+        "How scientists send animals into space",
+        "Why tardigrades walk slowly",
+        "How moss grows in cold places"
+       ],
+       "answer": 0
+      },
+      {
+       "q": "According to the professor, where are tardigrades especially common?",
+       "options": [
+        "Inside the bodies of larger animals",
+        "In the thin film of water on moss",
+        "In deep caves",
+        "In desert sand"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What does a tardigrade do as it dries out?",
+       "options": [
+        "It curls into a small, dry ball.",
+        "It grows a hard shell.",
+        "It lays eggs and then dies.",
+        "It swims to deeper water."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "What happens to many tardigrades when water returns?",
+       "options": [
+        "They become much larger.",
+        "They stay in the tun state forever.",
+        "They lose their legs.",
+        "They start moving again."
+       ],
+       "answer": 3
+      }
+     ]
+    },
+    "4.5": {
+     "questions": [
+      {
+       "q": "Why does the professor mention that moss dries out often?",
+       "options": [
+        "To compare moss with ocean sediments",
+        "To explain why tardigrades need to survive the loss of water",
+        "To explain how tardigrades find food",
+        "To show that moss is a poor place for animals to live"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is true of a tardigrade in the tun state?",
+       "options": [
+        "It needs more water than usual.",
+        "Its metabolism becomes extremely slow.",
+        "It moves faster than usual.",
+        "It can easily be harmed by cold."
+       ],
+       "answer": 1
+      },
+      {
+       "q": "According to the professor, what does the word \"cryptobiosis\" mean?",
+       "options": [
+        "Water animal",
+        "Dry ball",
+        "Hidden life",
+        "Slow walking"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What did the 2007 experiment show, according to the professor?",
+       "options": [
+        "Some tardigrades survived exposure to the vacuum of space.",
+        "Tardigrades can produce medicines.",
+        "Tardigrades grow faster in space.",
+        "Tardigrades can live without ever drying out."
+       ],
+       "answer": 0
+      }
+     ]
+    },
+    "5.5": {
+     "questions": [
+      {
+       "q": "Why does the professor say \"it's important not to exaggerate\"?",
+       "options": [
+        "To suggest that tardigrades are not really animals",
+        "To admit that the 2007 experiment failed",
+        "To correct the idea that tardigrades cannot be harmed",
+        "To warn students that the topic will be difficult"
+       ],
+       "answer": 2
+      },
+      {
+       "q": "What can be inferred about an active tardigrade that is suddenly frozen?",
+       "options": [
+        "It would probably be much less likely to survive than one in the tun state.",
+        "It would survive more easily than one in the tun state.",
+        "It would not be affected, because tardigrades are indestructible.",
+        "It would immediately produce proteins to protect its DNA."
+       ],
+       "answer": 0
+      },
+      {
+       "q": "Why does the professor mention medicines that need refrigeration?",
+       "options": [
+        "To explain how tardigrades are kept in laboratories",
+        "To give a possible practical use of research on tardigrades",
+        "To show that tardigrades are harmful to humans",
+        "To describe an experiment that has already succeeded"
+       ],
+       "answer": 1
+      },
+      {
+       "q": "What is the professor's attitude toward tardigrades?",
+       "options": [
+        "She is mainly interested in their value as pets.",
+        "She finds them fascinating but avoids overstating their abilities.",
+        "She believes their abilities have been underestimated.",
+        "She thinks most research on them is a waste of time."
+       ],
+       "answer": 1
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W0",
+   "step": "W",
+   "kind": "build",
+   "shared": {},
+   "byLevel": {
+    "3.5": {
+     "items": [
+      {
+       "context": "Where did you put the concert tickets?",
+       "answer": "I put them in the top drawer of my desk",
+       "distractor": "puts"
+      },
+      {
+       "context": "When does the study group meet?",
+       "answer": "Our group usually meets right after chemistry lab",
+       "distractor": "meet"
+      },
+      {
+       "context": "Why are you leaving so early?",
+       "answer": "I need to catch the first bus home",
+       "distractor": "catching"
+      },
+      {
+       "context": "Did you like the movie last night?",
+       "answer": "It was much better than I expected it to be",
+       "distractor": "more"
+      }
+     ]
+    },
+    "4.5": {
+     "items": [
+      {
+       "context": "Are you going to the career fair?",
+       "answer": "I haven't decided whether I have time to go",
+       "distractor": "decide"
+      },
+      {
+       "context": "What did the professor say about the project?",
+       "answer": "She wants us to submit a draft by next Friday",
+       "distractor": "submitting"
+      },
+      {
+       "context": "Why is the library so crowded today?",
+       "answer": "Everyone is studying for the exams that start on Monday",
+       "distractor": "studied"
+      },
+      {
+       "context": "Could you tell me where the registrar's office is?",
+       "answer": "It's on the second floor of the administration building",
+       "distractor": "at"
+      }
+     ]
+    },
+    "5.5": {
+     "items": [
+      {
+       "context": "How did your interview go?",
+       "answer": "The interviewer seemed impressed by the research I had done",
+       "distractor": "impressive"
+      },
+      {
+       "context": "Why did you decide to change your major?",
+       "answer": "My advisor convinced me that economics offered better job opportunities",
+       "distractor": "convince"
+      },
+      {
+       "context": "Is the new lab equipment working yet?",
+       "answer": "The technician still hasn't finished installing the new software",
+       "distractor": "install"
+      },
+      {
+       "context": "Should we reschedule the meeting?",
+       "answer": "It would be better if we postponed it until next week",
+       "distractor": "postponing"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "W1",
+   "step": "W",
+   "kind": "email",
+   "shared": {
+    "scenario": "You reserved a group study room at the campus library for Thursday evening using the library's online booking system. When your group arrived, another group was already using the room, and the staff at the front desk could not find your reservation in the system. Your group had to study in a noisy common area the night before an important exam.",
+    "recipient": "Ms. Carter, Library Services Manager",
+    "points": [
+     "Explain what happened when your group arrived at the study room.",
+     "Describe how the problem affected your group's preparation.",
+     "Ask for a way to make sure your future reservations are recorded correctly."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S0",
+   "step": "S",
+   "kind": "repeat",
+   "shared": {
+    "context": "You are attending a safety briefing before a kayaking trip. Listen to the guide and repeat exactly what you hear.",
+    "sentences": [
+     "Please put on your life jacket.",
+     "Hold your paddle with both hands at all times.",
+     "Stay close to the group and follow the guide's kayak.",
+     "If you feel tired, raise your paddle above your head and wait.",
+     "We will stop for a short break on the small beach across the lake.",
+     "Before we head back to the dock this afternoon, please make sure that you have all your belongings."
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  },
+  {
+   "key": "S1",
+   "step": "S",
+   "kind": "interview",
+   "shared": {
+    "topic": "Learning new skills",
+    "questions": [
+     "Tell me about a skill you learned recently. How did you learn it?",
+     "What was the most difficult part of learning that skill, and how did you deal with it?",
+     "Some people think it is better to learn a new skill from a teacher, while others prefer to teach themselves with online videos. Which approach do you think is more effective, and why?"
+    ]
+   },
+   "byLevel": {
+    "3.5": {},
+    "4.5": {},
+    "5.5": {}
+   }
+  }
+ ]
+}
